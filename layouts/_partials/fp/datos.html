@@ -1,7 +1,7 @@
 {{- /* Red de asignaturas de FP: devuelve la asignatura actual, el idioma y los textos. Datos en data/fp_red.json (igual en todas las webs). */ -}}
 {{- $d := site.Data.fp_red -}}
 {{- $yo := dict -}}
-{{- range $d.asignaturas -}}{{- if strings.HasPrefix site.Home.Permalink .url -}}{{- $yo = . -}}{{- end -}}{{- end -}}
+{{- range $d.asignaturas -}}{{- if strings.HasPrefix site.Home.RelPermalink (urls.Parse .url).Path -}}{{- $yo = . -}}{{- end -}}{{- end -}}
 {{- $l := site.Language.Lang -}}
 {{- $T := dict
   "es" (dict "mapa" "Asignaturas de FP" "mapaTxt" "Tus apuntes forman parte de una red de módulos." "comun" "Conceptos comunes" "conecta" "Conecta con otras asignaturas" "conectaTxt" "Lo que estudias aquí también aparece en otros módulos. Repasa la base, refuérzala aplicándola o amplíala." "red" "Esta asignatura en la red de FP" "redTxt" "Conceptos que comparte con otros módulos y dónde se trabajan en cada uno." "aqui" "Estás aquí" "ver" "Ver el mapa de conceptos comunes" "nota" "")
