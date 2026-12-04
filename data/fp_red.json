@@ -1,0 +1,803 @@
+{
+ "portal": "https://lorenalresusta.github.io/FP/mapa.html",
+ "asignaturas": [
+  {
+   "id": "gbd",
+   "corto": "GBD",
+   "nombre": "Gestión de bases de datos",
+   "curso": "1.º ASIR",
+   "url": "https://lorenalresusta.github.io/GBD/",
+   "nivel": 1
+  },
+  {
+   "id": "bbdd",
+   "corto": "BBDD",
+   "nombre": "Bases de datos",
+   "curso": "1.º DAM y DAW",
+   "url": "https://lorenalresusta.github.io/BBDD/",
+   "nivel": 1
+  },
+  {
+   "id": "digitalizacion",
+   "corto": "Digitalización",
+   "nombre": "Digitalización aplicada a los sectores productivos",
+   "curso": "Ciclos de grado superior",
+   "url": "https://lorenalresusta.github.io/Digitalizacion/",
+   "nivel": 1
+  },
+  {
+   "id": "iaw",
+   "corto": "IAW",
+   "nombre": "Implantación de aplicaciones web",
+   "curso": "2.º ASIR",
+   "url": "https://lorenalresusta.github.io/IAW/",
+   "nivel": 2
+  },
+  {
+   "id": "sad",
+   "corto": "SAD",
+   "nombre": "Seguridad y alta disponibilidad",
+   "curso": "2.º ASIR",
+   "url": "https://lorenalresusta.github.io/Seguridad-y-Alta-Disponibilidad/",
+   "nivel": 2
+  },
+  {
+   "id": "despliegue",
+   "corto": "Despliegue",
+   "nombre": "Despliegue de plataformas de ejecución de contenedores",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Despliegue-Contenedores/",
+   "nivel": 3
+  },
+  {
+   "id": "mantenimiento",
+   "corto": "Mantenimiento",
+   "nombre": "Mantenimiento del sistema de contenedores desplegado",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Mantenimiento-Contenedores/",
+   "nivel": 3
+  },
+  {
+   "id": "bbdd-nube",
+   "corto": "BBDD nube",
+   "nombre": "Administración de bases de datos y almacenamiento en la nube",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/BBDD-Nube/",
+   "nivel": 3
+  }
+ ],
+ "conceptos": [
+  {
+   "nombre": "Bases de datos relacionales y SQL",
+   "desc": "Se diseñan y consultan en los ciclos; en la nube se administran y en contenedores se mantienen en producción.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "",
+     "texto": "Temas 1-5",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "",
+     "texto": "UD01-UD07",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-teoria/#5-obtener-información-ce-ra6e",
+     "texto": "UD03 · SQL desde PHP con PDO",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/",
+     "texto": "UD03 · La aplicación de socios: CRUD en MariaDB",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud04-bases-datos/",
+     "texto": "UD04 · Bases de datos administradas",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-teoria/#62-statefulset",
+     "texto": "UD03 · PostgreSQL como StatefulSet",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Programar en el servidor",
+   "desc": "El código que se ejecuta junto a los datos: bloques PL/SQL dentro del SGBD y PHP en el servidor web.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "tema5-modificacion/guiones-teoria/#1-programar-dentro-del-servidor",
+     "texto": "Tema 5 · Guiones dentro del servidor",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud08-plsql/",
+     "texto": "UD08 · PL/SQL",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-teoria/#1-lenguajes-de-guiones-de-servidor-ce-ra5a",
+     "texto": "UD02 · Lenguajes de guiones de servidor",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-teoria/#4-estructuras-de-control-ce-ra5d",
+     "texto": "UD02 · Estructuras de control y funciones en PHP",
+     "nivel": 2
+    }
+   ]
+  },
+  {
+   "nombre": "Transacciones e integridad de los datos",
+   "desc": "Todo o nada: ACID en el SGBD y transacciones desde una aplicación web.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "tema5-modificacion/dml-teoria/#6-transacciones-y-propiedades-acid",
+     "texto": "Tema 5 · Transacciones y ACID",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud07-dml-transacciones/ud07-teoria/#6-transacciones-y-propiedades-acid",
+     "texto": "UD07 · Transacciones y ACID",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-teoria/#6-modificar-información-y-transacciones-ce-ra6e",
+     "texto": "UD03 · beginTransaction, commit y rollBack con PDO",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-35--cobro-de-cuotas-con-transacciones",
+     "texto": "UD03 · Cobro de cuotas atómico",
+     "nivel": 2
+    }
+   ]
+  },
+  {
+   "nombre": "Usuarios y privilegios en la base de datos",
+   "desc": "Una cuenta por aplicación y solo los permisos que necesita.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "tema3-diseno-fisico/teoria/#14-usuario-y-esquema",
+     "texto": "Tema 3 · Usuario y esquema",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud05-ddl-dcl/ud05-teoria/#10-control-de-datos-usuarios-privilegios-y-roles",
+     "texto": "UD05 · Usuarios, privilegios y roles",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-teoria/#7-mariadb-ce-ra1c-ra1f",
+     "texto": "UD01 · Un usuario de MariaDB por aplicación",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-teoria/#92-las-demás-capas",
+     "texto": "UD03 · Mínimo privilegio frente a la inyección SQL",
+     "nivel": 2
+    }
+   ]
+  },
+  {
+   "nombre": "Índices y rendimiento",
+   "desc": "Por qué una consulta tarda y cómo medirlo antes y después de cada cambio.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "tema3-diseno-fisico/teoria/#8-índices",
+     "texto": "Tema 3 · Índices",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud05-ddl-dcl/ud05-teoria/#8-índices",
+     "texto": "UD05 · Índices",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-teoria/#10-funcionamiento-y-rendimiento-ce-ra6g",
+     "texto": "UD03 · EXPLAIN, N+1 y pruebas con ab",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud04-implantacion-cms/ud04-teoria/#8-pruebas-de-funcionamiento-y-rendimiento-ce-ra2g",
+     "texto": "UD04 · Cachés y Lighthouse en WordPress",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud02-validacion-sistema/ud02-teoria/#61-pruebas-de-rendimiento-con-k6",
+     "texto": "UD02 · Pruebas de rendimiento con k6",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Contraseñas: hash y sal",
+   "desc": "Las contraseñas nunca se guardan: se guarda un resumen lento con sal.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "tema1-introduccion/teoria/#72-gestión-segura-de-las-contraseñas-hashing-y-sal",
+     "texto": "Tema 1 · Hashing y sal",
+     "nivel": 1
+    },
+    {
+     "a": "sad",
+     "ruta": "ud03/ud03-teoria/#45-almacenamiento-seguro-de-contraseñas",
+     "texto": "UD03 · Almacenamiento seguro de contraseñas",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-teoria/#9-autenticación-y-control-de-acceso-ce-ra5h",
+     "texto": "UD02 · password_hash y password_verify en PHP",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-36--usuarios-de-la-aplicación-en-la-base-de-datos",
+     "texto": "UD03 · Usuarios de la aplicación en MariaDB",
+     "nivel": 2
+    }
+   ]
+  },
+  {
+   "nombre": "Seguridad de aplicaciones web",
+   "desc": "XSS, CSRF e inyección SQL: cómo se atacan y cómo se prueban.",
+   "enlaces": [
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-teoria/#71-las-tres-reglas-de-los-datos-de-entrada",
+     "texto": "UD02 · Validar, escapar y XSS",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-teoria/#72-patrón-prg-y-protección-csrf",
+     "texto": "UD02 · Tokens CSRF",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-34--inyección-sql-ataque-y-defensa",
+     "texto": "UD03 · Inyección SQL: ataque y defensa",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-teoria/#78-waf-cortafuegos-de-aplicación-web",
+     "texto": "UD06 · WAF",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud02-validacion-sistema/ud02-teoria/#63-pruebas-de-seguridad-con-owasp-zap",
+     "texto": "UD02 · Pruebas con OWASP ZAP",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Servidores web, HTTPS y proxy inverso",
+   "desc": "Un punto de entrada con TLS que reparte las peticiones entre aplicaciones.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud03/ud03-teoria/#7-protocolos-seguros-tls-https-y-acme",
+     "texto": "UD03 · TLS, HTTPS y ACME",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-teoria/#5-apache-en-debian-ce-ra1c",
+     "texto": "UD01 · Apache y hosts virtuales",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud04-implantacion-cms/ud04-teoria/#9-publicación-ce-ra2h",
+     "texto": "UD04 · Apache como proxy inverso de WordPress",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-practicas/#práctica-73--collabora-y-edición-conjunta",
+     "texto": "UD07 · Proxy con WebSocket para Collabora",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-teoria/#77-proxy-inverso-con-nginx-ra5h",
+     "texto": "UD06 · Proxy inverso con Nginx",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/ud04-teoria/#4-entrada-http-ingress-y-gateway-api",
+     "texto": "UD04 · Ingress y Gateway API",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/ud04-practicas/#práctica-45--gateway-api-con-traefik-y-https",
+     "texto": "UD04 · Traefik y HTTPS",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Docker Compose",
+   "desc": "Una aplicación con varios servicios descrita en un fichero y reproducible en cualquier equipo.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "guia/entorno/#2-oracle-ai-database-26ai-free-en-un-contenedor",
+     "texto": "Entorno · Oracle en un contenedor",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud04-implantacion-cms/ud04-practicas/#práctica-42--wordpress-con-docker-compose-y-wp-cli",
+     "texto": "UD04 · WordPress y MariaDB con Compose",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-practicas/#práctica-71--nextcloud-tras-el-proxy",
+     "texto": "UD07 · Nextcloud, Redis y Collabora con Compose",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud02-motores-contenedores/ud02-teoria/#6-docker-compose",
+     "texto": "UD02 · Docker Compose",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud02-motores-contenedores/ud02-teoria/#7-configuración-y-secretos",
+     "texto": "UD02 · Configuración y secretos",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Actualizaciones y vulnerabilidades",
+   "desc": "Actualizar con copia previa, en pruebas y con vuelta atrás.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-teoria/#6-actualizaciones-origen-del-software-y-gestión-de-vulnerabilidades",
+     "texto": "UD04 · Actualizaciones y vulnerabilidades",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-teoria/#7-actualizaciones-ce-ra3h",
+     "texto": "UD05 · Actualizar WordPress, plugins y temas",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-teoria/#2-módulos-y-plugins-ce-ra3a-ra3c",
+     "texto": "UD05 · Elegir plugins mantenidos",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-teoria/#9-actualizaciones-y-vuelta-atrás",
+     "texto": "UD03 · Actualizaciones y vuelta atrás",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-teoria/#8-actualizar-sin-perder-datos",
+     "texto": "UD04 · Actualizar sin perder datos",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Copias de seguridad y recuperación",
+   "desc": "De la copia de una base de datos a la política 3-2-1 de un servicio en producción.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "tema6-aseguramiento/",
+     "texto": "Tema 6 · Aseguramiento",
+     "nivel": 1
+    },
+    {
+     "a": "sad",
+     "ruta": "ud02/",
+     "texto": "UD02 · Seguridad pasiva y copias",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-teoria/#4-copias-de-seguridad-ce-ra3d",
+     "texto": "UD05 · Copias de WordPress: base de datos y wp-content",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-practicas/#práctica-54--copias-de-seguridad-y-restauración",
+     "texto": "UD05 · Script con WP-CLI, cron y prueba de restauración",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-practicas/#práctica-74--seguridad-del-acceso-y-de-las-comparticiones",
+     "texto": "UD07 · Copia de Nextcloud en modo mantenimiento",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-teoria/#1-rpo-rto-y-política-de-copias",
+     "texto": "UD04 · RPO, RTO, pg_dump y Velero",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Almacenamiento de objetos (S3)",
+   "desc": "El almacén donde se guardan copias, registros y datos en la nube.",
+   "enlaces": [
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud02-almacenamiento-objetos/",
+     "texto": "UD02 · Almacenamiento de objetos",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-teoria/#4-el-medio-externo-almacenamiento-de-objetos",
+     "texto": "UD04 · Copias en Garage",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Volúmenes, bloques y ficheros",
+   "desc": "Dónde viven los datos persistentes y qué pasa con ellos al borrar.",
+   "enlaces": [
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud03-bloques-ficheros/",
+     "texto": "UD03 · Bloques y ficheros en red",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/ud04-teoria/#6-almacenamiento-en-kubernetes",
+     "texto": "UD04 · PV, PVC y StorageClass",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud05-terminacion/ud05-teoria/#2-lo-que-sobrevive-a-kubectl-delete",
+     "texto": "UD05 · Lo que sobrevive a un borrado",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Criptografía y borrado seguro",
+   "desc": "Cifrar para proteger y destruir la clave para borrar.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud03/",
+     "texto": "UD03 · Criptografía",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-teoria/#82-https",
+     "texto": "UD01 · HTTPS con mkcert y Let's Encrypt",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-practicas/#práctica-14--https-y-endurecimiento",
+     "texto": "UD01 · Certificados en Apache y cabeceras HSTS",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud05-terminacion/ud05-teoria/#4-borrado-seguro-y-sus-límites",
+     "texto": "UD05 · Borrado seguro y criptográfico",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Fortificación y control de acceso",
+   "desc": "Mínimo privilegio en el sistema operativo, en el contenedor y en el clúster.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud04/",
+     "texto": "UD04 · Fortificación de hosts",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-teoria/#81-permisos-de-ficheros",
+     "texto": "UD01 · Permisos del servidor web, nunca 777",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-practicas/#práctica-12--php-fpm-con-un-pool-por-aplicación",
+     "texto": "UD01 · Un pool de PHP-FPM por aplicación",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-teoria/#1-usuarios-roles-y-capacidades-ce-ra3b",
+     "texto": "UD05 · Roles y capacidades de WordPress",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-teoria/#7-seguridad-en-el-acceso-ce-ra4f",
+     "texto": "UD07 · 2FA obligatorio en Nextcloud",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-teoria/#3-endurecimiento-de-contenedores",
+     "texto": "UD05 · Endurecimiento y RBAC",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-teoria/#4-accesos-al-sistema",
+     "texto": "UD03 · Accesos fallidos y fail2ban",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Monitorización, detección y respuesta",
+   "desc": "Observar el sistema, detectar lo anormal y actuar.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud05/",
+     "texto": "UD05 · Monitorización y detección",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-teoria/#8-informes-de-acceso-ce-ra3i",
+     "texto": "UD05 · Registros de Apache e informes con GoAccess",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-practicas/#práctica-74--seguridad-del-acceso-y-de-las-comparticiones",
+     "texto": "UD07 · Registro de auditoría de Nextcloud",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-teoria/#8-observabilidad",
+     "texto": "UD05 · Observabilidad",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud01-monitorizacion-alarmas/ud01-teoria/",
+     "texto": "UD01 · Prometheus y Alertmanager",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-teoria/",
+     "texto": "UD03 · Registros con Loki",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Cortafuegos y segmentación de red",
+   "desc": "Del cortafuegos perimetral a las políticas de red entre contenedores.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud06/",
+     "texto": "UD06 · Seguridad perimetral",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-practicas/#práctica-14--https-y-endurecimiento",
+     "texto": "UD01 · ufw y acceso solo desde la red del laboratorio",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-teoria/#6-políticas-de-red",
+     "texto": "UD05 · NetworkPolicy",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud01-monitorizacion-alarmas/ud01-teoria/#7-seguridad-de-la-monitorización",
+     "texto": "UD01 · Proteger la monitorización",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Virtualización y alta disponibilidad",
+   "desc": "Máquinas virtuales, contenedores y réplicas para que el servicio no se detenga.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud07/",
+     "texto": "UD07 · Alta disponibilidad y continuidad",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-teoria/#9-plataformas-integradas-de-desarrollo-y-prueba-ce-ra1h",
+     "texto": "UD01 · XAMPP, servidor de PHP y pilas en contenedores",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud01-virtualizacion-ligera/ud01-teoria/#2-tipos-de-virtualización",
+     "texto": "UD01 · Tipos de virtualización",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-teoria/#9-alta-disponibilidad-y-tolerancia-a-fallos",
+     "texto": "UD05 · Alta disponibilidad",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud02-validacion-sistema/ud02-teoria/#3-del-acuerdo-de-nivel-de-servicio-a-los-indicadores",
+     "texto": "UD02 · SLA, SLO y disponibilidad",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Riesgos, marco legal y protección de datos",
+   "desc": "Qué obliga la ley y cómo se cumple al operar y al dar de baja un servicio.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud01/",
+     "texto": "UD01 · Riesgos y marco legal",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-teoria/#8-informes-de-acceso-ce-ra3i",
+     "texto": "UD05 · Las IP de los registros son datos personales",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-teoria/#2-clasificación-de-las-aplicaciones-ce-ra4b",
+     "texto": "UD07 · Soberanía de los datos: SaaS o autoalojado",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud05-terminacion/ud05-teoria/#3-borrar-datos-personales-en-una-base-de-datos",
+     "texto": "UD05 · Borrado de datos personales",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Nube e infraestructura híbrida",
+   "desc": "Servicios gestionados y su combinación con la infraestructura propia.",
+   "enlaces": [
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/",
+     "texto": "UD06 · Nube híbrida",
+     "nivel": 3
+    },
+    {
+     "a": "digitalizacion",
+     "ruta": "ud03/",
+     "texto": "UD03 · Computación en la nube",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-teoria/#2-clasificación-de-las-aplicaciones-ce-ra4b",
+     "texto": "UD07 · Ofimática en la nube frente a Nextcloud propio",
+     "nivel": 2
+    }
+   ]
+  },
+  {
+   "nombre": "Big data y analítica de datos",
+   "desc": "De qué es el big data y para qué sirve a montar un almacén analítico en la nube.",
+   "enlaces": [
+    {
+     "a": "digitalizacion",
+     "ruta": "ud05/",
+     "texto": "UD05 · Big data",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud09-nosql/",
+     "texto": "UD09 · Bases de datos NoSQL con MongoDB",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud07-analitica-olap/",
+     "texto": "UD07 · Analítica OLAP: Parquet, Athena y Redshift",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Ciberseguridad: amenazas y protección",
+   "desc": "Las amenazas a una organización digital y cómo se protege un sistema real.",
+   "enlaces": [
+    {
+     "a": "digitalizacion",
+     "ruta": "ud06/",
+     "texto": "UD06 · Ciberseguridad",
+     "nivel": 1
+    },
+    {
+     "a": "sad",
+     "ruta": "ud01/",
+     "texto": "UD01 · Riesgos, amenazas y marco legal",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/",
+     "texto": "UD04 · Fortificación de hosts",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/",
+     "texto": "UD05 · Seguridad de contenedores",
+     "nivel": 3
+    }
+   ]
+  }
+ ]
+}

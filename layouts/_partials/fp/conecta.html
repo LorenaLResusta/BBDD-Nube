@@ -1,0 +1,45 @@
+{{- /* «Conecta con otras asignaturas»: conceptos de esta unidad que se trabajan en otros módulos. En la portada, todos los de la asignatura. */ -}}
+{{- $f := partial "fp/datos.html" . -}}
+{{- $yo := $f.yo.id -}}
+{{- if $yo -}}
+{{- $rel := strings.TrimPrefix site.Home.RelPermalink .RelPermalink -}}
+{{- $seg := index (split $rel "/") 0 -}}
+{{- $lista := slice -}}
+{{- range $f.d.conceptos -}}
+  {{- $mios := where .enlaces "a" $yo -}}
+  {{- $ok := false -}}
+  {{- if $.IsHome -}}{{- $ok = gt (len $mios) 0 -}}
+  {{- else if $seg -}}{{- range $mios -}}{{- $s := index (split (index (split .ruta "#") 0) "/") 0 -}}{{- if eq $s $seg -}}{{- $ok = true -}}{{- end -}}{{- end -}}{{- end -}}
+  {{- if $ok -}}{{- $lista = $lista | append . -}}{{- end -}}
+{{- end -}}
+{{- if $lista -}}
+{{- partial "fp/estilos.html" . -}}
+{{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end -}}
+<section class="fpr-box fpr" aria-labelledby="fpr-t">
+  <h2 id="fpr-t">{{ if .IsHome }}{{ $f.t.red }}{{ else }}{{ $f.t.conecta }}{{ end }}</h2>
+  <p>{{ if .IsHome }}{{ $f.t.redTxt }}{{ else }}{{ $f.t.conectaTxt }}{{ end }}{{ with $f.t.nota }} {{ . }}{{ end }}</p>
+  {{- range $i, $c := $lista }}
+  <details{{ if and (eq $i 0) (not $.IsHome) }} open{{ end }}>
+    <summary>{{ $c.nombre }}<span aria-hidden="true">{{ range $n := slice 1 2 3 }}{{ if where $c.enlaces "nivel" $n }}<i style="--c:var(--fp{{ $n }})"></i>{{ end }}{{ end }}</span></summary>
+    <p>{{ $c.desc }}</p>
+    <ol class="fpr-ruta">
+      {{- range $n := slice 1 2 3 }}{{ with where $c.enlaces "nivel" $n }}
+      <li style="--c:var(--fp{{ $n }})"><b>{{ index $f.niv $n }} <small>· {{ index $f.cuando $n }}</small></b>
+        <ul>
+          {{- range . }}{{ $a := index $urls .a }}
+          {{- if eq .a $yo }}
+          <li class="fpr-aqui">{{ $f.t.aqui }}: <a href="{{ site.Home.RelPermalink }}{{ .ruta }}">{{ .texto }}</a></li>
+          {{- else }}
+          <li><a href="{{ $a.url }}{{ .ruta }}"><strong>{{ $a.corto }}</strong>{{ .texto }}</a></li>
+          {{- end }}
+          {{- end }}
+        </ul>
+      </li>
+      {{- end }}{{ end }}
+    </ol>
+  </details>
+  {{- end }}
+  <p class="fpr-pie"><a href="{{ $f.d.portal }}">{{ $f.t.ver }} →</a></p>
+</section>
+{{- end -}}
+{{- end -}}
