@@ -2,6 +2,8 @@
 {{- $f := partial "fp/datos.html" . -}}
 {{- $yo := $f.yo.id -}}
 {{- $val := eq site.Language.Lang "val" -}}
+{{- /* Webs cuya versión valenciana no sigue la estructura castellana: en valenciano solo la portada muestra el bloque y los enlaces propios van al castellano */ -}}
+{{- $espejo := or (not $val) $f.yo.val -}}
 {{- if $yo -}}
 {{- $rel := strings.TrimPrefix site.Home.RelPermalink .RelPermalink -}}
 {{- $seg := index (split $rel "/") 0 -}}
@@ -10,7 +12,7 @@
   {{- $mios := where .enlaces "a" $yo -}}
   {{- $ok := false -}}
   {{- if $.IsHome -}}{{- $ok = gt (len $mios) 0 -}}
-  {{- else if $seg -}}{{- range $mios -}}{{- $s := index (split (index (split .ruta "#") 0) "/") 0 -}}{{- if eq $s $seg -}}{{- $ok = true -}}{{- end -}}{{- end -}}{{- end -}}
+  {{- else if and $seg $espejo -}}{{- range $mios -}}{{- $s := index (split (index (split .ruta "#") 0) "/") 0 -}}{{- if eq $s $seg -}}{{- $ok = true -}}{{- end -}}{{- end -}}{{- end -}}
   {{- if $ok -}}{{- $lista = $lista | append . -}}{{- end -}}
 {{- end -}}
 {{- if $lista -}}
@@ -29,7 +31,7 @@
         <ul>
           {{- range . }}{{ $a := index $urls .a }}{{ $txt := cond $val (.texto_val | default .texto) .texto }}{{ $sin := index (split .ruta "#") 0 }}
           {{- if eq .a $yo }}
-          <li class="fpr-aqui">{{ $f.t.aqui }}: <a href="{{ site.Home.RelPermalink }}{{ cond $val $sin .ruta }}">{{ $txt }}</a></li>
+          <li class="fpr-aqui">{{ $f.t.aqui }}: <a href="{{ if not $val }}{{ site.Home.RelPermalink }}{{ .ruta }}{{ else if $f.yo.val }}{{ site.Home.RelPermalink }}{{ $sin }}{{ else }}{{ $f.yo.url }}{{ .ruta }}{{ end }}">{{ $txt }}</a></li>
           {{- else }}
           <li><a href="{{ if and $val $a.val }}{{ $a.url }}val/{{ $sin }}{{ else }}{{ $a.url }}{{ .ruta }}{{ end }}"><strong>{{ $a.corto }}</strong>{{ $txt }}</a></li>
           {{- end }}

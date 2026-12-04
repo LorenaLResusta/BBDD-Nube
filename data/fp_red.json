@@ -83,16 +83,58 @@
    "enlaces": [
     {
      "a": "gbd",
-     "ruta": "",
-     "texto": "Temas 1-5",
-     "texto_val": "Temas 1-5",
+     "ruta": "tema2-diseno-logico/",
+     "texto": "Tema 2 · Diseño lógico",
+     "texto_val": "Tema 2 · Disseny lògic",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema3-diseno-fisico/",
+     "texto": "Tema 3 · DDL en Oracle",
+     "texto_val": "Tema 3 · DDL en Oracle",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema4-consultas/",
+     "texto": "Tema 4 · Consultas",
+     "texto_val": "Tema 4 · Consultes",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema5-modificacion/",
+     "texto": "Tema 5 · Modificación de la información",
+     "texto_val": "Tema 5 · Modificació de la informació",
      "nivel": 1
     },
     {
      "a": "bbdd",
-     "ruta": "",
-     "texto": "UD01-UD07",
-     "texto_val": "UD01-UD07",
+     "ruta": "ud03-modelo-relacional/",
+     "texto": "UD03 · Modelo relacional",
+     "texto_val": "UD03 · Model relacional",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud05-ddl-dcl/",
+     "texto": "UD05 · DDL y DCL en Oracle",
+     "texto_val": "UD05 · DDL i DCL en Oracle",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud06-consultas/",
+     "texto": "UD06 · Consultas",
+     "texto_val": "UD06 · Consultes",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud07-dml-transacciones/",
+     "texto": "UD07 · DML y transacciones",
+     "texto_val": "UD07 · DML i transaccions",
      "nivel": 1
     },
     {
