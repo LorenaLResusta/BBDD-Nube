@@ -164,6 +164,13 @@
      "texto": "UD03 · PostgreSQL como StatefulSet",
      "texto_val": "UD03 · PostgreSQL com a StatefulSet",
      "nivel": 3
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-ejemplos/#ejemplo-33--deuda-por-socio-con-join-y-agregados",
+     "texto": "UD03 · JOIN y agregados desde PHP",
+     "texto_val": "UD03 · JOIN i agregats des de PHP",
+     "nivel": 2
     }
    ]
   },
@@ -199,6 +206,27 @@
      "ruta": "ud02-php/ud02-teoria/#4-estructuras-de-control-ce-ra5d",
      "texto": "UD02 · Estructuras de control y funciones en PHP",
      "texto_val": "UD02 · Estructures de control i funcions en PHP",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud08-plsql/ud08-teoria/#10-procedimientos-almacenados",
+     "texto": "UD08 · Procedimientos almacenados",
+     "texto_val": "UD08 · Procediments emmagatzemats",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-ejemplos/#ejemplo-214--una-pequeña-api-que-devuelve-json",
+     "texto": "UD02 · Una pequeña API que devuelve JSON",
+     "texto_val": "UD02 · Una xicoteta API que retorna JSON",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud06-adaptacion-cms/ud06-ejemplos/#ejemplo-67--un-punto-de-la-api-rest-propio",
+     "texto": "UD06 · Un punto propio de la API REST",
+     "texto_val": "UD06 · Un punt propi de l'API REST",
      "nivel": 2
     }
    ]
@@ -236,6 +264,20 @@
      "texto": "UD03 · Cobro de cuotas atómico",
      "texto_val": "UD03 · Cobrament atòmic de quotes",
      "nivel": 2
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema3-diseno-fisico/teoria/#5-restricciones-de-integridad",
+     "texto": "Tema 3 · Restricciones de integridad",
+     "texto_val": "Tema 3 · Restriccions d'integritat",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud05-ddl-dcl/ud05-teoria/#5-restricciones-de-integridad",
+     "texto": "UD05 · Restricciones de integridad",
+     "texto_val": "UD05 · Restriccions d'integritat",
+     "nivel": 1
     }
    ]
   },
@@ -450,6 +492,27 @@
      "ruta": "ud04-redes-almacenamiento/ud04-practicas/#práctica-45--gateway-api-con-traefik-y-https",
      "texto": "UD04 · Traefik y HTTPS",
      "texto_val": "UD04 · Traefik i HTTPS",
+     "nivel": 3
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-teoria/#82-https",
+     "texto": "UD01 · HTTPS en Apache",
+     "texto_val": "UD01 · HTTPS en Apache",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud03/ud03-teoria/#6-certificados-digitales-y-pki",
+     "texto": "UD03 · Certificados digitales y PKI",
+     "texto_val": "UD03 · Certificats digitals i PKI",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud02-almacenamiento-objetos/ud02-teoria/#5-acceso-público-por-https-con-dominio-propio-ce-ra2f",
+     "texto": "UD02 · HTTPS con dominio propio en la nube",
+     "texto_val": "UD02 · HTTPS amb domini propi en el núvol",
      "nivel": 3
     }
    ]
@@ -731,6 +794,20 @@
      "texto": "UD03 · Accesos fallidos y fail2ban",
      "texto_val": "UD03 · Accessos fallits i fail2ban",
      "nivel": 3
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-teoria/#43-permisos-clásicos-y-umask",
+     "texto": "UD04 · Permisos clásicos y umask",
+     "texto_val": "UD04 · Permisos clàssics i umask",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-practicas/#práctica-42--usuarios-sudo-acl-y-contraseñas",
+     "texto": "UD04 · Usuarios, sudo y ACL",
+     "texto_val": "UD04 · Usuaris, sudo i ACL",
+     "nivel": 2
     }
    ]
   },
@@ -860,6 +937,27 @@
      "texto": "UD02 · SLA, SLO y disponibilidad",
      "texto_val": "UD02 · SLA, SLO i disponibilitat",
      "nivel": 3
+    },
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-teoria/#52-hipervisores-de-tipo-1-y-de-tipo-2",
+     "texto": "UD07 · Hipervisores de tipo 1 y 2",
+     "texto_val": "UD07 · Hipervisors de tipus 1 i 2",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-teoria/#54-contenedores-frente-a-máquinas-virtuales",
+     "texto": "UD07 · Contenedores frente a máquinas virtuales",
+     "texto_val": "UD07 · Contenidors enfront de màquines virtuals",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud01-virtualizacion-ligera/ud01-practicas/#práctica-11--máquina-virtual-frente-a-contenedor",
+     "texto": "UD01 · Máquina virtual frente a contenedor",
+     "texto_val": "UD01 · Màquina virtual enfront de contenidor",
+     "nivel": 3
     }
    ]
   },
@@ -896,6 +994,27 @@
      "texto": "UD05 · Borrado de datos personales",
      "texto_val": "UD05 · Esborrat de dades personals",
      "nivel": 3
+    },
+    {
+     "a": "sad",
+     "ruta": "ud01/ud01-teoria/#121-protección-de-datos-personales-rgpd-y-lopdgdd",
+     "texto": "UD01 · RGPD y LOPDGDD",
+     "texto_val": "UD01 · RGPD i LOPDGDD",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud01-introduccion/ud01-teoria/#12-legislación-sobre-protección-de-datos",
+     "texto": "UD01 · Legislación sobre protección de datos",
+     "texto_val": "UD01 · Legislació sobre protecció de dades",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud01-introduccion/ud01-practicas/#práctica-15--auditoría-de-protección-de-datos",
+     "texto": "UD01 · Auditoría de protección de datos",
+     "texto_val": "UD01 · Auditoria de protecció de dades",
+     "nivel": 1
     }
    ]
   },
@@ -925,6 +1044,27 @@
      "texto": "UD07 · Ofimática en la nube frente a Nextcloud propio",
      "texto_val": "UD07 · Ofimàtica en el núvol davant de Nextcloud propi",
      "nivel": 2
+    },
+    {
+     "a": "digitalizacion",
+     "ruta": "ud03/03-3-servicios-en-la-nube/#31-iaas-infraestructura-como-servicio",
+     "texto": "UD03 · IaaS, PaaS y SaaS",
+     "texto_val": "UD03 · IaaS, PaaS i SaaS",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-ejemplos/#ejemplo-71--decidir-entre-saas-y-autoalojado",
+     "texto": "UD07 · Decidir entre SaaS y autoalojado",
+     "texto_val": "UD07 · Decidir entre SaaS i autoallotjat",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "guia/entorno/#3-infraestructura-como-código-con-opentofu",
+     "texto": "Entorno · Infraestructura como código con OpenTofu",
+     "texto_val": "Entorn · Infraestructura com a codi amb OpenTofu",
+     "nivel": 3
     }
    ]
   },
@@ -954,6 +1094,27 @@
      "texto": "UD07 · Analítica OLAP: Parquet, Athena y Redshift",
      "texto_val": "UD07 · Analítica OLAP: Parquet, Athena i Redshift",
      "nivel": 3
+    },
+    {
+     "a": "digitalizacion",
+     "ruta": "ud05/05-5-almacenamiento-de-big-data-en-la-nube/#52-modelos-data-warehouse-data-lake-y-lakehouse",
+     "texto": "UD05 · Data warehouse, data lake y lakehouse",
+     "texto_val": "UD05 · Data warehouse, data lake i lakehouse",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud07-analitica-olap/ud07-teoria/#11-data-lake-almacén-de-datos-y-lakehouse",
+     "texto": "UD07 · Data lake, almacén de datos y lakehouse",
+     "texto_val": "UD07 · Data lake, magatzem de dades i lakehouse",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud06-consultas/ud06-teoria-avanzada/#9-funciones-analíticas",
+     "texto": "UD06 · Funciones analíticas en SQL",
+     "texto_val": "UD06 · Funcions analítiques en SQL",
+     "nivel": 1
     }
    ]
   },
@@ -990,6 +1151,501 @@
      "texto": "UD05 · Seguridad de contenedores",
      "texto_val": "UD05 · Seguretat de contenidors",
      "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Diseño de bases de datos: E/R y normalización",
+   "desc": "Del problema real al diagrama E/R, de ahí a las tablas y, normalizando, a un diseño sin anomalías.",
+   "nombre_val": "Disseny de bases de dades: E/R i normalització",
+   "desc_val": "Del problema real al diagrama E/R, d'ací a les taules i, normalitzant, a un disseny sense anomalies.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "tema2-diseno-logico/er-teoria/#2-el-modelo-conceptual-entidad-relación-er",
+     "texto": "Tema 2 · Modelo entidad/relación",
+     "texto_val": "Tema 2 · Model entitat/relació",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema2-diseno-logico/normalizacion-teoria/#1-por-qué-normalizar-las-anomalías",
+     "texto": "Tema 2 · Por qué normalizar",
+     "texto_val": "Tema 2 · Per què normalitzar",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema2-diseno-logico/relacional-practicas/#práctica-215--biblioteca-del-er-a-las-tablas",
+     "texto": "Tema 2 · Del E/R a las tablas",
+     "texto_val": "Tema 2 · De l'E/R a les taules",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud02-modelo-er/ud02-teoria/#8-caso-guiado-el-modelo-er-de-edugest",
+     "texto": "UD02 · Caso guiado: el E/R de EduGest",
+     "texto_val": "UD02 · Cas guiat: l'E/R d'EduGest",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud04-normalizacion/ud04-teoria/#1-por-qué-normalizar-las-anomalías",
+     "texto": "UD04 · Por qué normalizar",
+     "texto_val": "UD04 · Per què normalitzar",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud04-normalizacion/ud04-teoria/#5-desnormalización-controlada",
+     "texto": "UD04 · Desnormalización controlada",
+     "texto_val": "UD04 · Desnormalització controlada",
+     "nivel": 1
+    }
+   ]
+  },
+  {
+   "nombre": "Bases de datos NoSQL",
+   "desc": "Documentos, clave-valor y columnas: cuándo conviene dejar el modelo relacional.",
+   "nombre_val": "Bases de dades NoSQL",
+   "desc_val": "Documents, clau-valor i columnes: quan convé deixar el model relacional.",
+   "enlaces": [
+    {
+     "a": "bbdd",
+     "ruta": "ud09-nosql/ud09-teoria/#1-qué-son-las-bases-de-datos-nosql",
+     "texto": "UD09 · Qué son las bases de datos NoSQL",
+     "texto_val": "UD09 · Què són les bases de dades NoSQL",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud09-nosql/ud09-teoria/#11-sql-frente-a-nosql-cómo-elegir",
+     "texto": "UD09 · SQL frente a NoSQL: cómo elegir",
+     "texto_val": "UD09 · SQL enfront de NoSQL: com triar",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud04-bases-datos/ud04-teoria/#10-dynamodb-nosql-serverless",
+     "texto": "UD04 · DynamoDB: NoSQL sin servidor",
+     "texto_val": "UD04 · DynamoDB: NoSQL sense servidor",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud04-bases-datos/ud04-practicas/#práctica-46--dynamodb-el-carrito",
+     "texto": "UD04 · DynamoDB: el carrito",
+     "texto_val": "UD04 · DynamoDB: el carret",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "PostgreSQL y MariaDB en producción",
+   "desc": "Los SGBD libres que se instalan, replican, copian y vigilan en un servicio real.",
+   "nombre_val": "PostgreSQL i MariaDB en producció",
+   "desc_val": "Els SGBD lliures que s'instal·len, es repliquen, es copien i es vigilen en un servei real.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "tema6-aseguramiento/practicas/#práctica-64--de-oracle-a-postgresql",
+     "texto": "Tema 6 · De Oracle a PostgreSQL",
+     "texto_val": "Tema 6 · D'Oracle a PostgreSQL",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-teoria/#7-mariadb-ce-ra1c-ra1f",
+     "texto": "UD01 · MariaDB",
+     "texto_val": "UD01 · MariaDB",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-practicas/#práctica-76--replicación-de-mariadb",
+     "texto": "UD07 · Replicación de MariaDB",
+     "texto_val": "UD07 · Replicació de MariaDB",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud01-monitorizacion-alarmas/ud01-practicas/#reto--exportador-de-postgresql",
+     "texto": "UD01 · Exportador de PostgreSQL",
+     "texto_val": "UD01 · Exportador de PostgreSQL",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-41--copia-programada-de-postgresql",
+     "texto": "UD04 · Copia programada de PostgreSQL",
+     "texto_val": "UD04 · Còpia programada de PostgreSQL",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud04-bases-datos/ud04-practicas/#práctica-41--rds-postgresql-con-opentofu",
+     "texto": "UD04 · RDS PostgreSQL con OpenTofu",
+     "texto_val": "UD04 · RDS PostgreSQL amb OpenTofu",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Replicación de datos",
+   "desc": "Varias copias vivas de los datos para resistir fallos y acercarlos a quien los usa.",
+   "nombre_val": "Replicació de dades",
+   "desc_val": "Diverses còpies vives de les dades per a resistir errors i acostar-les a qui les usa.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-practicas/#práctica-76--replicación-de-mariadb",
+     "texto": "UD07 · Replicación de MariaDB",
+     "texto_val": "UD07 · Replicació de MariaDB",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud04-bases-datos/ud04-teoria/#3-región-y-replicación-ce-ra4a",
+     "texto": "UD04 · Región y replicación",
+     "texto_val": "UD04 · Regió i replicació",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud07-analitica-olap/ud07-teoria/#9-replicación-y-copias-ce-ra7f",
+     "texto": "UD07 · Replicación y copias",
+     "texto_val": "UD07 · Replicació i còpies",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-practicas/#práctica-33--replicasets-deployments-y-autocuración",
+     "texto": "UD03 · ReplicaSets y autocuración",
+     "texto_val": "UD03 · ReplicaSets i autocuració",
+     "nivel": 3
+    },
+    {
+     "a": "digitalizacion",
+     "ruta": "ud05/05-5-almacenamiento-de-big-data-en-la-nube/#54-diseño-del-almacenamiento-particionado-replicación-y-rendimiento",
+     "texto": "UD05 · Particionado y replicación",
+     "texto_val": "UD05 · Particionament i replicació",
+     "nivel": 1
+    }
+   ]
+  },
+  {
+   "nombre": "Balanceo de carga",
+   "desc": "Repartir las peticiones entre varios servidores para crecer y no caer.",
+   "nombre_val": "Balanç de càrrega",
+   "desc_val": "Repartir les peticions entre diversos servidors per a créixer i no caure.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-practicas/#práctica-74--balanceo-con-haproxy",
+     "texto": "UD07 · Balanceo con HAProxy",
+     "texto_val": "UD07 · Balanç amb HAProxy",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-casos/#caso-7a--inundación-http-contra-el-balanceador",
+     "texto": "UD07 · Caso: inundación HTTP contra el balanceador",
+     "texto_val": "UD07 · Cas: inundació HTTP contra el balancejador",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/ud04-teoria/#33-metallb-loadbalancer-fuera-de-la-nube",
+     "texto": "UD04 · MetalLB: LoadBalancer fuera de la nube",
+     "texto_val": "UD04 · MetalLB: LoadBalancer fora del núvol",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/ud04-practicas/#práctica-44--services-y-loadbalancer-con-metallb",
+     "texto": "UD04 · Services y LoadBalancer",
+     "texto_val": "UD04 · Services i LoadBalancer",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "SSH y acceso remoto seguro",
+   "desc": "Entrar en un servidor sin contraseñas, con claves, y cerrar la puerta a los intentos de fuerza bruta.",
+   "nombre_val": "SSH i accés remot segur",
+   "desc_val": "Entrar en un servidor sense contrasenyes, amb claus, i tancar la porta als intents de força bruta.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-teoria/#9-acceso-remoto-seguro-y-aaa",
+     "texto": "UD06 · Acceso remoto seguro y AAA",
+     "texto_val": "UD06 · Accés remot segur i AAA",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-practicas/#práctica-43--ssh-seguro-y-fail2ban",
+     "texto": "UD04 · SSH seguro y Fail2ban",
+     "texto_val": "UD04 · SSH segur i Fail2ban",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-69--protocolos-seguros-y-ssh-avanzado",
+     "texto": "UD06 · SSH avanzado",
+     "texto_val": "UD06 · SSH avançat",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-practicas/#reto--registro-de-ssh-en-loki",
+     "texto": "UD03 · Registro de SSH en Loki",
+     "texto_val": "UD03 · Registre d'SSH en Loki",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-61--túneles-ssh",
+     "texto": "UD06 · Túneles SSH",
+     "texto_val": "UD06 · Túnels SSH",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "VPN y WireGuard",
+   "desc": "Un túnel cifrado que une la oficina, el teletrabajo y la nube como si fueran una sola red.",
+   "nombre_val": "VPN i WireGuard",
+   "desc_val": "Un túnel xifrat que uneix l'oficina, el teletreball i el núvol com si foren una sola xarxa.",
+   "enlaces": [
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-teoria/#8-redes-privadas-virtuales-vpn",
+     "texto": "UD06 · Redes privadas virtuales",
+     "texto_val": "UD06 · Xarxes privades virtuals",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-610--vpn-de-acceso-remoto-con-wireguard",
+     "texto": "UD06 · VPN de acceso remoto con WireGuard",
+     "texto_val": "UD06 · VPN d'accés remot amb WireGuard",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-62--vpn-wireguard-entre-la-oficina-y-la-vpc",
+     "texto": "UD06 · VPN WireGuard entre la oficina y la VPC",
+     "texto_val": "UD06 · VPN WireGuard entre l'oficina i la VPC",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Autenticación y MFA",
+   "desc": "Demostrar quién eres: contraseñas, segundo factor y autenticación centralizada.",
+   "nombre_val": "Autenticació i MFA",
+   "desc_val": "Demostrar qui eres: contrasenyes, segon factor i autenticació centralitzada.",
+   "enlaces": [
+    {
+     "a": "gbd",
+     "ruta": "tema1-introduccion/teoria/#71-control-de-acceso-autenticación-y-cifrado",
+     "texto": "Tema 1 · Control de acceso y autenticación",
+     "texto_val": "Tema 1 · Control d'accés i autenticació",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud09-nosql/ud09-teoria/#101-autenticación-el-problema-real",
+     "texto": "UD09 · Autenticación en MongoDB",
+     "texto_val": "UD09 · Autenticació en MongoDB",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-teoria/#9-autenticación-y-control-de-acceso-ce-ra5h",
+     "texto": "UD02 · Autenticación en PHP",
+     "texto_val": "UD02 · Autenticació en PHP",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-teoria/#3-identificación-autenticación-y-autorización",
+     "texto": "UD04 · Identificación, autenticación y autorización",
+     "texto_val": "UD04 · Identificació, autenticació i autorització",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-611--autenticación-centralizada-con-freeradius",
+     "texto": "UD06 · Autenticación centralizada con FreeRADIUS",
+     "texto_val": "UD06 · Autenticació centralitzada amb FreeRADIUS",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-teoria/#4-control-de-acceso-autenticación-y-rbac",
+     "texto": "UD05 · Autenticación y RBAC en Kubernetes",
+     "texto_val": "UD05 · Autenticació i RBAC en Kubernetes",
+     "nivel": 3
+    },
+    {
+     "a": "digitalizacion",
+     "ruta": "ud06/05-5-contrasenas-y-autenticacion/#53-autenticación-multifactor-mfa",
+     "texto": "UD06 · Autenticación multifactor",
+     "texto_val": "UD06 · Autenticació multifactor",
+     "nivel": 1
+    }
+   ]
+  },
+  {
+   "nombre": "Registros (logs) y auditoría",
+   "desc": "Qué ha pasado, cuándo y quién: leer, centralizar y conservar los registros.",
+   "nombre_val": "Registres (logs) i auditoria",
+   "desc_val": "Què ha passat, quan i qui: llegir, centralitzar i conservar els registres.",
+   "enlaces": [
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-ejemplos/#ejemplo-18--leer-una-línea-del-registro-de-errores",
+     "texto": "UD01 · Leer el registro de errores",
+     "texto_val": "UD01 · Llegir el registre d'errors",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-ejemplos/#ejemplo-711--buscar-en-el-registro-de-auditoría",
+     "texto": "UD07 · Buscar en el registro de auditoría",
+     "texto_val": "UD07 · Buscar en el registre d'auditoria",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-teoria/#10-registros-logs-y-auditoría",
+     "texto": "UD04 · Registros y auditoría",
+     "texto_val": "UD04 · Registres i auditoria",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-practicas/#práctica-57--registros-centralizados-con-fluent-bit-y-loki",
+     "texto": "UD05 · Registros centralizados con Loki",
+     "texto_val": "UD05 · Registres centralitzats amb Loki",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-teoria/#2-centralizar-con-loki-y-alloy",
+     "texto": "UD03 · Centralizar con Loki y Alloy",
+     "texto_val": "UD03 · Centralitzar amb Loki i Alloy",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Tareas programadas",
+   "desc": "Que el sistema haga solo lo que se repite: copias, limpiezas e informes.",
+   "nombre_val": "Tasques programades",
+   "desc_val": "Que el sistema faça a soles el que es repetix: còpies, neteges i informes.",
+   "enlaces": [
+    {
+     "a": "bbdd",
+     "ruta": "ud08-plsql/ud08-teoria/#12-eventos-tareas-programadas",
+     "texto": "UD08 · Eventos y tareas programadas",
+     "texto_val": "UD08 · Esdeveniments i tasques programades",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-ejemplos/#ejemplo-55--copia-con-systemd-en-lugar-de-cron",
+     "texto": "UD05 · Copia con systemd en lugar de cron",
+     "texto_val": "UD05 · Còpia amb systemd en lloc de cron",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud02/ud02-teoria/#8-herramientas-de-copia-y-automatización",
+     "texto": "UD02 · Herramientas de copia y automatización",
+     "texto_val": "UD02 · Ferramentes de còpia i automatització",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-41--copia-programada-de-postgresql",
+     "texto": "UD04 · Copia programada de PostgreSQL",
+     "texto_val": "UD04 · Còpia programada de PostgreSQL",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Imágenes de contenedor y Kubernetes",
+   "desc": "Empaquetar una aplicación en una imagen y dejar que un orquestador la mantenga viva.",
+   "nombre_val": "Imatges de contenidor i Kubernetes",
+   "desc_val": "Empaquetar una aplicació en una imatge i deixar que un orquestrador la mantinga viva.",
+   "enlaces": [
+    {
+     "a": "despliegue",
+     "ruta": "ud02-motores-contenedores/ud02-teoria/#5-construir-imágenes-dockerfile",
+     "texto": "UD02 · Construir imágenes: Dockerfile",
+     "texto_val": "UD02 · Construir imatges: Dockerfile",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-teoria/#5-pods",
+     "texto": "UD03 · Pods",
+     "texto_val": "UD03 · Pods",
+     "nivel": 3
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-casos/#4-complemento-imágenes-de-contenedores-opcional",
+     "texto": "UD04 · Imágenes de contenedores seguras",
+     "texto_val": "UD04 · Imatges de contenidors segures",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud05-terminacion/ud05-teoria/#2-lo-que-sobrevive-a-kubectl-delete",
+     "texto": "UD05 · Lo que sobrevive a kubectl delete",
+     "texto_val": "UD05 · El que sobreviu a kubectl delete",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Secretos y configuración",
+   "desc": "Contraseñas y claves fuera del código: variables, ficheros protegidos y gestores de secretos.",
+   "nombre_val": "Secrets i configuració",
+   "desc_val": "Contrasenyes i claus fora del codi: variables, fitxers protegits i gestors de secrets.",
+   "enlaces": [
+    {
+     "a": "despliegue",
+     "ruta": "ud02-motores-contenedores/ud02-teoria/#7-configuración-y-secretos",
+     "texto": "UD02 · Configuración y secretos",
+     "texto_val": "UD02 · Configuració i secrets",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-teoria/#7-gestión-de-secretos",
+     "texto": "UD05 · Gestión de secretos",
+     "texto_val": "UD05 · Gestió de secrets",
+     "nivel": 3
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud04-implantacion-cms/ud04-ejemplos/#ejemplo-44--lo-que-hay-en-wp-configphp-y-para-qué",
+     "texto": "UD04 · Lo que hay en wp-config.php",
+     "texto_val": "UD04 · El que hi ha en wp-config.php",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-ejemplos/#ejemplo-77--partes-de-configphp-que-conviene-conocer",
+     "texto": "UD07 · El config.php de Nextcloud",
+     "texto_val": "UD07 · El config.php de Nextcloud",
+     "nivel": 2
     }
    ]
   }

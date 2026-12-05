@@ -16,7 +16,6 @@
   {{- if $ok -}}{{- $lista = $lista | append . -}}{{- end -}}
 {{- end -}}
 {{- if $lista -}}
-{{- partial "fp/estilos.html" . -}}
 {{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end -}}
 <section class="fpr-box fpr" aria-labelledby="fpr-t">
   <h2 id="fpr-t">{{ if .IsHome }}{{ $f.t.red }}{{ else }}{{ $f.t.conecta }}{{ end }}</h2>

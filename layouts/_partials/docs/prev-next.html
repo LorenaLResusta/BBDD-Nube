@@ -1,0 +1,5 @@
+{{- /* Sustituye al anterior/siguiente del tema por botones con etiqueta (fp/pn.html). Mismo orden que el menú lateral. */ -}}
+{{- with (partialCached "docs/menu-section" .Site) -}}
+  {{- $pages := partialCached "docs/menu-section-pages" . -}}
+  {{- partial "fp/pn.html" (dict "page" $ "prev" ($pages.Next $) "next" ($pages.Prev $)) -}}
+{{- end -}}

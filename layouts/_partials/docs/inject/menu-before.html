@@ -1,17 +1,1 @@
-{{- $f := partial "fp/datos.html" . -}}
-{{- if $f.yo.id -}}
-{{- partial "fp/estilos.html" . -}}
-<nav class="fpr-box fpr-mapa" aria-label="{{ $f.t.mapa }}">
-  <h2>{{ $f.t.mapa }}</h2>
-  <p>{{ $f.t.mapaTxt }}</p>
-  {{- range $n := slice 1 2 3 }}
-  <div class="fpr-niv" style="--c:var(--fp{{ $n }})">{{ index $f.niv $n }} · {{ index $f.cuando $n }}</div>
-  <ul>
-    {{- range where $f.d.asignaturas "nivel" $n }}
-    <li><a href="{{ cond (eq .id $f.yo.id) site.Home.RelPermalink .url }}" style="--c:var(--fp{{ $n }})" title="{{ .nombre }} · {{ .curso }}"{{ if eq .id $f.yo.id }} aria-current="page"{{ end }}><i></i>{{ .corto }}<small>{{ .curso }}</small></a></li>
-    {{- end }}
-  </ul>
-  {{- end }}
-  <a class="fpr-mas" href="{{ $f.d.portal }}">{{ $f.t.comun }} →</a>
-</nav>
-{{- end -}}
+{{- partial "fp/menu.html" . -}}

@@ -31,7 +31,6 @@ defaultContentLanguage = "es"
   BookComments = false
   BookPortableLinks = 'warning'
   BookDateFormat = '02/01/2006'
-  BookRepo = 'https://github.com/LorenaLResusta/BBDD-Nube'
 
 [markup]
   [markup.goldmark.renderer]
