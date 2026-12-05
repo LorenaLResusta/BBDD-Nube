@@ -29,11 +29,11 @@
       {{- range $n := slice 1 2 3 }}{{ with where $c.enlaces "nivel" $n }}
       <li style="--c:var(--fp{{ $n }})"><b>{{ index $f.niv $n }} <small>· {{ index $f.cuando $n }}</small></b>
         <ul>
-          {{- range . }}{{ $a := index $urls .a }}{{ $txt := cond $val (.texto_val | default .texto) .texto }}{{ $sin := index (split .ruta "#") 0 }}
+          {{- range . }}{{ $a := index $urls .a }}{{ $txt := cond $val (.texto_val | default .texto) .texto }}
           {{- if eq .a $yo }}
-          <li class="fpr-aqui">{{ $f.t.aqui }}: <a href="{{ if not $val }}{{ site.Home.RelPermalink }}{{ .ruta }}{{ else if $f.yo.val }}{{ site.Home.RelPermalink }}{{ $sin }}{{ else }}{{ $f.yo.url }}{{ .ruta }}{{ end }}">{{ $txt }}</a></li>
+          <li class="fpr-aqui">{{ $f.t.aqui }}: <a href="{{ if $val }}{{ $f.yo.url }}{{ else }}{{ site.Home.RelPermalink }}{{ end }}{{ .ruta }}">{{ $txt }}</a></li>
           {{- else }}
-          <li><a href="{{ if and $val $a.val }}{{ $a.url }}val/{{ $sin }}{{ else }}{{ $a.url }}{{ .ruta }}{{ end }}"><strong>{{ $a.corto }}</strong>{{ $txt }}</a></li>
+          <li><a href="{{ $a.url }}{{ .ruta }}"><strong>{{ $a.corto }}</strong>{{ $txt }}</a></li>
           {{- end }}
           {{- end }}
         </ul>
