@@ -1,0 +1,47 @@
+{{- /* «Conecta con otras asignaturas»: conceptos de esta unidad que se trabajan en otros módulos. En la portada, todos los de la asignatura. */ -}}
+{{- $f := partial "fp/datos.html" . -}}
+{{- $yo := $f.yo.id -}}
+{{- $val := eq site.Language.Lang "val" -}}
+{{- /* Webs cuya versión valenciana no sigue la estructura castellana: en valenciano solo la portada muestra el bloque y los enlaces propios van al castellano */ -}}
+{{- $espejo := or (not $val) $f.yo.val -}}
+{{- if $yo -}}
+{{- $rel := strings.TrimPrefix site.Home.RelPermalink .RelPermalink -}}
+{{- $seg := index (split $rel "/") 0 -}}
+{{- $lista := slice -}}
+{{- range $f.d.conceptos -}}
+  {{- $mios := where .enlaces "a" $yo -}}
+  {{- $ok := false -}}
+  {{- if $.IsHome -}}{{- $ok = gt (len $mios) 0 -}}
+  {{- else if and $seg $espejo -}}{{- range $mios -}}{{- $s := index (split (index (split .ruta "#") 0) "/") 0 -}}{{- if eq $s $seg -}}{{- $ok = true -}}{{- end -}}{{- end -}}{{- end -}}
+  {{- if $ok -}}{{- $lista = $lista | append . -}}{{- end -}}
+{{- end -}}
+{{- if $lista -}}
+{{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end -}}
+<section class="fpr-box fpr" aria-labelledby="fpr-t">
+  <h2 id="fpr-t">{{ if .IsHome }}{{ $f.t.red }}{{ else }}{{ $f.t.conecta }}{{ end }}</h2>
+  <p>{{ if .IsHome }}{{ $f.t.redTxt }}{{ else }}{{ $f.t.conectaTxt }}{{ end }}{{ with $f.t.nota }} {{ . }}{{ end }}</p>
+  {{- range $i, $c := $lista }}
+  <details{{ if and (eq $i 0) (not $.IsHome) }} open{{ end }}>
+    <summary>{{ cond $val ($c.nombre_val | default $c.nombre) $c.nombre }}<span aria-hidden="true">{{ range $n := slice 1 2 3 }}{{ if where $c.enlaces "nivel" $n }}<i style="--c:var(--fp{{ $n }})"></i>{{ end }}{{ end }}</span></summary>
+    <p>{{ cond $val ($c.desc_val | default $c.desc) $c.desc }}</p>
+    <ol class="fpr-ruta">
+      {{- range $n := slice 1 2 3 }}{{ with where $c.enlaces "nivel" $n }}
+      <li style="--c:var(--fp{{ $n }})"><b>{{ index $f.niv $n }} <small>· {{ index $f.cuando $n }}</small></b>
+        <ul>
+          {{- range . }}{{ $a := index $urls .a }}{{ $txt := cond $val (.texto_val | default .texto) .texto }}
+          {{- if eq .a $yo }}
+          <li class="fpr-aqui">{{ $f.t.aqui }}: <a href="{{ if $val }}{{ $f.yo.url }}{{ else }}{{ site.Home.RelPermalink }}{{ end }}{{ .ruta }}">{{ $txt }}</a></li>
+          {{- else }}
+          <li><a href="{{ $a.url }}{{ .ruta }}"><strong>{{ $a.corto }}</strong>{{ $txt }}</a></li>
+          {{- end }}
+          {{- end }}
+        </ul>
+      </li>
+      {{- end }}{{ end }}
+    </ol>
+  </details>
+  {{- end }}
+  <p class="fpr-pie"><a href="{{ $f.d.portal }}">{{ $f.t.ver }} →</a></p>
+</section>
+{{- end -}}
+{{- end -}}
