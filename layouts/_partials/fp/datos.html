@@ -1,5 +1,5 @@
 {{- /* Red de asignaturas de FP: devuelve la asignatura actual, el idioma y los textos. Datos en data/fp_red.json (igual en todas las webs). */ -}}
-{{- $d := site.Data.fp_red -}}
+{{- $d := hugo.Data.fp_red -}}
 {{- $yo := dict -}}
 {{- range $d.asignaturas -}}{{- if strings.HasPrefix site.Home.RelPermalink (urls.Parse .url).Path -}}{{- $yo = . -}}{{- end -}}{{- end -}}
 {{- $l := site.Language.Lang -}}

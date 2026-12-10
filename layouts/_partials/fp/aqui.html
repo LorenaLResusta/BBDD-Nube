@@ -9,7 +9,7 @@
     {{- if eq (len $parts) 1 -}}
       {{- $url = printf "%s%s" site.Home.RelPermalink $path -}}
     {{- else -}}
-      {{- $m := index (site.Data.fp_anclas_en | default dict) $path | default dict -}}
+      {{- $m := index (hugo.Data.fp_anclas_en | default dict) $path | default dict -}}
       {{- with index $m (index $parts 1) -}}{{- $url = printf "%s%s#%s" site.Home.RelPermalink $path . -}}{{- end -}}
     {{- end -}}
   {{- end -}}
