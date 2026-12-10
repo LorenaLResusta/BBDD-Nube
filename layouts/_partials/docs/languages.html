@@ -1,0 +1,18 @@
+{{- /* Selector de idioma desplegable. Si la página no está traducida, lleva a la portada de ese idioma. */ -}}
+{{- $translations := dict -}}
+{{- if not (default false .Site.Params.BookTranslatedOnly) -}}
+  {{- range .Site.Home.Translations -}}{{- $translations = merge $translations (dict .Language.Name .) -}}{{- end -}}
+{{- end -}}
+{{- range .Translations -}}{{- $translations = merge $translations (dict .Language.Name .) -}}{{- end -}}
+{{- $translations = merge $translations (dict .Site.Language.Name .) -}}
+{{- $etq := dict "es" "Idioma" "val" "Idioma" "en" "Language" "ar" "اللغة" -}}
+<div class="fpr-lang">
+  <svg class="book-icon" aria-hidden="true">{{ partial "docs/icon" "translate" }}</svg>
+  <label class="fpr-sr" for="fpr-idioma">{{ index $etq .Site.Language.Lang | default "Idioma" }}</label>
+  <select id="fpr-idioma" onchange="if(this.value)location.href=this.value">
+    {{- range hugo.Sites }}{{ with index $translations .Language.Name }}
+    <option value="{{ cond hugo.IsMultihost .Permalink .RelPermalink }}" lang="{{ .Language.Lang }}"{{ if eq .Language.Name $.Site.Language.Name }} selected{{ end }}>{{ .Language.Label }}</option>
+    {{- end }}{{ end }}
+  </select>
+</div>
+<noscript><ul class="book-languages">{{ range hugo.Sites }}{{ with index $translations .Language.Name }}<li><a href="{{ .RelPermalink }}">{{ .Language.Label }}</a></li>{{ end }}{{ end }}</ul></noscript>

@@ -1,0 +1,50 @@
+{{- /* «Entre asignaturas»: al principio de cada apartado, para cada concepto de esta unidad, dónde se ve su versión más básica y dónde se amplía. */ -}}
+{{- $f := partial "fp/datos.html" . -}}
+{{- $yo := $f.yo.id -}}
+{{- $val := eq site.Language.Lang "val" -}}
+{{- $espejo := or (not $val) $f.yo.val -}}
+{{- if and $yo $espejo (not .IsHome) -}}
+{{- $rel := strings.TrimPrefix site.Home.RelPermalink .RelPermalink -}}
+{{- $seg := index (split $rel "/") 0 -}}
+{{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end -}}
+{{- $L := $f.yo.nivel -}}
+{{- $exactas := slice -}}{{- $unidad := slice -}}
+{{- range $f.d.conceptos -}}
+  {{- $c := . -}}{{- $ex := false -}}{{- $un := false -}}
+  {{- range where $c.enlaces "a" $yo -}}
+    {{- $p := index (split .ruta "#") 0 -}}
+    {{- if eq $p $rel -}}{{- $ex = true -}}{{- end -}}
+    {{- if and $seg (eq (index (split $p "/") 0) $seg) -}}{{- $un = true -}}{{- end -}}
+  {{- end -}}
+  {{- if $ex -}}{{- $exactas = $exactas | append $c -}}{{- else if $un -}}{{- $unidad = $unidad | append $c -}}{{- end -}}
+{{- end -}}
+{{- $lista := $exactas | append $unidad -}}
+{{- if $lista -}}
+<details class="fpr-box fpr-entre" open>
+  <summary>{{ $f.t.entre }} <span class="fpr-n">{{ len $lista }}</span></summary>
+  <p>{{ $f.t.entreTxt }}{{ with $f.t.nota }} {{ . }}{{ end }}</p>
+  <ul>
+  {{- range $lista }}
+    {{- $c := . -}}
+    {{- $antes := slice -}}{{- $despues := slice -}}{{- $iguales := slice -}}
+    {{- range $c.enlaces -}}{{- if ne .a $yo -}}
+      {{- if lt .nivel $L -}}{{- $antes = $antes | append . -}}{{- else if gt .nivel $L -}}{{- $despues = $despues | append . -}}{{- else -}}{{- $iguales = $iguales | append . -}}{{- end -}}
+    {{- end -}}{{- end -}}
+    {{- $b := dict -}}{{- $etqB := $f.t.basico -}}
+    {{- if $antes -}}{{- $b = index $antes 0 -}}{{- else if $iguales -}}{{- $b = index $iguales 0 -}}{{- $etqB = $f.t.tambien -}}{{- end -}}
+    <li>
+      <b style="--c:var(--fp{{ $L }})">{{ cond $val ($c.nombre_val | default $c.nombre) $c.nombre }}</b>
+      <span class="fpr-pasos">
+      {{- with $b.a }}{{ $a := index $urls . }}
+        <a class="fpr-antes" href="{{ $a.url }}{{ $b.ruta }}" style="--c:var(--fp{{ $b.nivel }})"><small><span aria-hidden="true">←</span> {{ $etqB }} {{ $a.corto }}</small>{{ cond $val ($b.texto_val | default $b.texto) $b.texto }}</a>
+      {{- end }}
+      {{- with $despues }}{{ $d := index . 0 }}{{ $a := index $urls $d.a }}
+        <a class="fpr-despues" href="{{ $a.url }}{{ $d.ruta }}" style="--c:var(--fp{{ $d.nivel }})"><small>{{ $f.t.avanzado }} {{ $a.corto }} <span aria-hidden="true">→</span></small>{{ cond $val ($d.texto_val | default $d.texto) $d.texto }}</a>
+      {{- end }}
+      </span>
+    </li>
+  {{- end }}
+  </ul>
+</details>
+{{- end -}}
+{{- end -}}

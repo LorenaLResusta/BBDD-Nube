@@ -1,0 +1,12 @@
+{{- /* Botones Anterior / Siguiente. Recibe dict "prev" "next" "page". */ -}}
+{{- $f := partial "fp/datos.html" .page -}}
+{{- if or .prev .next -}}
+<nav class="fpr-pn" aria-label="{{ $f.t.pn }}">
+  {{- with .prev }}
+  <a class="fpr-pn-a" rel="prev" href="{{ .RelPermalink }}"><small><span aria-hidden="true">←</span> {{ $f.t.ant }}</small><span>{{ .LinkTitle }}</span></a>
+  {{- else }}<span></span>{{ end }}
+  {{- with .next }}
+  <a class="fpr-pn-s" rel="next" href="{{ .RelPermalink }}"><small>{{ $f.t.sig }} <span aria-hidden="true">→</span></small><span>{{ .LinkTitle }}</span></a>
+  {{- end }}
+</nav>
+{{- end -}}

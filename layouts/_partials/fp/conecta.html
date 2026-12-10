@@ -1,0 +1,65 @@
+{{- /* «Conecta con otras asignaturas»: conceptos de esta unidad que se trabajan en otros módulos, con su teoría y sus prácticas por nivel.
+     En una página de prácticas: «Conceptos que trabajas en esta práctica» (solo los de sus prácticas). En la portada, todos los de la asignatura. */ -}}
+{{- $f := partial "fp/datos.html" . -}}
+{{- $yo := $f.yo.id -}}
+{{- $val := eq site.Language.Lang "val" -}}
+{{- /* Webs cuya versión valenciana no sigue la estructura castellana: en valenciano solo la portada muestra el bloque y los enlaces propios van al castellano */ -}}
+{{- $espejo := or (not $val) $f.yo.val -}}
+{{- if $yo -}}
+{{- $rel := strings.TrimPrefix site.Home.RelPermalink .RelPermalink -}}
+{{- $seg := index (split $rel "/") 0 -}}
+{{- /* ¿Es una página de prácticas de esta asignatura? */ -}}
+{{- $prac := slice -}}{{- $aquiP := dict -}}
+{{- if and (not .IsHome) $espejo $rel -}}
+  {{- range $f.d.conceptos -}}
+    {{- $c := . -}}{{- $p := slice -}}
+    {{- range where (.practicas | default slice) "a" $yo -}}{{- if eq (index (split .ruta "#") 0) $rel -}}{{- $p = $p | append . -}}{{- end -}}{{- end -}}
+    {{- if $p -}}{{- $prac = $prac | append $c -}}{{- $aquiP = merge $aquiP (dict $c.nombre $p) -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $lista := $prac -}}
+{{- if not $prac -}}
+{{- range $f.d.conceptos -}}
+  {{- $mios := where .enlaces "a" $yo -}}
+  {{- $ok := false -}}
+  {{- if $.IsHome -}}{{- $ok = gt (len $mios) 0 -}}
+  {{- else if and $seg $espejo -}}{{- range $mios -}}{{- $s := index (split (index (split .ruta "#") 0) "/") 0 -}}{{- if eq $s $seg -}}{{- $ok = true -}}{{- end -}}{{- end -}}{{- end -}}
+  {{- if $ok -}}{{- $lista = $lista | append . -}}{{- end -}}
+{{- end -}}
+{{- end -}}
+{{- if $lista -}}
+{{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end -}}
+<section class="fpr-box fpr" aria-labelledby="fpr-t">
+  <h2 id="fpr-t">{{ if $prac }}{{ $f.t.enPrac }}{{ else if .IsHome }}{{ $f.t.red }}{{ else }}{{ $f.t.conecta }}{{ end }}</h2>
+  <p>{{ if $prac }}{{ $f.t.enPracTxt }}{{ else if .IsHome }}{{ $f.t.redTxt }}{{ else }}{{ $f.t.conectaTxt }}{{ end }}{{ with $f.t.nota }} {{ . }}{{ end }}</p>
+  {{- range $i, $c := $lista }}
+  <details{{ if or $prac (and (eq $i 0) (not $.IsHome)) }} open{{ end }}>
+    <summary>{{ cond $val ($c.nombre_val | default $c.nombre) $c.nombre }}<span aria-hidden="true">{{ range $n := slice 1 2 3 }}{{ if or (where $c.enlaces "nivel" $n) (where ($c.practicas | default slice) "nivel" $n) }}<i style="--c:var(--fp{{ $n }})"></i>{{ end }}{{ end }}</span></summary>
+    <p>{{ cond $val ($c.desc_val | default $c.desc) $c.desc }}</p>
+    {{- with index $aquiP $c.nombre }}
+    <p class="fpr-en"><b>{{ $f.t.estaPag }}:</b> {{ range $k, $x := . }}{{ if $k }} · {{ end }}<a href="{{ partial "fp/aqui.html" (dict "f" $f "ruta" $x.ruta) }}">{{ cond $val ($x.texto_val | default $x.texto) $x.texto }}</a>{{ end }}</p>
+    {{- end }}
+    {{- range $bloque := slice "enlaces" "practicas" }}{{ with index $c $bloque }}
+    <p class="fpr-sub">{{ if eq $bloque "enlaces" }}{{ $f.t.teoria }}{{ else }}{{ $f.t.practica }}{{ end }}</p>
+    <ol class="fpr-ruta">
+      {{- $todo := . }}{{ range $n := slice 1 2 3 }}{{ with where $todo "nivel" $n }}
+      <li style="--c:var(--fp{{ $n }})"><b>{{ index $f.niv $n }} <small>· {{ index $f.cuando $n }}</small></b>
+        <ul>
+          {{- range . }}{{ $a := index $urls .a }}{{ $txt := cond $val (.texto_val | default .texto) .texto }}
+          {{- if eq .a $yo }}
+          <li class="fpr-aqui">{{ if or (eq $bloque "enlaces") (eq (index (split .ruta "#") 0) $rel) }}{{ $f.t.aqui }}{{ else }}{{ $a.corto }}{{ end }}: <a href="{{ partial "fp/aqui.html" (dict "f" $f "ruta" .ruta) }}">{{ $txt }}</a></li>
+          {{- else }}
+          <li><a href="{{ $a.url }}{{ .ruta }}"><strong>{{ $a.corto }}</strong>{{ $txt }}</a></li>
+          {{- end }}
+          {{- end }}
+        </ul>
+      </li>
+      {{- end }}{{ end }}
+    </ol>
+    {{- end }}{{ end }}
+  </details>
+  {{- end }}
+  <p class="fpr-pie"><a href="{{ $f.d.portal }}">{{ $f.t.ver }} →</a></p>
+</section>
+{{- end -}}
+{{- end -}}
