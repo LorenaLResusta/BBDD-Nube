@@ -1,0 +1,17 @@
+{{- /* Enlace a una ruta de esta asignatura. Español: mismo sitio. Valenciano: apuntes en castellano. Inglés: página traducida con el ancla equivalente (data/fp_anclas_en.json) si existe; si no, apuntes en castellano. */ -}}
+{{- $f := .f -}}{{- $ruta := .ruta -}}{{- $l := site.Language.Lang -}}
+{{- $url := printf "%s%s" $f.yo.url $ruta -}}
+{{- if eq $l "es" -}}
+  {{- $url = printf "%s%s" site.Home.RelPermalink $ruta -}}
+{{- else if ne $l "val" -}}
+  {{- $parts := split $ruta "#" -}}{{- $path := index $parts 0 -}}
+  {{- with site.GetPage (printf "/%s" (strings.TrimSuffix "/" $path)) -}}
+    {{- if eq (len $parts) 1 -}}
+      {{- $url = printf "%s%s" site.Home.RelPermalink $path -}}
+    {{- else -}}
+      {{- $m := index (site.Data.fp_anclas_en | default dict) $path | default dict -}}
+      {{- with index $m (index $parts 1) -}}{{- $url = printf "%s%s#%s" site.Home.RelPermalink $path . -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

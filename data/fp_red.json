@@ -172,6 +172,78 @@
      "texto_val": "UD03 · JOIN i agregats des de PHP",
      "nivel": 2
     }
+   ],
+   "practicas": [
+    {
+     "a": "gbd",
+     "ruta": "tema3-diseno-fisico/practicas/#práctica-31--primeras-tablas-y-restricciones-en-oracle",
+     "texto": "Práctica 3.1 · Primeras tablas y restricciones en Oracle",
+     "texto_val": "Práctica 3.1 · Primeras tablas y restricciones en Oracle",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema4-consultas/una-tabla-practicas/#práctica-41--primeras-consultas-y-herramientas",
+     "texto": "Práctica 4.1 · Primeras consultas y herramientas",
+     "texto_val": "Práctica 4.1 · Primeras consultas y herramientas",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema5-modificacion/dml-practicas/#práctica-52--copias-históricos-e-insert--select",
+     "texto": "Práctica 5.2 · Copias, históricos e INSERT … SELECT",
+     "texto_val": "Práctica 5.2 · Copias, históricos e INSERT … SELECT",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud05-ddl-dcl/ud05-practicas/#práctica-51--primeras-tablas-y-restricciones-en-oracle",
+     "texto": "Práctica 5.1 · Primeras tablas y restricciones en Oracle",
+     "texto_val": "Práctica 5.1 · Primeras tablas y restricciones en Oracle",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud06-consultas/ud06-practicas/#práctica-61--primeras-consultas-y-herramientas",
+     "texto": "Práctica 6.1 · Primeras consultas y herramientas",
+     "texto_val": "Práctica 6.1 · Primeras consultas y herramientas",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud07-dml-transacciones/ud07-practicas/#práctica-72--copias-históricos-e-insert--select",
+     "texto": "Práctica 7.2 · Copias, históricos e INSERT … SELECT",
+     "texto_val": "Práctica 7.2 · Copias, históricos e INSERT … SELECT",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-practicas/#práctica-13--mariadb-y-acceso-desde-php",
+     "texto": "Práctica 1.3 · MariaDB y acceso desde PHP",
+     "texto_val": "Práctica 1.3 · MariaDB y acceso desde PHP",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-32--un-instalador-en-php",
+     "texto": "Práctica 3.2 · Un instalador en PHP",
+     "texto_val": "Práctica 3.2 · Un instalador en PHP",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud04-bases-datos/ud04-practicas/#práctica-41--rds-postgresql-con-opentofu",
+     "texto": "Práctica 4.1 · RDS PostgreSQL con OpenTofu",
+     "texto_val": "Práctica 4.1 · RDS PostgreSQL con OpenTofu",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud04-bases-datos/ud04-practicas/#práctica-42--usuarios-tls-y-auditoría",
+     "texto": "Práctica 4.2 · Usuarios, TLS y auditoría",
+     "texto_val": "Práctica 4.2 · Usuarios, TLS y auditoría",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -229,6 +301,43 @@
      "texto_val": "UD06 · Un punt propi de l'API REST",
      "nivel": 2
     }
+   ],
+   "practicas": [
+    {
+     "a": "bbdd",
+     "ruta": "ud08-plsql/ud08-practicas/#práctica-83--procedimiento-de-matrícula-con-excepciones",
+     "texto": "Práctica 8.3 · Procedimiento de matrícula con excepciones",
+     "texto_val": "Práctica 8.3 · Procedimiento de matrícula con excepciones",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud08-plsql/ud08-practicas/#práctica-85--disparadores-de-integridad-y-auditoría",
+     "texto": "Práctica 8.5 · Disparadores de integridad y auditoría",
+     "texto_val": "Práctica 8.5 · Disparadores de integridad y auditoría",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-practicas/#práctica-12--php-fpm-con-un-pool-por-aplicación",
+     "texto": "Práctica 1.2 · PHP-FPM con un pool por aplicación",
+     "texto_val": "Práctica 1.2 · PHP-FPM con un pool por aplicación",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-practicas/#práctica-21--primeros-scripts-php-dentro-de-html",
+     "texto": "Práctica 2.1 · Primeros scripts: PHP dentro de HTML",
+     "texto_val": "Práctica 2.1 · Primeros scripts: PHP dentro de HTML",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-32--un-instalador-en-php",
+     "texto": "Práctica 3.2 · Un instalador en PHP",
+     "texto_val": "Práctica 3.2 · Un instalador en PHP",
+     "nivel": 2
+    }
    ]
   },
   {
@@ -279,6 +388,57 @@
      "texto_val": "UD05 · Restriccions d'integritat",
      "nivel": 1
     }
+   ],
+   "practicas": [
+    {
+     "a": "gbd",
+     "ruta": "tema2-diseno-logico/relacional-practicas/#práctica-216--simulador-de-integridad-referencial",
+     "texto": "Práctica 2.16 · Simulador de integridad referencial",
+     "texto_val": "Práctica 2.16 · Simulador de integridad referencial",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema5-modificacion/dml-practicas/#práctica-54--laboratorio-de-transacciones",
+     "texto": "Práctica 5.4 · Laboratorio de transacciones",
+     "texto_val": "Práctica 5.4 · Laboratorio de transacciones",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema5-modificacion/dml-practicas/#práctica-55--dos-sesiones-un-dato-concurrencia-y-bloqueos",
+     "texto": "Práctica 5.5 · Dos sesiones, un dato: concurrencia y bloqueos",
+     "texto_val": "Práctica 5.5 · Dos sesiones, un dato: concurrencia y bloqueos",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud03-modelo-relacional/ud03-practicas/#práctica-32--simulador-de-integridad-referencial",
+     "texto": "Práctica 3.2 · Simulador de integridad referencial",
+     "texto_val": "Práctica 3.2 · Simulador de integridad referencial",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud07-dml-transacciones/ud07-practicas/#práctica-74--laboratorio-de-transacciones",
+     "texto": "Práctica 7.4 · Laboratorio de transacciones",
+     "texto_val": "Práctica 7.4 · Laboratorio de transacciones",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud07-dml-transacciones/ud07-practicas/#práctica-75--dos-sesiones-un-dato-concurrencia-y-bloqueos",
+     "texto": "Práctica 7.5 · Dos sesiones, un dato: concurrencia y bloqueos",
+     "texto_val": "Práctica 7.5 · Dos sesiones, un dato: concurrencia y bloqueos",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-35--cobro-de-cuotas-con-transacciones",
+     "texto": "Práctica 3.5 · Cobro de cuotas con transacciones",
+     "texto_val": "Práctica 3.5 · Cobro de cuotas con transacciones",
+     "nivel": 2
+    }
    ]
   },
   {
@@ -314,6 +474,15 @@
      "texto": "UD03 · Mínimo privilegio frente a la inyección SQL",
      "texto_val": "UD03 · Mínim privilegi davant de la injecció SQL",
      "nivel": 2
+    }
+   ],
+   "practicas": [
+    {
+     "a": "bbdd",
+     "ruta": "ud05-ddl-dcl/ud05-practicas/#práctica-57--usuarios-roles-y-privilegios-en-edugest",
+     "texto": "Práctica 5.7 · Usuarios, roles y privilegios en EduGest",
+     "texto_val": "Práctica 5.7 · Usuarios, roles y privilegios en EduGest",
+     "nivel": 1
     }
    ]
   },
@@ -358,6 +527,43 @@
      "texto_val": "UD02 · Proves de rendiment amb k6",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "gbd",
+     "ruta": "tema3-diseno-fisico/practicas/#práctica-36--índices-y-secuencias-en-edugest",
+     "texto": "Práctica 3.6 · Índices y secuencias en EduGest",
+     "texto_val": "Práctica 3.6 · Índices y secuencias en EduGest",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema4-consultas/resumen-practicas/#práctica-410--optimización-medir-antes-y-después",
+     "texto": "Práctica 4.10 · Optimización: medir antes y después",
+     "texto_val": "Práctica 4.10 · Optimización: medir antes y después",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud05-ddl-dcl/ud05-practicas/#práctica-56--índices-vistas-y-secuencias-en-edugest",
+     "texto": "Práctica 5.6 · Índices, vistas y secuencias en EduGest",
+     "texto_val": "Práctica 5.6 · Índices, vistas y secuencias en EduGest",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud06-consultas/ud06-practicas-avanzadas/#práctica-611--optimización-medir-antes-y-después",
+     "texto": "Práctica 6.11 · Optimización: medir antes y después",
+     "texto_val": "Práctica 6.11 · Optimización: medir antes y después",
+     "nivel": 1
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-practicas/#práctica-34--rendimiento-de-nodos-y-contenedores",
+     "texto": "Práctica 3.4 · Rendimiento de nodos y contenedores",
+     "texto_val": "Práctica 3.4 · Rendimiento de nodos y contenedores",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -392,6 +598,36 @@
      "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-36--usuarios-de-la-aplicación-en-la-base-de-datos",
      "texto": "UD03 · Usuarios de la aplicación en MariaDB",
      "texto_val": "UD03 · Usuaris de l'aplicació en MariaDB",
+     "nivel": 2
+    }
+   ],
+   "practicas": [
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-practicas/#práctica-25--inicio-de-sesión-con-roles",
+     "texto": "Práctica 2.5 · Inicio de sesión con roles",
+     "texto_val": "Práctica 2.5 · Inicio de sesión con roles",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud01/ud01-practicas/#práctica-14--contraseñas-y-detección-de-fuerza-bruta",
+     "texto": "Práctica 1.4 · Contraseñas y detección de fuerza bruta",
+     "texto_val": "Práctica 1.4 · Contraseñas y detección de fuerza bruta",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud03/ud03-practicas/#práctica-31--funciones-hash-e-integridad",
+     "texto": "Práctica 3.1 · Funciones hash e integridad",
+     "texto_val": "Práctica 3.1 · Funciones hash e integridad",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud03/ud03-practicas/#práctica-34--almacenamiento-seguro-de-contraseñas",
+     "texto": "Práctica 3.4 · Almacenamiento seguro de contraseñas",
+     "texto_val": "Práctica 3.4 · Almacenamiento seguro de contraseñas",
      "nivel": 2
     }
    ]
@@ -435,6 +671,43 @@
      "ruta": "ud02-validacion-sistema/ud02-teoria/#63-pruebas-de-seguridad-con-owasp-zap",
      "texto": "UD02 · Pruebas con OWASP ZAP",
      "texto_val": "UD02 · Proves amb OWASP ZAP",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-practicas/#práctica-24--cookies-y-sesiones",
+     "texto": "Práctica 2.4 · Cookies y sesiones",
+     "texto_val": "Práctica 2.4 · Cookies y sesiones",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-practicas/#práctica-25--inicio-de-sesión-con-roles",
+     "texto": "Práctica 2.5 · Inicio de sesión con roles",
+     "texto_val": "Práctica 2.5 · Inicio de sesión con roles",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-34--inyección-sql-ataque-y-defensa",
+     "texto": "Práctica 3.4 · Inyección SQL: ataque y defensa",
+     "texto_val": "Práctica 3.4 · Inyección SQL: ataque y defensa",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-66--proxy-inverso-con-nginx-tls-y-waf",
+     "texto": "Práctica 6.6 · Proxy inverso con Nginx, TLS y WAF",
+     "texto_val": "Práctica 6.6 · Proxy inverso con Nginx, TLS y WAF",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud02-validacion-sistema/ud02-practicas/#práctica-25--prueba-de-seguridad-con-owasp-zap",
+     "texto": "Práctica 2.5 · Prueba de seguridad con OWASP ZAP",
+     "texto_val": "Práctica 2.5 · Prueba de seguridad con OWASP ZAP",
      "nivel": 3
     }
    ]
@@ -515,6 +788,78 @@
      "texto_val": "UD02 · HTTPS amb domini propi en el núvol",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-practicas/#práctica-11--apache-y-hosts-virtuales",
+     "texto": "Práctica 1.1 · Apache y hosts virtuales",
+     "texto_val": "Práctica 1.1 · Apache y hosts virtuales",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-practicas/#práctica-14--https-y-endurecimiento",
+     "texto": "Práctica 1.4 · HTTPS y endurecimiento",
+     "texto_val": "Práctica 1.4 · HTTPS y endurecimiento",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-practicas/#práctica-15--el-mismo-sitio-con-nginx",
+     "texto": "Práctica 1.5 · El mismo sitio con Nginx",
+     "texto_val": "Práctica 1.5 · El mismo sitio con Nginx",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud03/ud03-practicas/#práctica-36--servidor-https-con-nginx",
+     "texto": "Práctica 3.6 · Servidor HTTPS con Nginx",
+     "texto_val": "Práctica 3.6 · Servidor HTTPS con Nginx",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud03/ud03-practicas/#práctica-37--análisis-de-la-configuración-tls",
+     "texto": "Práctica 3.7 · Análisis de la configuración TLS",
+     "texto_val": "Práctica 3.7 · Análisis de la configuración TLS",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-66--proxy-inverso-con-nginx-tls-y-waf",
+     "texto": "Práctica 6.6 · Proxy inverso con Nginx, TLS y WAF",
+     "texto_val": "Práctica 6.6 · Proxy inverso con Nginx, TLS y WAF",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud02-motores-contenedores/ud02-practicas/#práctica-26--registro-privado-con-tls-y-autenticación",
+     "texto": "Práctica 2.6 · Registro privado con TLS y autenticación",
+     "texto_val": "Práctica 2.6 · Registro privado con TLS y autenticación",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/ud04-practicas/#práctica-45--gateway-api-con-traefik-y-https",
+     "texto": "Práctica 4.5 · Gateway API con Traefik y HTTPS",
+     "texto_val": "Práctica 4.5 · Gateway API con Traefik y HTTPS",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud02-almacenamiento-objetos/ud02-practicas/#práctica-23--carteles-públicos-por-https-con-cloudfront",
+     "texto": "Práctica 2.3 · Carteles públicos por HTTPS con CloudFront",
+     "texto_val": "Práctica 2.3 · Carteles públicos por HTTPS con CloudFront",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud03-bloques-ficheros/ud03-practicas/#práctica-33--efs-compartido-con-tls-y-solo-lectura",
+     "texto": "Práctica 3.3 · EFS compartido, con TLS y solo lectura",
+     "texto_val": "Práctica 3.3 · EFS compartido, con TLS y solo lectura",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -558,6 +903,29 @@
      "texto_val": "UD02 · Configuració i secrets",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "iaw",
+     "ruta": "ud04-implantacion-cms/ud04-practicas/#práctica-42--wordpress-con-docker-compose-y-wp-cli",
+     "texto": "Práctica 4.2 · WordPress con Docker Compose y WP-CLI",
+     "texto_val": "Práctica 4.2 · WordPress con Docker Compose y WP-CLI",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud02-motores-contenedores/ud02-practicas/#práctica-27--primera-aplicación-con-docker-compose",
+     "texto": "Práctica 2.7 · Primera aplicación con Docker Compose",
+     "texto_val": "Práctica 2.7 · Primera aplicación con Docker Compose",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud02-motores-contenedores/ud02-practicas/#práctica-28--mitienda-con-docker-compose",
+     "texto": "Práctica 2.8 · MiTienda con Docker Compose",
+     "texto_val": "Práctica 2.8 · MiTienda con Docker Compose",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -599,6 +967,50 @@
      "ruta": "ud04-backup-actualizaciones/ud04-teoria/#8-actualizar-sin-perder-datos",
      "texto": "UD04 · Actualizar sin perder datos",
      "texto_val": "UD04 · Actualitzar sense perdre dades",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-practicas/#práctica-56--actualizaciones-e-informes-de-acceso",
+     "texto": "Práctica 5.6 · Actualizaciones e informes de acceso",
+     "texto_val": "Práctica 5.6 · Actualizaciones e informes de acceso",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud01/ud01-practicas/#práctica-16--vulnerabilidades-conocidas-del-sistema",
+     "texto": "Práctica 1.6 · Vulnerabilidades conocidas del sistema",
+     "texto_val": "Práctica 1.6 · Vulnerabilidades conocidas del sistema",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-practicas/#práctica-34--actualización-progresiva-y-vuelta-atrás",
+     "texto": "Práctica 3.4 · Actualización progresiva y vuelta atrás",
+     "texto_val": "Práctica 3.4 · Actualización progresiva y vuelta atrás",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-practicas/#práctica-52--análisis-de-vulnerabilidades-y-sbom-con-trivy",
+     "texto": "Práctica 5.2 · Análisis de vulnerabilidades y SBOM con Trivy",
+     "texto_val": "Práctica 5.2 · Análisis de vulnerabilidades y SBOM con Trivy",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-44--vulnerabilidades-y-versiones-nuevas",
+     "texto": "Práctica 4.4 · Vulnerabilidades y versiones nuevas",
+     "texto_val": "Práctica 4.4 · Vulnerabilidades y versiones nuevas",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-45--actualización-en-producción-sin-pérdida-de-datos",
+     "texto": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
+     "texto_val": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
      "nivel": 3
     }
    ]
@@ -651,6 +1063,57 @@
      "texto_val": "UD04 · RPO, RTO, pg_dump i Velero",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "gbd",
+     "ruta": "tema6-aseguramiento/practicas/#práctica-61--copia-lógica-de-edugest-y-restauración",
+     "texto": "Práctica 6.1 · Copia lógica de EduGest y restauración",
+     "texto_val": "Práctica 6.1 · Copia lógica de EduGest y restauración",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud05-administracion-cms/ud05-practicas/#práctica-54--copias-de-seguridad-y-restauración",
+     "texto": "Práctica 5.4 · Copias de seguridad y restauración",
+     "texto_val": "Práctica 5.4 · Copias de seguridad y restauración",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud02/ud02-practicas/#práctica-23--instantáneas-lvm-y-copias-incrementales-con-tar",
+     "texto": "Práctica 2.3 · Instantáneas LVM y copias incrementales con tar",
+     "texto_val": "Práctica 2.3 · Instantáneas LVM y copias incrementales con tar",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud02/ud02-practicas/#práctica-24--copias-remotas-con-historial-usando-rsync",
+     "texto": "Práctica 2.4 · Copias remotas con historial usando rsync",
+     "texto_val": "Práctica 2.4 · Copias remotas con historial usando rsync",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud02/ud02-practicas/#práctica-25--ransomware-copias-cifradas-con-restic-y-recuperación",
+     "texto": "Práctica 2.5 · Ransomware: copias cifradas con restic y recuperación",
+     "texto_val": "Práctica 2.5 · Ransomware: copias cifradas con restic y recuperación",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-42--medio-externo-retención-y-copia-del-clúster-con-velero",
+     "texto": "Práctica 4.2 · Medio externo, retención y copia del clúster con Velero",
+     "texto_val": "Práctica 4.2 · Medio externo, retención y copia del clúster con Velero",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-43--prueba-de-restauración-en-el-clúster-pruebas",
+     "texto": "Práctica 4.3 · Prueba de restauración en el clúster «pruebas»",
+     "texto_val": "Práctica 4.3 · Prueba de restauración en el clúster «pruebas»",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -671,6 +1134,36 @@
      "ruta": "ud04-backup-actualizaciones/ud04-teoria/#4-el-medio-externo-almacenamiento-de-objetos",
      "texto": "UD04 · Copias en Garage",
      "texto_val": "UD04 · Còpies en Garage",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-42--medio-externo-retención-y-copia-del-clúster-con-velero",
+     "texto": "Práctica 4.2 · Medio externo, retención y copia del clúster con Velero",
+     "texto_val": "Práctica 4.2 · Medio externo, retención y copia del clúster con Velero",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud02-almacenamiento-objetos/ud02-practicas/#práctica-21--primer-bucket-con-la-cli",
+     "texto": "Práctica 2.1 · Primer bucket con la CLI",
+     "texto_val": "Práctica 2.1 · Primer bucket con la CLI",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud02-almacenamiento-objetos/ud02-practicas/#práctica-22--bucket-cifrado-y-blindado-con-opentofu",
+     "texto": "Práctica 2.2 · Bucket cifrado y blindado con OpenTofu",
+     "texto_val": "Práctica 2.2 · Bucket cifrado y blindado con OpenTofu",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-64--s3-en-la-oficina-con-garage",
+     "texto": "Práctica 6.4 · S3 en la oficina con Garage",
+     "texto_val": "Práctica 6.4 · S3 en la oficina con Garage",
      "nivel": 3
     }
    ]
@@ -700,6 +1193,36 @@
      "ruta": "ud05-terminacion/ud05-teoria/#2-lo-que-sobrevive-a-kubectl-delete",
      "texto": "UD05 · Lo que sobrevive a un borrado",
      "texto_val": "UD05 · El que sobreviu a un esborrat",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/ud04-practicas/#práctica-43--volúmenes-bind-mounts-y-copias-de-seguridad",
+     "texto": "Práctica 4.3 · Volúmenes, bind mounts y copias de seguridad",
+     "texto_val": "Práctica 4.3 · Volúmenes, bind mounts y copias de seguridad",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/ud04-practicas/#práctica-46--almacenamiento-dinámico-con-storageclasses-y-nfs",
+     "texto": "Práctica 4.6 · Almacenamiento dinámico con StorageClasses y NFS",
+     "texto_val": "Práctica 4.6 · Almacenamiento dinámico con StorageClasses y NFS",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud03-bloques-ficheros/ud03-practicas/#práctica-31--volumen-ebs-cifrado-con-opentofu",
+     "texto": "Práctica 3.1 · Volumen EBS cifrado con OpenTofu",
+     "texto_val": "Práctica 3.1 · Volumen EBS cifrado con OpenTofu",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud03-bloques-ficheros/ud03-practicas/#práctica-32--ampliar-cambiar-y-restaurar-un-volumen",
+     "texto": "Práctica 3.2 · Ampliar, cambiar y restaurar un volumen",
+     "texto_val": "Práctica 3.2 · Ampliar, cambiar y restaurar un volumen",
      "nivel": 3
     }
    ]
@@ -736,6 +1259,36 @@
      "ruta": "ud05-terminacion/ud05-teoria/#4-borrado-seguro-y-sus-límites",
      "texto": "UD05 · Borrado seguro y criptográfico",
      "texto_val": "UD05 · Esborrat segur i criptogràfic",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "sad",
+     "ruta": "ud02/ud02-practicas/#práctica-26--borrado-seguro-de-soportes",
+     "texto": "Práctica 2.6 · Borrado seguro de soportes",
+     "texto_val": "Práctica 2.6 · Borrado seguro de soportes",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud03/ud03-practicas/#práctica-32--cifrado-simétrico",
+     "texto": "Práctica 3.2 · Cifrado simétrico",
+     "texto_val": "Práctica 3.2 · Cifrado simétrico",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud03/ud03-practicas/#práctica-33--claves-asimétricas-cifrado-y-firma-con-gnupg",
+     "texto": "Práctica 3.3 · Claves asimétricas, cifrado y firma con GnuPG",
+     "texto_val": "Práctica 3.3 · Claves asimétricas, cifrado y firma con GnuPG",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud05-terminacion/ud05-practicas/#práctica-52--borrado-seguro-de-copias-y-registros-y-desintegración-de-la-monitorización",
+     "texto": "Práctica 5.2 · Borrado seguro de copias y registros y desintegración de la monitorización",
+     "texto_val": "Práctica 5.2 · Borrado seguro de copias y registros y desintegración de la monitorización",
      "nivel": 3
     }
    ]
@@ -809,6 +1362,36 @@
      "texto_val": "UD04 · Usuaris, sudo i ACL",
      "nivel": 2
     }
+   ],
+   "practicas": [
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-practicas/#práctica-42--usuarios-sudo-acl-y-contraseñas",
+     "texto": "Práctica 4.2 · Usuarios, sudo, ACL y contraseñas",
+     "texto_val": "Práctica 4.2 · Usuarios, sudo, ACL y contraseñas",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-practicas/#práctica-45--cifrado-de-datos-con-luks",
+     "texto": "Práctica 4.5 · Cifrado de datos con LUKS",
+     "texto_val": "Práctica 4.5 · Cifrado de datos con LUKS",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud05/ud05-practicas/#práctica-52--vlan-y-acl-entre-segmentos",
+     "texto": "Práctica 5.2 · VLAN y ACL entre segmentos",
+     "texto_val": "Práctica 5.2 · VLAN y ACL entre segmentos",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-practicas/#práctica-53--rbac-usuarios-y-cuentas-de-servicio",
+     "texto": "Práctica 5.3 · RBAC: usuarios y cuentas de servicio",
+     "texto_val": "Práctica 5.3 · RBAC: usuarios y cuentas de servicio",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -859,6 +1442,50 @@
      "texto_val": "UD03 · Registres amb Loki",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-practicas/#práctica-49--monitorización-centralizada-con-wazuh",
+     "texto": "Práctica 4.9 · Monitorización centralizada con Wazuh",
+     "texto_val": "Práctica 4.9 · Monitorización centralizada con Wazuh",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud05/ud05-practicas/#práctica-53--detección-de-intrusiones-con-suricata",
+     "texto": "Práctica 5.3 · Detección de intrusiones con Suricata",
+     "texto_val": "Práctica 5.3 · Detección de intrusiones con Suricata",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-practicas/#práctica-56--métricas-paneles-y-alertas-con-prometheus-y-grafana",
+     "texto": "Práctica 5.6 · Métricas, paneles y alertas con Prometheus y Grafana",
+     "texto_val": "Práctica 5.6 · Métricas, paneles y alertas con Prometheus y Grafana",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-practicas/#práctica-57--registros-centralizados-con-fluent-bit-y-loki",
+     "texto": "Práctica 5.7 · Registros centralizados con Fluent Bit y Loki",
+     "texto_val": "Práctica 5.7 · Registros centralizados con Fluent Bit y Loki",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud01-monitorizacion-alarmas/ud01-practicas/#práctica-11--conectar-bicialacant-con-prometheus",
+     "texto": "Práctica 1.1 · Conectar BiciAlacant con Prometheus",
+     "texto_val": "Práctica 1.1 · Conectar BiciAlacant con Prometheus",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud01-monitorizacion-alarmas/ud01-practicas/#práctica-14--alarmas-categorizadas-con-alertmanager",
+     "texto": "Práctica 1.4 · Alarmas categorizadas con Alertmanager",
+     "texto_val": "Práctica 1.4 · Alarmas categorizadas con Alertmanager",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -894,6 +1521,29 @@
      "texto": "UD01 · Proteger la monitorización",
      "texto_val": "UD01 · Protegir el monitoratge",
      "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-practicas/#práctica-44--cortafuegos-local-y-verificación-con-nmap",
+     "texto": "Práctica 4.4 · Cortafuegos local y verificación con Nmap",
+     "texto_val": "Práctica 4.4 · Cortafuegos local y verificación con Nmap",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-62--cortafuegos-con-nftables-y-política-drop",
+     "texto": "Práctica 6.2 · Cortafuegos con nftables y política drop",
+     "texto_val": "Práctica 6.2 · Cortafuegos con nftables y política drop",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-67--cortafuegos-dedicado-opnsense-opcional",
+     "texto": "Práctica 6.7 · Cortafuegos dedicado: OPNsense (opcional)",
+     "texto_val": "Práctica 6.7 · Cortafuegos dedicado: OPNsense (opcional)",
+     "nivel": 2
     }
    ]
   },
@@ -959,6 +1609,50 @@
      "texto_val": "UD01 · Màquina virtual enfront de contenidor",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-68--alta-disponibilidad-y-recuperación-del-perímetro",
+     "texto": "Práctica 6.8 · Alta disponibilidad y recuperación del perímetro",
+     "texto_val": "Práctica 6.8 · Alta disponibilidad y recuperación del perímetro",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-practicas/#práctica-75--ip-virtual-con-keepalived",
+     "texto": "Práctica 7.5 · IP virtual con Keepalived",
+     "texto_val": "Práctica 7.5 · IP virtual con Keepalived",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-practicas/#práctica-78--clúster-pacemakercorosync-activo-pasivo",
+     "texto": "Práctica 7.8 · Clúster Pacemaker/Corosync (activo-pasivo)",
+     "texto_val": "Práctica 7.8 · Clúster Pacemaker/Corosync (activo-pasivo)",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-practicas/#práctica-31--primer-clúster-con-kind",
+     "texto": "Práctica 3.1 · Primer clúster con kind",
+     "texto_val": "Práctica 3.1 · Primer clúster con kind",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-practicas/#práctica-37--clúster-de-tres-nodos-con-kubeadm",
+     "texto": "Práctica 3.7 · Clúster de tres nodos con kubeadm",
+     "texto_val": "Práctica 3.7 · Clúster de tres nodos con kubeadm",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-practicas/#práctica-58--práctica-final-mitienda-en-alta-disponibilidad",
+     "texto": "Práctica 5.8 · Práctica final: MiTienda en alta disponibilidad",
+     "texto_val": "Práctica 5.8 · Práctica final: MiTienda en alta disponibilidad",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -1016,6 +1710,29 @@
      "texto_val": "UD01 · Auditoria de protecció de dades",
      "nivel": 1
     }
+   ],
+   "practicas": [
+    {
+     "a": "bbdd",
+     "ruta": "ud01-introduccion/ud01-practicas/#práctica-15--auditoría-de-protección-de-datos",
+     "texto": "Práctica 1.5 · Auditoría de protección de datos",
+     "texto_val": "Práctica 1.5 · Auditoría de protección de datos",
+     "nivel": 1
+    },
+    {
+     "a": "sad",
+     "ruta": "ud01/ud01-practicas/#práctica-18--plan-de-gestión-de-riesgos",
+     "texto": "Práctica 1.8 · Plan de gestión de riesgos",
+     "texto_val": "Práctica 1.8 · Plan de gestión de riesgos",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud05-terminacion/ud05-practicas/#práctica-51--plan-de-baja-borrado-de-datos-personales-y-retirada-del-servicio",
+     "texto": "Práctica 5.1 · Plan de baja, borrado de datos personales y retirada del servicio",
+     "texto_val": "Práctica 5.1 · Plan de baja, borrado de datos personales y retirada del servicio",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -1064,6 +1781,43 @@
      "ruta": "guia/entorno/#3-infraestructura-como-código-con-opentofu",
      "texto": "Entorno · Infraestructura como código con OpenTofu",
      "texto_val": "Entorn · Infraestructura com a codi amb OpenTofu",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "digitalizacion",
+     "ruta": "ud03/10-guia-de-entrega-ud03/",
+     "texto": "Guía de entrega (UD03)",
+     "texto_val": "Guía de entrega (UD03)",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-practicas/#práctica-71--nextcloud-tras-el-proxy",
+     "texto": "Práctica 7.1 · Nextcloud tras el proxy",
+     "texto_val": "Práctica 7.1 · Nextcloud tras el proxy",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud02-almacenamiento-objetos/ud02-practicas/#práctica-23--carteles-públicos-por-https-con-cloudfront",
+     "texto": "Práctica 2.3 · Carteles públicos por HTTPS con CloudFront",
+     "texto_val": "Práctica 2.3 · Carteles públicos por HTTPS con CloudFront",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud05-transferencia-sincronizacion/ud05-practicas/#práctica-52--sincronización-desatendida-con-rclone",
+     "texto": "Práctica 5.2 · Sincronización desatendida con rclone",
+     "texto_val": "Práctica 5.2 · Sincronización desatendida con rclone",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-63--replicación-lógica-de-la-nube-a-la-oficina",
+     "texto": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
+     "texto_val": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
      "nivel": 3
     }
    ]
@@ -1116,7 +1870,8 @@
      "texto_val": "UD06 · Funcions analítiques en SQL",
      "nivel": 1
     }
-   ]
+   ],
+   "practicas": []
   },
   {
    "nombre": "Ciberseguridad: amenazas y protección",
@@ -1151,6 +1906,43 @@
      "texto": "UD05 · Seguridad de contenedores",
      "texto_val": "UD05 · Seguretat de contenidors",
      "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "digitalizacion",
+     "ruta": "ud06/08-ejercicios/",
+     "texto": "Ejercicios",
+     "texto_val": "Ejercicios",
+     "nivel": 1
+    },
+    {
+     "a": "digitalizacion",
+     "ruta": "ud06/09-tareas-planes-de-gestion-de-riesgos/",
+     "texto": "Tareas. Planes de gestión de riesgos",
+     "texto_val": "Tareas. Planes de gestión de riesgos",
+     "nivel": 1
+    },
+    {
+     "a": "sad",
+     "ruta": "ud01/ud01-practicas/#práctica-15--análisis-de-un-correo-de-phishing",
+     "texto": "Práctica 1.5 · Análisis de un correo de phishing",
+     "texto_val": "Práctica 1.5 · Análisis de un correo de phishing",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud02/ud02-practicas/#práctica-25--ransomware-copias-cifradas-con-restic-y-recuperación",
+     "texto": "Práctica 2.5 · Ransomware: copias cifradas con restic y recuperación",
+     "texto_val": "Práctica 2.5 · Ransomware: copias cifradas con restic y recuperación",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-practicas/#práctica-47--auditoría-integridad-y-antimalware",
+     "texto": "Práctica 4.7 · Auditoría, integridad y antimalware",
+     "texto_val": "Práctica 4.7 · Auditoría, integridad y antimalware",
+     "nivel": 2
     }
    ]
   },
@@ -1202,6 +1994,50 @@
      "texto_val": "UD04 · Desnormalització controlada",
      "nivel": 1
     }
+   ],
+   "practicas": [
+    {
+     "a": "gbd",
+     "ruta": "tema2-diseno-logico/er-practicas/#práctica-21--biblioteca-municipal-del-enunciado-al-diagrama",
+     "texto": "Práctica 2.1 · Biblioteca municipal: del enunciado al diagrama",
+     "texto_val": "Práctica 2.1 · Biblioteca municipal: del enunciado al diagrama",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema2-diseno-logico/relacional-practicas/#práctica-220--entender-un-esquema-relacional",
+     "texto": "Práctica 2.20 · Entender un esquema relacional",
+     "texto_val": "Práctica 2.20 · Entender un esquema relacional",
+     "nivel": 1
+    },
+    {
+     "a": "gbd",
+     "ruta": "tema3-diseno-fisico/practicas/#práctica-32--del-diagrama-de-chen-al-ddl-de-oracle",
+     "texto": "Práctica 3.2 · Del diagrama de Chen al DDL de Oracle",
+     "texto_val": "Práctica 3.2 · Del diagrama de Chen al DDL de Oracle",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud02-modelo-er/ud02-practicas/#práctica-21--biblioteca-municipal-del-enunciado-al-diagrama",
+     "texto": "Práctica 2.1 · Biblioteca municipal: del enunciado al diagrama",
+     "texto_val": "Práctica 2.1 · Biblioteca municipal: del enunciado al diagrama",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud03-modelo-relacional/ud03-practicas/#práctica-36--entender-un-esquema-relacional",
+     "texto": "Práctica 3.6 · Entender un esquema relacional",
+     "texto_val": "Práctica 3.6 · Entender un esquema relacional",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud05-ddl-dcl/ud05-practicas/#práctica-52--del-diagrama-de-chen-al-ddl-de-oracle",
+     "texto": "Práctica 5.2 · Del diagrama de Chen al DDL de Oracle",
+     "texto_val": "Práctica 5.2 · Del diagrama de Chen al DDL de Oracle",
+     "nivel": 1
+    }
    ]
   },
   {
@@ -1237,6 +2073,29 @@
      "texto": "UD04 · DynamoDB: el carrito",
      "texto_val": "UD04 · DynamoDB: el carret",
      "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "bbdd",
+     "ruta": "ud09-nosql/ud09-practicas/#práctica-91--puesta-en-marcha-de-mongodb",
+     "texto": "Práctica 9.1 · Puesta en marcha de MongoDB",
+     "texto_val": "Práctica 9.1 · Puesta en marcha de MongoDB",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud09-nosql/ud09-practicas/#práctica-93--consultas-con-operadores-subdocumentos-y-arrays",
+     "texto": "Práctica 9.3 · Consultas con operadores, subdocumentos y arrays",
+     "texto_val": "Práctica 9.3 · Consultas con operadores, subdocumentos y arrays",
+     "nivel": 1
+    },
+    {
+     "a": "bbdd",
+     "ruta": "ud09-nosql/ud09-practicas/#práctica-96--otros-modelos-clave-valor-y-grafos",
+     "texto": "Práctica 9.6 · Otros modelos: clave-valor y grafos",
+     "texto_val": "Práctica 9.6 · Otros modelos: clave-valor y grafos",
+     "nivel": 1
     }
    ]
   },
@@ -1288,6 +2147,92 @@
      "texto_val": "UD04 · RDS PostgreSQL amb OpenTofu",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "gbd",
+     "ruta": "tema6-aseguramiento/practicas/#práctica-64--de-oracle-a-postgresql",
+     "texto": "Práctica 6.4 · De Oracle a PostgreSQL",
+     "texto_val": "Práctica 6.4 · De Oracle a PostgreSQL",
+     "nivel": 1
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud01-servidores-web/ud01-practicas/#práctica-13--mariadb-y-acceso-desde-php",
+     "texto": "Práctica 1.3 · MariaDB y acceso desde PHP",
+     "texto_val": "Práctica 1.3 · MariaDB y acceso desde PHP",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-32--un-instalador-en-php",
+     "texto": "Práctica 3.2 · Un instalador en PHP",
+     "texto_val": "Práctica 3.2 · Un instalador en PHP",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud03-php-bases-datos/ud03-practicas/#práctica-34--inyección-sql-ataque-y-defensa",
+     "texto": "Práctica 3.4 · Inyección SQL: ataque y defensa",
+     "texto_val": "Práctica 3.4 · Inyección SQL: ataque y defensa",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-practicas/#práctica-73--servicio-web-de-dos-nodos-con-base-de-datos",
+     "texto": "Práctica 7.3 · Servicio web de dos nodos con base de datos",
+     "texto_val": "Práctica 7.3 · Servicio web de dos nodos con base de datos",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-practicas/#práctica-76--replicación-de-mariadb",
+     "texto": "Práctica 7.6 · Replicación de MariaDB",
+     "texto_val": "Práctica 7.6 · Replicación de MariaDB",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud01-monitorizacion-alarmas/ud01-practicas/#reto--exportador-de-postgresql",
+     "texto": "Reto · Exportador de PostgreSQL",
+     "texto_val": "Reto · Exportador de PostgreSQL",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-41--copia-programada-de-postgresql",
+     "texto": "Práctica 4.1 · Copia programada de PostgreSQL",
+     "texto_val": "Práctica 4.1 · Copia programada de PostgreSQL",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-45--actualización-en-producción-sin-pérdida-de-datos",
+     "texto": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
+     "texto_val": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud04-bases-datos/ud04-practicas/#práctica-41--rds-postgresql-con-opentofu",
+     "texto": "Práctica 4.1 · RDS PostgreSQL con OpenTofu",
+     "texto_val": "Práctica 4.1 · RDS PostgreSQL con OpenTofu",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud05-transferencia-sincronizacion/ud05-practicas/#práctica-53--migrar-la-base-de-datos-de-la-oficina",
+     "texto": "Práctica 5.3 · Migrar la base de datos de la oficina",
+     "texto_val": "Práctica 5.3 · Migrar la base de datos de la oficina",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-63--replicación-lógica-de-la-nube-a-la-oficina",
+     "texto": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
+     "texto_val": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -1331,6 +2276,43 @@
      "texto_val": "UD05 · Particionament i replicació",
      "nivel": 1
     }
+   ],
+   "practicas": [
+    {
+     "a": "sad",
+     "ruta": "ud02/ud02-practicas/#práctica-24--copias-remotas-con-historial-usando-rsync",
+     "texto": "Práctica 2.4 · Copias remotas con historial usando rsync",
+     "texto_val": "Práctica 2.4 · Copias remotas con historial usando rsync",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-practicas/#práctica-76--replicación-de-mariadb",
+     "texto": "Práctica 7.6 · Replicación de MariaDB",
+     "texto_val": "Práctica 7.6 · Replicación de MariaDB",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud02-almacenamiento-objetos/ud02-practicas/#práctica-25--replicación-entre-regiones",
+     "texto": "Práctica 2.5 · Replicación entre regiones",
+     "texto_val": "Práctica 2.5 · Replicación entre regiones",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud05-transferencia-sincronizacion/ud05-practicas/#práctica-52--sincronización-desatendida-con-rclone",
+     "texto": "Práctica 5.2 · Sincronización desatendida con rclone",
+     "texto_val": "Práctica 5.2 · Sincronización desatendida con rclone",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-63--replicación-lógica-de-la-nube-a-la-oficina",
+     "texto": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
+     "texto_val": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -1365,6 +2347,22 @@
      "ruta": "ud04-redes-almacenamiento/ud04-practicas/#práctica-44--services-y-loadbalancer-con-metallb",
      "texto": "UD04 · Services y LoadBalancer",
      "texto_val": "UD04 · Services i LoadBalancer",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "sad",
+     "ruta": "ud07/ud07-practicas/#práctica-74--balanceo-con-haproxy",
+     "texto": "Práctica 7.4 · Balanceo con HAProxy",
+     "texto_val": "Práctica 7.4 · Balanceo con HAProxy",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/ud04-practicas/#práctica-44--services-y-loadbalancer-con-metallb",
+     "texto": "Práctica 4.4 · Services y LoadBalancer con MetalLB",
+     "texto_val": "Práctica 4.4 · Services y LoadBalancer con MetalLB",
      "nivel": 3
     }
    ]
@@ -1410,6 +2408,50 @@
      "texto_val": "UD06 · Túnels SSH",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "sad",
+     "ruta": "ud01/ud01-practicas/#práctica-12--inventario-y-revisión-básica-de-seguridad",
+     "texto": "Práctica 1.2 · Inventario y revisión básica de seguridad",
+     "texto_val": "Práctica 1.2 · Inventario y revisión básica de seguridad",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-practicas/#práctica-43--ssh-seguro-y-fail2ban",
+     "texto": "Práctica 4.3 · SSH seguro y Fail2ban",
+     "texto_val": "Práctica 4.3 · SSH seguro y Fail2ban",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-69--protocolos-seguros-y-ssh-avanzado",
+     "texto": "Práctica 6.9 · Protocolos seguros y SSH avanzado",
+     "texto_val": "Práctica 6.9 · Protocolos seguros y SSH avanzado",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-practicas/#práctica-32--accesos-fallidos-y-fuerza-bruta",
+     "texto": "Práctica 3.2 · Accesos fallidos y fuerza bruta",
+     "texto_val": "Práctica 3.2 · Accesos fallidos y fuerza bruta",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-practicas/#reto--registro-de-ssh-en-loki",
+     "texto": "Reto · Registro de SSH en Loki",
+     "texto_val": "Reto · Registro de SSH en Loki",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-61--túneles-ssh",
+     "texto": "Práctica 6.1 · Túneles SSH",
+     "texto_val": "Práctica 6.1 · Túneles SSH",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -1437,6 +2479,50 @@
      "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-62--vpn-wireguard-entre-la-oficina-y-la-vpc",
      "texto": "UD06 · VPN WireGuard entre la oficina y la VPC",
      "texto_val": "UD06 · VPN WireGuard entre l'oficina i la VPC",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-610--vpn-de-acceso-remoto-con-wireguard",
+     "texto": "Práctica 6.10 · VPN de acceso remoto con WireGuard",
+     "texto_val": "Práctica 6.10 · VPN de acceso remoto con WireGuard",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-612--vpn-sitio-a-sitio-con-ipsec-opcional",
+     "texto": "Práctica 6.12 · VPN sitio a sitio con IPsec (opcional)",
+     "texto_val": "Práctica 6.12 · VPN sitio a sitio con IPsec (opcional)",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-69--protocolos-seguros-y-ssh-avanzado",
+     "texto": "Práctica 6.9 · Protocolos seguros y SSH avanzado",
+     "texto_val": "Práctica 6.9 · Protocolos seguros y SSH avanzado",
+     "nivel": 2
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-61--túneles-ssh",
+     "texto": "Práctica 6.1 · Túneles SSH",
+     "texto_val": "Práctica 6.1 · Túneles SSH",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-62--vpn-wireguard-entre-la-oficina-y-la-vpc",
+     "texto": "Práctica 6.2 · VPN WireGuard entre la oficina y la VPC",
+     "texto_val": "Práctica 6.2 · VPN WireGuard entre la oficina y la VPC",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-65--infraestructura-híbrida-verificada",
+     "texto": "Práctica 6.5 · Infraestructura híbrida verificada",
+     "texto_val": "Práctica 6.5 · Infraestructura híbrida verificada",
      "nivel": 3
     }
    ]
@@ -1496,6 +2582,22 @@
      "texto_val": "UD06 · Autenticació multifactor",
      "nivel": 1
     }
+   ],
+   "practicas": [
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-practicas/#práctica-25--inicio-de-sesión-con-roles",
+     "texto": "Práctica 2.5 · Inicio de sesión con roles",
+     "texto_val": "Práctica 2.5 · Inicio de sesión con roles",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-611--autenticación-centralizada-con-freeradius",
+     "texto": "Práctica 6.11 · Autenticación centralizada con FreeRADIUS",
+     "texto_val": "Práctica 6.11 · Autenticación centralizada con FreeRADIUS",
+     "nivel": 2
+    }
    ]
   },
   {
@@ -1539,6 +2641,50 @@
      "texto_val": "UD03 · Centralitzar amb Loki i Alloy",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "iaw",
+     "ruta": "ud07-ofimatica-web/ud07-practicas/#práctica-74--seguridad-del-acceso-y-de-las-comparticiones",
+     "texto": "Práctica 7.4 · Seguridad del acceso y de las comparticiones",
+     "texto_val": "Práctica 7.4 · Seguridad del acceso y de las comparticiones",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud04/ud04-practicas/#práctica-47--auditoría-integridad-y-antimalware",
+     "texto": "Práctica 4.7 · Auditoría, integridad y antimalware",
+     "texto_val": "Práctica 4.7 · Auditoría, integridad y antimalware",
+     "nivel": 2
+    },
+    {
+     "a": "sad",
+     "ruta": "ud06/ud06-practicas/#práctica-64--endurecimiento-tcpip-registro-y-diagnóstico",
+     "texto": "Práctica 6.4 · Endurecimiento TCP/IP, registro y diagnóstico",
+     "texto_val": "Práctica 6.4 · Endurecimiento TCP/IP, registro y diagnóstico",
+     "nivel": 2
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-practicas/#práctica-57--registros-centralizados-con-fluent-bit-y-loki",
+     "texto": "Práctica 5.7 · Registros centralizados con Fluent Bit y Loki",
+     "texto_val": "Práctica 5.7 · Registros centralizados con Fluent Bit y Loki",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-practicas/#práctica-31--registros-centralizados-y-revisión-diaria-programada",
+     "texto": "Práctica 3.1 · Registros centralizados y revisión diaria programada",
+     "texto_val": "Práctica 3.1 · Registros centralizados y revisión diaria programada",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-practicas/#reto--registro-de-ssh-en-loki",
+     "texto": "Reto · Registro de SSH en Loki",
+     "texto_val": "Reto · Registro de SSH en Loki",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -1573,6 +2719,36 @@
      "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-41--copia-programada-de-postgresql",
      "texto": "UD04 · Copia programada de PostgreSQL",
      "texto_val": "UD04 · Còpia programada de PostgreSQL",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "bbdd",
+     "ruta": "ud08-plsql/ud08-practicas/#práctica-87--tareas-programadas",
+     "texto": "Práctica 8.7 · Tareas programadas",
+     "texto_val": "Práctica 8.7 · Tareas programadas",
+     "nivel": 1
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-practicas/#práctica-31--registros-centralizados-y-revisión-diaria-programada",
+     "texto": "Práctica 3.1 · Registros centralizados y revisión diaria programada",
+     "texto_val": "Práctica 3.1 · Registros centralizados y revisión diaria programada",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-41--copia-programada-de-postgresql",
+     "texto": "Práctica 4.1 · Copia programada de PostgreSQL",
+     "texto_val": "Práctica 4.1 · Copia programada de PostgreSQL",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-42--medio-externo-retención-y-copia-del-clúster-con-velero",
+     "texto": "Práctica 4.2 · Medio externo, retención y copia del clúster con Velero",
+     "texto_val": "Práctica 4.2 · Medio externo, retención y copia del clúster con Velero",
      "nivel": 3
     }
    ]
@@ -1611,6 +2787,43 @@
      "texto_val": "UD05 · El que sobreviu a kubectl delete",
      "nivel": 3
     }
+   ],
+   "practicas": [
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-practicas/#práctica-310--mitienda-en-kubernetes",
+     "texto": "Práctica 3.10 · MiTienda en Kubernetes",
+     "texto_val": "Práctica 3.10 · MiTienda en Kubernetes",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-practicas/#práctica-33--replicasets-deployments-y-autocuración",
+     "texto": "Práctica 3.3 · ReplicaSets, Deployments y autocuración",
+     "texto_val": "Práctica 3.3 · ReplicaSets, Deployments y autocuración",
+     "nivel": 3
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud05-seguridad-monitorizacion/ud05-practicas/#práctica-54--pod-security-standards-cuotas-y-límites",
+     "texto": "Práctica 5.4 · Pod Security Standards, cuotas y límites",
+     "texto_val": "Práctica 5.4 · Pod Security Standards, cuotas y límites",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud03-extraccion-datos/ud03-practicas/#práctica-33--fallos-y-reinicios-de-la-aplicación",
+     "texto": "Práctica 3.3 · Fallos y reinicios de la aplicación",
+     "texto_val": "Práctica 3.3 · Fallos y reinicios de la aplicación",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud04-backup-actualizaciones/ud04-practicas/#práctica-45--actualización-en-producción-sin-pérdida-de-datos",
+     "texto": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
+     "texto_val": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
+     "nivel": 3
+    }
    ]
   },
   {
@@ -1646,6 +2859,15 @@
      "texto": "UD07 · El config.php de Nextcloud",
      "texto_val": "UD07 · El config.php de Nextcloud",
      "nivel": 2
+    }
+   ],
+   "practicas": [
+    {
+     "a": "despliegue",
+     "ruta": "ud03-kubernetes/ud03-practicas/#práctica-35--configuración-secretos-sondas-y-recursos",
+     "texto": "Práctica 3.5 · Configuración, secretos, sondas y recursos",
+     "texto_val": "Práctica 3.5 · Configuración, secretos, sondas y recursos",
+     "nivel": 3
     }
    ]
   }
