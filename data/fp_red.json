@@ -8,7 +8,10 @@
    "curso": "1.º ASIR",
    "url": "https://lorenalresusta.github.io/GBD/",
    "nivel": 1,
-   "val": true
+   "val": true,
+   "ciclos": [
+    "asir"
+   ]
   },
   {
    "id": "bbdd",
@@ -17,7 +20,11 @@
    "curso": "1.º DAM y DAW",
    "url": "https://lorenalresusta.github.io/BBDD/",
    "nivel": 1,
-   "val": true
+   "val": true,
+   "ciclos": [
+    "dam",
+    "daw"
+   ]
   },
   {
    "id": "digitalizacion",
@@ -26,7 +33,12 @@
    "curso": "Ciclos de grado superior",
    "url": "https://lorenalresusta.github.io/Digitalizacion/",
    "nivel": 1,
-   "val": false
+   "val": false,
+   "ciclos": [
+    "asir",
+    "dam",
+    "daw"
+   ]
   },
   {
    "id": "iaw",
@@ -35,7 +47,22 @@
    "curso": "2.º ASIR",
    "url": "https://lorenalresusta.github.io/IAW/",
    "nivel": 2,
-   "val": true
+   "val": true,
+   "ciclos": [
+    "asir"
+   ]
+  },
+  {
+   "id": "asgbd",
+   "corto": "ASGBD",
+   "nombre": "Administración de sistemas gestores de bases de datos",
+   "curso": "2.º ASIR",
+   "url": "https://lorenalresusta.github.io/ASGBD/",
+   "nivel": 2,
+   "val": false,
+   "ciclos": [
+    "asir"
+   ]
   },
   {
    "id": "sad",
@@ -44,7 +71,10 @@
    "curso": "2.º ASIR",
    "url": "https://lorenalresusta.github.io/Seguridad-y-Alta-Disponibilidad/",
    "nivel": 2,
-   "val": false
+   "val": false,
+   "ciclos": [
+    "asir"
+   ]
   },
   {
    "id": "despliegue",
@@ -53,7 +83,10 @@
    "curso": "Curso de especialización",
    "url": "https://lorenalresusta.github.io/Despliegue-Contenedores/",
    "nivel": 3,
-   "val": false
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
   },
   {
    "id": "mantenimiento",
@@ -62,7 +95,10 @@
    "curso": "Curso de especialización",
    "url": "https://lorenalresusta.github.io/Mantenimiento-Contenedores/",
    "nivel": 3,
-   "val": false
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
   },
   {
    "id": "bbdd-nube",
@@ -71,11 +107,239 @@
    "curso": "Curso de especialización",
    "url": "https://lorenalresusta.github.io/BBDD-Nube/",
    "nivel": 3,
-   "val": true
+   "val": true,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "curso-docker",
+   "corto": "Curso de Docker",
+   "nombre": "Docker desde cero",
+   "curso": "Antes de IAW y de la especialización",
+   "url": "https://lorenalresusta.github.io/Docker/",
+   "nivel": 1,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "curso-kubernetes",
+   "corto": "Curso de Kubernetes",
+   "nombre": "Kubernetes desde cero",
+   "curso": "Antes de Despliegue y Mantenimiento",
+   "url": "https://lorenalresusta.github.io/Kubernetes/",
+   "nivel": 2,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  }
+ ],
+ "ciclos": [
+  {
+   "id": "asir",
+   "sigla": "ASIR",
+   "nombre": "Administración de Sistemas Informáticos en Red",
+   "url": "https://lorenalresusta.github.io/FP/asir.html",
+   "pasos": [
+    {
+     "a": "gbd",
+     "grupo": "1.º curso",
+     "propio": true
+    },
+    {
+     "a": "digitalizacion",
+     "grupo": "Común a los ciclos de grado superior",
+     "propio": true
+    },
+    {
+     "a": "iaw",
+     "grupo": "2.º curso",
+     "propio": true
+    },
+    {
+     "a": "asgbd",
+     "grupo": "2.º curso",
+     "propio": true
+    },
+    {
+     "a": "sad",
+     "grupo": "2.º curso",
+     "propio": true
+    },
+    {
+     "a": "curso-docker",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "curso-kubernetes",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "despliegue",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "mantenimiento",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "bbdd-nube",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    }
+   ]
+  },
+  {
+   "id": "dam",
+   "sigla": "DAM",
+   "nombre": "Desarrollo de Aplicaciones Multiplataforma",
+   "url": "https://lorenalresusta.github.io/FP/dam.html",
+   "pasos": [
+    {
+     "a": "bbdd",
+     "grupo": "1.º curso",
+     "propio": true
+    },
+    {
+     "a": "digitalizacion",
+     "grupo": "Común a los ciclos de grado superior",
+     "propio": true
+    },
+    {
+     "a": "curso-docker",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "curso-kubernetes",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "despliegue",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "mantenimiento",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "bbdd-nube",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    }
+   ]
+  },
+  {
+   "id": "daw",
+   "sigla": "DAW",
+   "nombre": "Desarrollo de Aplicaciones Web",
+   "url": "https://lorenalresusta.github.io/FP/daw.html",
+   "pasos": [
+    {
+     "a": "bbdd",
+     "grupo": "1.º curso",
+     "propio": true
+    },
+    {
+     "a": "digitalizacion",
+     "grupo": "Común a los ciclos de grado superior",
+     "propio": true
+    },
+    {
+     "a": "curso-docker",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "curso-kubernetes",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "despliegue",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "mantenimiento",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "bbdd-nube",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    }
+   ]
+  },
+  {
+   "id": "especializacion",
+   "sigla": "Especialización",
+   "nombre": "Cursos de especialización de FP",
+   "url": "https://lorenalresusta.github.io/FP/especializacion.html",
+   "pasos": [
+    {
+     "a": "curso-docker",
+     "grupo": "Cursos de apoyo: contenedores desde cero",
+     "propio": true
+    },
+    {
+     "a": "curso-kubernetes",
+     "grupo": "Cursos de apoyo: contenedores desde cero",
+     "propio": true
+    },
+    {
+     "a": "despliegue",
+     "grupo": "Despliegue de productos software en contenedores (RD 144/2026)",
+     "propio": true
+    },
+    {
+     "a": "mantenimiento",
+     "grupo": "Despliegue de productos software en contenedores (RD 144/2026)",
+     "propio": true
+    },
+    {
+     "a": "bbdd-nube",
+     "grupo": "Recursos y servicios en la nube (RD 145/2026)",
+     "propio": true
+    }
+   ],
+   "antes": [
+    {
+     "sigla": "ASIR",
+     "url": "https://lorenalresusta.github.io/FP/asir.html"
+    },
+    {
+     "sigla": "DAM",
+     "url": "https://lorenalresusta.github.io/FP/dam.html"
+    },
+    {
+     "sigla": "DAW",
+     "url": "https://lorenalresusta.github.io/FP/daw.html"
+    }
+   ]
   }
  ],
  "conceptos": [
   {
+   "id": "c-bases-de-datos-relacionales-y-sql",
+   "rel": [
+    "c-transacciones-e-integridad-de-los-datos",
+    "c-indices-y-rendimiento",
+    "c-usuarios-y-privilegios-en-la-base-de-datos",
+    "c-diseno-de-bases-de-datos-e-r-y-normalizacion",
+    "c-programar-en-el-servidor"
+   ],
    "nombre": "Bases de datos relacionales y SQL",
    "desc": "Se diseñan y consultan en los ciclos; en la nube se administran y en contenedores se mantienen en producción.",
    "nombre_val": "Bases de dades relacionals i SQL",
@@ -171,6 +435,27 @@
      "texto": "UD03 · JOIN y agregados desde PHP",
      "texto_val": "UD03 · JOIN i agregats des de PHP",
      "nivel": 2
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema1-instalacion/",
+     "texto": "Tema 1 · Instalación del sistema gestor",
+     "texto_val": "Tema 1 · Instalación del sistema gestor",
+     "nivel": 2
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema2-configuracion/",
+     "texto": "Tema 2 · Configuración del sistema gestor",
+     "texto_val": "Tema 2 · Configuración del sistema gestor",
+     "nivel": 2
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud06-almacenamiento/ud06-teoria/#6-statefulset-para-bases-de-datos",
+     "texto": "UD06 · MariaDB como StatefulSet",
+     "texto_val": "UD06 · MariaDB com a StatefulSet",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -247,6 +532,14 @@
    ]
   },
   {
+   "id": "c-programar-en-el-servidor",
+   "rel": [
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-transacciones-e-integridad-de-los-datos",
+    "c-usuarios-y-privilegios-en-la-base-de-datos",
+    "c-tareas-programadas",
+    "c-contrasenas-hash-y-sal"
+   ],
    "nombre": "Programar en el servidor",
    "desc": "El código que se ejecuta junto a los datos: bloques PL/SQL dentro del SGBD y PHP en el servidor web.",
    "nombre_val": "Programar en el servidor",
@@ -300,6 +593,13 @@
      "texto": "UD06 · Un punto propio de la API REST",
      "texto_val": "UD06 · Un punt propi de l'API REST",
      "nivel": 2
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema4-automatizacion/teoria/#4-plsql-al-servicio-de-la-administración",
+     "texto": "Tema 4 · PL/SQL de administración",
+     "texto_val": "Tema 4 · PL/SQL de administración",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -337,10 +637,25 @@
      "texto": "Práctica 3.2 · Un instalador en PHP",
      "texto_val": "Práctica 3.2 · Un instalador en PHP",
      "nivel": 2
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema4-automatizacion/practicas/#práctica-42--informe-diario-y-auditoría-de-ddl",
+     "texto": "Práctica 4.2 · Informe diario y auditoría de DDL",
+     "texto_val": "Práctica 4.2 · Informe diario y auditoría de DDL",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-transacciones-e-integridad-de-los-datos",
+   "rel": [
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-diseno-de-bases-de-datos-e-r-y-normalizacion",
+    "c-usuarios-y-privilegios-en-la-base-de-datos",
+    "c-indices-y-rendimiento",
+    "c-programar-en-el-servidor"
+   ],
    "nombre": "Transacciones e integridad de los datos",
    "desc": "Todo o nada: ACID en el SGBD y transacciones desde una aplicación web.",
    "nombre_val": "Transaccions i integritat de les dades",
@@ -387,6 +702,13 @@
      "texto": "UD05 · Restricciones de integridad",
      "texto_val": "UD05 · Restriccions d'integritat",
      "nivel": 1
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema6-disponibilidad/teoria/#4-transacciones-distribuidas",
+     "texto": "Tema 6 · Transacciones distribuidas (2PC)",
+     "texto_val": "Tema 6 · Transacciones distribuidas (2PC)",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -438,10 +760,25 @@
      "texto": "Práctica 3.5 · Cobro de cuotas con transacciones",
      "texto_val": "Práctica 3.5 · Cobro de cuotas con transacciones",
      "nivel": 2
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema6-disponibilidad/practicas/#práctica-61--edugest-distribuido",
+     "texto": "Práctica 6.1 · EduGest distribuido (transacción distribuida)",
+     "texto_val": "Práctica 6.1 · EduGest distribuido (transacción distribuida)",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-usuarios-y-privilegios-en-la-base-de-datos",
+   "rel": [
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-transacciones-e-integridad-de-los-datos",
+    "c-indices-y-rendimiento",
+    "c-programar-en-el-servidor",
+    "c-diseno-de-bases-de-datos-e-r-y-normalizacion"
+   ],
    "nombre": "Usuarios y privilegios en la base de datos",
    "desc": "Una cuenta por aplicación y solo los permisos que necesita.",
    "nombre_val": "Usuaris i privilegis en la base de dades",
@@ -474,6 +811,13 @@
      "texto": "UD03 · Mínimo privilegio frente a la inyección SQL",
      "texto_val": "UD03 · Mínim privilegi davant de la injecció SQL",
      "nivel": 2
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema3-control-acceso/",
+     "texto": "Tema 3 · Control de acceso: vistas, roles y perfiles",
+     "texto_val": "Tema 3 · Control de acceso: vistas, roles y perfiles",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -483,10 +827,25 @@
      "texto": "Práctica 5.7 · Usuarios, roles y privilegios en EduGest",
      "texto_val": "Práctica 5.7 · Usuarios, roles y privilegios en EduGest",
      "nivel": 1
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema3-control-acceso/practicas/#práctica-33--roles-y-usuarios-del-instituto",
+     "texto": "Práctica 3.3 · Roles y usuarios del instituto",
+     "texto_val": "Práctica 3.3 · Roles y usuarios del instituto",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-indices-y-rendimiento",
+   "rel": [
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-transacciones-e-integridad-de-los-datos",
+    "c-usuarios-y-privilegios-en-la-base-de-datos",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-seguridad-de-aplicaciones-web"
+   ],
    "nombre": "Índices y rendimiento",
    "desc": "Por qué una consulta tarda y cómo medirlo antes y después de cada cambio.",
    "nombre_val": "Índexs i rendiment",
@@ -526,6 +885,13 @@
      "texto": "UD02 · Pruebas de rendimiento con k6",
      "texto_val": "UD02 · Proves de rendiment amb k6",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema5-rendimiento/",
+     "texto": "Tema 5 · Monitorización y optimización",
+     "texto_val": "Tema 5 · Monitorización y optimización",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -563,10 +929,25 @@
      "texto": "Práctica 3.4 · Rendimiento de nodos y contenedores",
      "texto_val": "Práctica 3.4 · Rendimiento de nodos y contenedores",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema5-rendimiento/practicas/#práctica-52--la-semana-de-evaluación",
+     "texto": "Práctica 5.2 · La semana de evaluación",
+     "texto_val": "Práctica 5.2 · La semana de evaluación",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-contrasenas-hash-y-sal",
+   "rel": [
+    "c-autenticacion-y-mfa",
+    "c-programar-en-el-servidor",
+    "c-seguridad-de-aplicaciones-web",
+    "c-postgresql-y-mariadb-en-produccion",
+    "c-bases-de-datos-relacionales-y-sql"
+   ],
    "nombre": "Contraseñas: hash y sal",
    "desc": "Las contraseñas nunca se guardan: se guarda un resumen lento con sal.",
    "nombre_val": "Contrasenyes: hash i sal",
@@ -633,6 +1014,14 @@
    ]
   },
   {
+   "id": "c-seguridad-de-aplicaciones-web",
+   "rel": [
+    "c-virtualizacion-y-alta-disponibilidad",
+    "c-indices-y-rendimiento",
+    "c-contrasenas-hash-y-sal",
+    "c-autenticacion-y-mfa",
+    "c-programar-en-el-servidor"
+   ],
    "nombre": "Seguridad de aplicaciones web",
    "desc": "XSS, CSRF e inyección SQL: cómo se atacan y cómo se prueban.",
    "nombre_val": "Seguretat d'aplicacions web",
@@ -713,6 +1102,14 @@
    ]
   },
   {
+   "id": "c-servidores-web-https-y-proxy-inverso",
+   "rel": [
+    "c-registros-logs-y-auditoria",
+    "c-secretos-y-configuracion",
+    "c-docker-compose",
+    "c-fortificacion-y-control-de-acceso",
+    "c-cortafuegos-y-segmentacion-de-red"
+   ],
    "nombre": "Servidores web, HTTPS y proxy inverso",
    "desc": "Un punto de entrada con TLS que reparte las peticiones entre aplicaciones.",
    "nombre_val": "Servidors web, HTTPS i proxy invers",
@@ -766,6 +1163,13 @@
      "texto": "UD04 · Traefik y HTTPS",
      "texto_val": "UD04 · Traefik i HTTPS",
      "nivel": 3
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud07-ingress/ud07-teoria/",
+     "texto": "UD07 · Ingress y HTTPS",
+     "texto_val": "UD07 · Ingress i HTTPS",
+     "nivel": 2
     },
     {
      "a": "iaw",
@@ -859,10 +1263,25 @@
      "texto": "Práctica 3.3 · EFS compartido, con TLS y solo lectura",
      "texto_val": "Práctica 3.3 · EFS compartido, con TLS y solo lectura",
      "nivel": 3
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud07-ingress/ud07-practicas/#ejercicio-73--https",
+     "texto": "Ejercicio 7.3 · Ingress con HTTPS",
+     "texto_val": "Exercici 7.3 · Ingress amb HTTPS",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-docker-compose",
+   "rel": [
+    "c-secretos-y-configuracion",
+    "c-servidores-web-https-y-proxy-inverso",
+    "c-copias-de-seguridad-y-recuperacion",
+    "c-indices-y-rendimiento",
+    "c-fortificacion-y-control-de-acceso"
+   ],
    "nombre": "Docker Compose",
    "desc": "Una aplicación con varios servicios descrita en un fichero y reproducible en cualquier equipo.",
    "nombre_val": "Docker Compose",
@@ -902,6 +1321,20 @@
      "texto": "UD02 · Configuración y secretos",
      "texto_val": "UD02 · Configuració i secrets",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud07-compose/ud07-teoria/",
+     "texto": "UD07 · Compose desde cero",
+     "texto_val": "UD07 · Compose des de zero",
+     "nivel": 1
+    },
+    {
+     "a": "asgbd",
+     "ruta": "guia/entorno/#7-laboratorio-de-varios-nodos-tema-6",
+     "texto": "Entorno · Laboratorio de varios nodos Oracle",
+     "texto_val": "Entorno · Laboratorio de varios nodos Oracle",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -925,10 +1358,25 @@
      "texto": "Práctica 2.8 · MiTienda con Docker Compose",
      "texto_val": "Práctica 2.8 · MiTienda con Docker Compose",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud07-compose/ud07-practicas/",
+     "texto": "Prácticas 7 · WordPress y la aplicación de socios con Compose",
+     "texto_val": "Pràctiques 7 · WordPress i l'aplicació de socis amb Compose",
+     "nivel": 1
     }
    ]
   },
   {
+   "id": "c-actualizaciones-y-vulnerabilidades",
+   "rel": [
+    "c-imagenes-de-contenedor-y-kubernetes",
+    "c-fortificacion-y-control-de-acceso",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-secretos-y-configuracion",
+    "c-virtualizacion-y-alta-disponibilidad"
+   ],
    "nombre": "Actualizaciones y vulnerabilidades",
    "desc": "Actualizar con copia previa, en pruebas y con vuelta atrás.",
    "nombre_val": "Actualitzacions i vulnerabilitats",
@@ -968,6 +1416,20 @@
      "texto": "UD04 · Actualizar sin perder datos",
      "texto_val": "UD04 · Actualitzar sense perdre dades",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud08-buenas-practicas/ud08-teoria/#6-imágenes-pequeñas-fijadas-y-revisadas",
+     "texto": "UD08 · Imágenes fijadas y analizadas",
+     "texto_val": "UD08 · Imatges fixades i analitzades",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud03-deployments/ud03-teoria/#5-historial-y-vuelta-atrás",
+     "texto": "UD03 · Rolling update y rollout undo",
+     "texto_val": "UD03 · Rolling update i rollout undo",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -1012,10 +1474,32 @@
      "texto": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
      "texto_val": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud08-buenas-practicas/ud08-practicas/#ejercicio-84--análisis-de-vulnerabilidades",
+     "texto": "Ejercicio 8.4 · Análisis de vulnerabilidades",
+     "texto_val": "Exercici 8.4 · Anàlisi de vulnerabilitats",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud03-deployments/ud03-practicas/#ejercicio-33--una-versión-que-no-funciona",
+     "texto": "Ejercicio 3.3 · Volver atrás una versión que falla",
+     "texto_val": "Exercici 3.3 · Tornar arrere una versió que falla",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-copias-de-seguridad-y-recuperacion",
+   "rel": [
+    "c-tareas-programadas",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-fortificacion-y-control-de-acceso",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-postgresql-y-mariadb-en-produccion"
+   ],
    "nombre": "Copias de seguridad y recuperación",
    "desc": "De la copia de una base de datos a la política 3-2-1 de un servicio en producción.",
    "nombre_val": "Còpies de seguretat i recuperació",
@@ -1062,6 +1546,27 @@
      "texto": "UD04 · RPO, RTO, pg_dump y Velero",
      "texto_val": "UD04 · RPO, RTO, pg_dump i Velero",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud05-datos/ud05-teoria/#6-copias-de-seguridad-de-un-volumen",
+     "texto": "UD05 · Copia de un volumen",
+     "texto_val": "UD05 · Còpia d'un volum",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud06-almacenamiento/ud06-teoria/#7-copias-de-seguridad",
+     "texto": "UD06 · mariadb-dump desde el clúster",
+     "texto_val": "UD06 · mariadb-dump des del clúster",
+     "nivel": 2
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema4-automatizacion/practicas/#práctica-41--copia-nocturna-de-edugest",
+     "texto": "Tema 4 · Copia nocturna con expdp y cron",
+     "texto_val": "Tema 4 · Copia nocturna con expdp y cron",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -1113,10 +1618,39 @@
      "texto": "Práctica 4.3 · Prueba de restauración en el clúster «pruebas»",
      "texto_val": "Práctica 4.3 · Prueba de restauración en el clúster «pruebas»",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema4-automatizacion/practicas/#práctica-41--copia-nocturna-de-edugest",
+     "texto": "Práctica 4.1 · Copia nocturna de EduGest",
+     "texto_val": "Práctica 4.1 · Copia nocturna de EduGest",
+     "nivel": 2
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud05-datos/ud05-practicas/",
+     "texto": "Prácticas 5 · Volúmenes, copias y restauración",
+     "texto_val": "Pràctiques 5 · Volums, còpies i restauració",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud06-almacenamiento/ud06-practicas/#ejercicio-63--copia-y-restauración",
+     "texto": "Ejercicio 6.3 · Copia y restauración en el clúster",
+     "texto_val": "Exercici 6.3 · Còpia i restauració en el clúster",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-almacenamiento-de-objetos-s3",
+   "rel": [
+    "c-postgresql-y-mariadb-en-produccion",
+    "c-nube-e-infraestructura-hibrida",
+    "c-replicacion-de-datos",
+    "c-ssh-y-acceso-remoto-seguro",
+    "c-servidores-web-https-y-proxy-inverso"
+   ],
    "nombre": "Almacenamiento de objetos (S3)",
    "desc": "El almacén donde se guardan copias, registros y datos en la nube.",
    "nombre_val": "Emmagatzematge d'objectes (S3)",
@@ -1169,6 +1703,14 @@
    ]
   },
   {
+   "id": "c-volumenes-bloques-y-ficheros",
+   "rel": [
+    "c-servidores-web-https-y-proxy-inverso",
+    "c-copias-de-seguridad-y-recuperacion",
+    "c-imagenes-de-contenedor-y-kubernetes",
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-actualizaciones-y-vulnerabilidades"
+   ],
    "nombre": "Volúmenes, bloques y ficheros",
    "desc": "Dónde viven los datos persistentes y qué pasa con ellos al borrar.",
    "nombre_val": "Volums, blocs i fitxers",
@@ -1194,6 +1736,20 @@
      "texto": "UD05 · Lo que sobrevive a un borrado",
      "texto_val": "UD05 · El que sobreviu a un esborrat",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud05-datos/ud05-teoria/#3-volúmenes",
+     "texto": "UD05 · Volúmenes y montajes",
+     "texto_val": "UD05 · Volums i muntatges",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud06-almacenamiento/ud06-teoria/#2-pv-pvc-y-storageclass",
+     "texto": "UD06 · PV, PVC y StatefulSet",
+     "texto_val": "UD06 · PV, PVC i StatefulSet",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -1224,10 +1780,32 @@
      "texto": "Práctica 3.2 · Ampliar, cambiar y restaurar un volumen",
      "texto_val": "Práctica 3.2 · Ampliar, cambiar y restaurar un volumen",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud05-datos/ud05-practicas/",
+     "texto": "Prácticas 5 · Volúmenes y montajes",
+     "texto_val": "Pràctiques 5 · Volums i muntatges",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud06-almacenamiento/ud06-practicas/#ejercicio-61--que-el-contador-no-se-pierda",
+     "texto": "Ejercicio 6.1 · Un PVC para la base de datos",
+     "texto_val": "Exercici 6.1 · Un PVC per a la base de dades",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-criptografia-y-borrado-seguro",
+   "rel": [
+    "c-servidores-web-https-y-proxy-inverso",
+    "c-copias-de-seguridad-y-recuperacion",
+    "c-fortificacion-y-control-de-acceso",
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-virtualizacion-y-alta-disponibilidad"
+   ],
    "nombre": "Criptografía y borrado seguro",
    "desc": "Cifrar para proteger y destruir la clave para borrar.",
    "nombre_val": "Criptografia i esborrat segur",
@@ -1294,6 +1872,14 @@
    ]
   },
   {
+   "id": "c-fortificacion-y-control-de-acceso",
+   "rel": [
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-registros-logs-y-auditoria",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-imagenes-de-contenedor-y-kubernetes"
+   ],
    "nombre": "Fortificación y control de acceso",
    "desc": "Mínimo privilegio en el sistema operativo, en el contenedor y en el clúster.",
    "nombre_val": "Fortificació i control d'accés",
@@ -1349,6 +1935,20 @@
      "nivel": 3
     },
     {
+     "a": "curso-docker",
+     "ruta": "ud08-buenas-practicas/ud08-teoria/#2-no-ser-root",
+     "texto": "UD08 · Sin root, solo lectura y sin capacidades",
+     "texto_val": "UD08 · Sense root, només lectura i sense capacitats",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud09-helm-buenas-practicas/ud09-teoria/#3-contexto-de-seguridad",
+     "texto": "UD09 · securityContext, PSS y RBAC",
+     "texto_val": "UD09 · securityContext, PSS i RBAC",
+     "nivel": 2
+    },
+    {
      "a": "sad",
      "ruta": "ud04/ud04-teoria/#43-permisos-clásicos-y-umask",
      "texto": "UD04 · Permisos clásicos y umask",
@@ -1391,10 +1991,32 @@
      "texto": "Práctica 5.3 · RBAC: usuarios y cuentas de servicio",
      "texto_val": "Práctica 5.3 · RBAC: usuarios y cuentas de servicio",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud08-buenas-practicas/ud08-practicas/#ejercicio-81--endurecer-la-web-de-la-foguera",
+     "texto": "Ejercicio 8.1 · Endurecer la web de la foguera",
+     "texto_val": "Exercici 8.1 · Enfortir la web de la foguera",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud09-helm-buenas-practicas/ud09-practicas/#ejercicio-93--endurecer-la-foguera",
+     "texto": "Ejercicio 9.3 · Endurecer la foguera con securityContext",
+     "texto_val": "Exercici 9.3 · Enfortir la foguera amb securityContext",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-monitorizacion-deteccion-y-respuesta",
+   "rel": [
+    "c-fortificacion-y-control-de-acceso",
+    "c-registros-logs-y-auditoria",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-tareas-programadas"
+   ],
    "nombre": "Monitorización, detección y respuesta",
    "desc": "Observar el sistema, detectar lo anormal y actuar.",
    "nombre_val": "Monitoratge, detecció i resposta",
@@ -1441,6 +2063,20 @@
      "texto": "UD03 · Registros con Loki",
      "texto_val": "UD03 · Registres amb Loki",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema5-rendimiento/teoria/#8-alertas-de-rendimiento",
+     "texto": "Tema 5 · Alertas de rendimiento",
+     "texto_val": "Tema 5 · Alertas de rendimiento",
+     "nivel": 2
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud08-salud-recursos/ud08-teoria/#1-en-marcha-no-es-funcionando",
+     "texto": "UD08 · Sondas de salud",
+     "texto_val": "UD08 · Sondes de salut",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -1485,10 +2121,32 @@
      "texto": "Práctica 1.4 · Alarmas categorizadas con Alertmanager",
      "texto_val": "Práctica 1.4 · Alarmas categorizadas con Alertmanager",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema5-rendimiento/practicas/#práctica-51--panel-de-monitorización",
+     "texto": "Práctica 5.1 · Panel de monitorización",
+     "texto_val": "Práctica 5.1 · Panel de monitorización",
+     "nivel": 2
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud08-salud-recursos/ud08-practicas/#ejercicio-81--sondas-para-la-foguera",
+     "texto": "Ejercicio 8.1 · Sondas para la foguera",
+     "texto_val": "Exercici 8.1 · Sondes per a la foguera",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-cortafuegos-y-segmentacion-de-red",
+   "rel": [
+    "c-fortificacion-y-control-de-acceso",
+    "c-registros-logs-y-auditoria",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-virtualizacion-y-alta-disponibilidad",
+    "c-autenticacion-y-mfa"
+   ],
    "nombre": "Cortafuegos y segmentación de red",
    "desc": "Del cortafuegos perimetral a las políticas de red entre contenedores.",
    "nombre_val": "Tallafocs i segmentació de xarxa",
@@ -1521,6 +2179,13 @@
      "texto": "UD01 · Proteger la monitorización",
      "texto_val": "UD01 · Protegir el monitoratge",
      "nivel": 3
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud09-helm-buenas-practicas/ud09-teoria/#5-networkpolicy-cortafuegos-entre-pods",
+     "texto": "UD09 · NetworkPolicy",
+     "texto_val": "UD09 · NetworkPolicy",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -1544,10 +2209,25 @@
      "texto": "Práctica 6.7 · Cortafuegos dedicado: OPNsense (opcional)",
      "texto_val": "Práctica 6.7 · Cortafuegos dedicado: OPNsense (opcional)",
      "nivel": 2
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud09-helm-buenas-practicas/ud09-practicas/#ejercicio-94--solo-la-web-llega-a-la-base-de-datos",
+     "texto": "Ejercicio 9.4 · NetworkPolicy para la base de datos",
+     "texto_val": "Exercici 9.4 · NetworkPolicy per a la base de dades",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-virtualizacion-y-alta-disponibilidad",
+   "rel": [
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-imagenes-de-contenedor-y-kubernetes",
+    "c-registros-logs-y-auditoria",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-fortificacion-y-control-de-acceso"
+   ],
    "nombre": "Virtualización y alta disponibilidad",
    "desc": "Máquinas virtuales, contenedores y réplicas para que el servicio no se detenga.",
    "nombre_val": "Virtualització i alta disponibilitat",
@@ -1587,6 +2267,20 @@
      "texto": "UD02 · SLA, SLO y disponibilidad",
      "texto_val": "UD02 · SLA, SLO i disponibilitat",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud01-que-es-docker/ud01-teoria/#2-máquina-virtual-frente-a-contenedor",
+     "texto": "UD01 · Máquina virtual frente a contenedor",
+     "texto_val": "UD01 · Màquina virtual enfront de contenidor",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud01-que-es-kubernetes/ud01-teoria/#4-la-idea-clave-estado-deseado",
+     "texto": "UD01 · Estado deseado y autocuración",
+     "texto_val": "UD01 · Estat desitjat i autocuració",
+     "nivel": 2
     },
     {
      "a": "sad",
@@ -1656,6 +2350,14 @@
    ]
   },
   {
+   "id": "c-riesgos-marco-legal-y-proteccion-de-datos",
+   "rel": [
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-copias-de-seguridad-y-recuperacion",
+    "c-fortificacion-y-control-de-acceso",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-tareas-programadas"
+   ],
    "nombre": "Riesgos, marco legal y protección de datos",
    "desc": "Qué obliga la ley y cómo se cumple al operar y al dar de baja un servicio.",
    "nombre_val": "Riscos, marc legal i protecció de dades",
@@ -1736,6 +2438,14 @@
    ]
   },
   {
+   "id": "c-nube-e-infraestructura-hibrida",
+   "rel": [
+    "c-replicacion-de-datos",
+    "c-servidores-web-https-y-proxy-inverso",
+    "c-postgresql-y-mariadb-en-produccion",
+    "c-almacenamiento-de-objetos-s3",
+    "c-docker-compose"
+   ],
    "nombre": "Nube e infraestructura híbrida",
    "desc": "Servicios gestionados y su combinación con la infraestructura propia.",
    "nombre_val": "Núvol i infraestructura híbrida",
@@ -1823,6 +2533,14 @@
    ]
   },
   {
+   "id": "c-big-data-y-analitica-de-datos",
+   "rel": [
+    "c-replicacion-de-datos",
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-bases-de-datos-nosql",
+    "c-autenticacion-y-mfa",
+    "c-indices-y-rendimiento"
+   ],
    "nombre": "Big data y analítica de datos",
    "desc": "De qué es el big data y para qué sirve a montar un almacén analítico en la nube.",
    "nombre_val": "Big data i analítica de dades",
@@ -1874,6 +2592,14 @@
    "practicas": []
   },
   {
+   "id": "c-ciberseguridad-amenazas-y-proteccion",
+   "rel": [
+    "c-autenticacion-y-mfa",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-fortificacion-y-control-de-acceso",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-cortafuegos-y-segmentacion-de-red"
+   ],
    "nombre": "Ciberseguridad: amenazas y protección",
    "desc": "Las amenazas a una organización digital y cómo se protege un sistema real.",
    "nombre_val": "Ciberseguretat: amenaces i protecció",
@@ -1947,6 +2673,14 @@
    ]
   },
   {
+   "id": "c-diseno-de-bases-de-datos-e-r-y-normalizacion",
+   "rel": [
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-transacciones-e-integridad-de-los-datos",
+    "c-usuarios-y-privilegios-en-la-base-de-datos",
+    "c-indices-y-rendimiento",
+    "c-programar-en-el-servidor"
+   ],
    "nombre": "Diseño de bases de datos: E/R y normalización",
    "desc": "Del problema real al diagrama E/R, de ahí a las tablas y, normalizando, a un diseño sin anomalías.",
    "nombre_val": "Disseny de bases de dades: E/R i normalització",
@@ -2041,6 +2775,14 @@
    ]
   },
   {
+   "id": "c-bases-de-datos-nosql",
+   "rel": [
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-big-data-y-analitica-de-datos",
+    "c-postgresql-y-mariadb-en-produccion",
+    "c-replicacion-de-datos",
+    "c-autenticacion-y-mfa"
+   ],
    "nombre": "Bases de datos NoSQL",
    "desc": "Documentos, clave-valor y columnas: cuándo conviene dejar el modelo relacional.",
    "nombre_val": "Bases de dades NoSQL",
@@ -2100,6 +2842,14 @@
    ]
   },
   {
+   "id": "c-postgresql-y-mariadb-en-produccion",
+   "rel": [
+    "c-replicacion-de-datos",
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-copias-de-seguridad-y-recuperacion",
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-virtualizacion-y-alta-disponibilidad"
+   ],
    "nombre": "PostgreSQL y MariaDB en producción",
    "desc": "Los SGBD libres que se instalan, replican, copian y vigilan en un servicio real.",
    "nombre_val": "PostgreSQL i MariaDB en producció",
@@ -2236,6 +2986,14 @@
    ]
   },
   {
+   "id": "c-replicacion-de-datos",
+   "rel": [
+    "c-postgresql-y-mariadb-en-produccion",
+    "c-nube-e-infraestructura-hibrida",
+    "c-bases-de-datos-relacionales-y-sql",
+    "c-virtualizacion-y-alta-disponibilidad",
+    "c-big-data-y-analitica-de-datos"
+   ],
    "nombre": "Replicación de datos",
    "desc": "Varias copias vivas de los datos para resistir fallos y acercarlos a quien los usa.",
    "nombre_val": "Replicació de dades",
@@ -2275,6 +3033,13 @@
      "texto": "UD05 · Particionado y replicación",
      "texto_val": "UD05 · Particionament i replicació",
      "nivel": 1
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema6-disponibilidad/teoria/#6-replicación",
+     "texto": "Tema 6 · Replicación maestro-esclavo y en cadena",
+     "texto_val": "Tema 6 · Replicación maestro-esclavo y en cadena",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -2312,10 +3077,25 @@
      "texto": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
      "texto_val": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema6-disponibilidad/practicas/#práctica-63--réplicas-del-catálogo",
+     "texto": "Práctica 6.3 · Réplicas del catálogo",
+     "texto_val": "Práctica 6.3 · Réplicas del catálogo",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-balanceo-de-carga",
+   "rel": [
+    "c-servidores-web-https-y-proxy-inverso",
+    "c-virtualizacion-y-alta-disponibilidad",
+    "c-replicacion-de-datos",
+    "c-volumenes-bloques-y-ficheros",
+    "c-postgresql-y-mariadb-en-produccion"
+   ],
    "nombre": "Balanceo de carga",
    "desc": "Repartir las peticiones entre varios servidores para crecer y no caer.",
    "nombre_val": "Balanç de càrrega",
@@ -2368,6 +3148,14 @@
    ]
   },
   {
+   "id": "c-ssh-y-acceso-remoto-seguro",
+   "rel": [
+    "c-registros-logs-y-auditoria",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-fortificacion-y-control-de-acceso",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-cortafuegos-y-segmentacion-de-red"
+   ],
    "nombre": "SSH y acceso remoto seguro",
    "desc": "Entrar en un servidor sin contraseñas, con claves, y cerrar la puerta a los intentos de fuerza bruta.",
    "nombre_val": "SSH i accés remot segur",
@@ -2455,6 +3243,14 @@
    ]
   },
   {
+   "id": "c-vpn-y-wireguard",
+   "rel": [
+    "c-ssh-y-acceso-remoto-seguro",
+    "c-servidores-web-https-y-proxy-inverso",
+    "c-postgresql-y-mariadb-en-produccion",
+    "c-replicacion-de-datos",
+    "c-seguridad-de-aplicaciones-web"
+   ],
    "nombre": "VPN y WireGuard",
    "desc": "Un túnel cifrado que une la oficina, el teletrabajo y la nube como si fueran una sola red.",
    "nombre_val": "VPN i WireGuard",
@@ -2528,6 +3324,14 @@
    ]
   },
   {
+   "id": "c-autenticacion-y-mfa",
+   "rel": [
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-ciberseguridad-amenazas-y-proteccion",
+    "c-registros-logs-y-auditoria",
+    "c-contrasenas-hash-y-sal",
+    "c-actualizaciones-y-vulnerabilidades"
+   ],
    "nombre": "Autenticación y MFA",
    "desc": "Demostrar quién eres: contraseñas, segundo factor y autenticación centralizada.",
    "nombre_val": "Autenticació i MFA",
@@ -2601,6 +3405,14 @@
    ]
   },
   {
+   "id": "c-registros-logs-y-auditoria",
+   "rel": [
+    "c-fortificacion-y-control-de-acceso",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-virtualizacion-y-alta-disponibilidad",
+    "c-servidores-web-https-y-proxy-inverso"
+   ],
    "nombre": "Registros (logs) y auditoría",
    "desc": "Qué ha pasado, cuándo y quién: leer, centralizar y conservar los registros.",
    "nombre_val": "Registres (logs) i auditoria",
@@ -2640,6 +3452,20 @@
      "texto": "UD03 · Centralizar con Loki y Alloy",
      "texto_val": "UD03 · Centralitzar amb Loki i Alloy",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema1-instalacion/teoria/#5-mensajes-de-error-y-ficheros-de-registro",
+     "texto": "Tema 1 · Alert log y trazas",
+     "texto_val": "Tema 1 · Alert log y trazas",
+     "nivel": 2
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema3-control-acceso/teoria/#8-garantizar-los-requisitos-de-seguridad",
+     "texto": "Tema 3 · Auditoría unificada",
+     "texto_val": "Tema 3 · Auditoría unificada",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -2684,10 +3510,25 @@
      "texto": "Reto · Registro de SSH en Loki",
      "texto_val": "Reto · Registro de SSH en Loki",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema3-control-acceso/practicas/#práctica-34--auditoría-de-notas-y-revisión-de-seguridad",
+     "texto": "Práctica 3.4 · Auditoría de notas",
+     "texto_val": "Práctica 3.4 · Auditoría de notas",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-tareas-programadas",
+   "rel": [
+    "c-copias-de-seguridad-y-recuperacion",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-fortificacion-y-control-de-acceso",
+    "c-programar-en-el-servidor"
+   ],
    "nombre": "Tareas programadas",
    "desc": "Que el sistema haga solo lo que se repite: copias, limpiezas e informes.",
    "nombre_val": "Tasques programades",
@@ -2720,6 +3561,20 @@
      "texto": "UD04 · Copia programada de PostgreSQL",
      "texto_val": "UD04 · Còpia programada de PostgreSQL",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema4-automatizacion/teoria/#6-tareas-programadas-con-dbms_scheduler",
+     "texto": "Tema 4 · DBMS_SCHEDULER y cron",
+     "texto_val": "Tema 4 · DBMS_SCHEDULER y cron",
+     "nivel": 2
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud08-salud-recursos/ud08-teoria/#5-tareas-job-y-cronjob",
+     "texto": "UD08 · Job y CronJob",
+     "texto_val": "UD08 · Job i CronJob",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -2750,10 +3605,32 @@
      "texto": "Práctica 4.2 · Medio externo, retención y copia del clúster con Velero",
      "texto_val": "Práctica 4.2 · Medio externo, retención y copia del clúster con Velero",
      "nivel": 3
+    },
+    {
+     "a": "asgbd",
+     "ruta": "tema4-automatizacion/practicas/#práctica-43--tareas-programadas",
+     "texto": "Práctica 4.3 · Tareas programadas",
+     "texto_val": "Práctica 4.3 · Tareas programadas",
+     "nivel": 2
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud08-salud-recursos/ud08-practicas/#ejercicio-84--copia-nocturna",
+     "texto": "Ejercicio 8.4 · Copia nocturna con un CronJob",
+     "texto_val": "Exercici 8.4 · Còpia nocturna amb un CronJob",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-imagenes-de-contenedor-y-kubernetes",
+   "rel": [
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-fortificacion-y-control-de-acceso",
+    "c-virtualizacion-y-alta-disponibilidad",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-registros-logs-y-auditoria"
+   ],
    "nombre": "Imágenes de contenedor y Kubernetes",
    "desc": "Empaquetar una aplicación en una imagen y dejar que un orquestador la mantenga viva.",
    "nombre_val": "Imatges de contenidor i Kubernetes",
@@ -2786,6 +3663,41 @@
      "texto": "UD05 · Lo que sobrevive a kubectl delete",
      "texto_val": "UD05 · El que sobreviu a kubectl delete",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud03-imagenes/ud03-teoria/",
+     "texto": "UD03 · Imágenes y registros",
+     "texto_val": "UD03 · Imatges i registres",
+     "nivel": 1
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud04-dockerfile/ud04-teoria/",
+     "texto": "UD04 · Crear imágenes con Dockerfile",
+     "texto_val": "UD04 · Crear imatges amb Dockerfile",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud01-que-es-kubernetes/ud01-teoria/",
+     "texto": "UD01 · Qué es Kubernetes",
+     "texto_val": "UD01 · Què és Kubernetes",
+     "nivel": 2
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud03-deployments/ud03-teoria/",
+     "texto": "UD03 · Deployments",
+     "texto_val": "UD03 · Deployments",
+     "nivel": 2
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud04-services/ud04-teoria/",
+     "texto": "UD04 · Services",
+     "texto_val": "UD04 · Services",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -2823,10 +3735,32 @@
      "texto": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
      "texto_val": "Práctica 4.5 · Actualización en producción sin pérdida de datos",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud04-dockerfile/ud04-practicas/",
+     "texto": "Prácticas 4 · Tu primera imagen con Dockerfile",
+     "texto_val": "Pràctiques 4 · La teua primera imatge amb Dockerfile",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud03-deployments/ud03-practicas/#ejercicio-31--la-web-de-la-foguera-con-tres-réplicas",
+     "texto": "Ejercicio 3.1 · La web con tres réplicas",
+     "texto_val": "Exercici 3.1 · La web amb tres rèpliques",
+     "nivel": 2
     }
    ]
   },
   {
+   "id": "c-secretos-y-configuracion",
+   "rel": [
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-fortificacion-y-control-de-acceso",
+    "c-servidores-web-https-y-proxy-inverso",
+    "c-docker-compose",
+    "c-imagenes-de-contenedor-y-kubernetes"
+   ],
    "nombre": "Secretos y configuración",
    "desc": "Contraseñas y claves fuera del código: variables, ficheros protegidos y gestores de secretos.",
    "nombre_val": "Secrets i configuració",
@@ -2859,6 +3793,20 @@
      "texto": "UD07 · El config.php de Nextcloud",
      "texto_val": "UD07 · El config.php de Nextcloud",
      "nivel": 2
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud08-buenas-practicas/ud08-teoria/#4-secretos",
+     "texto": "UD08 · Secretos fuera de la imagen",
+     "texto_val": "UD08 · Secrets fora de la imatge",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud05-configuracion/ud05-teoria/",
+     "texto": "UD05 · ConfigMaps y Secrets",
+     "texto_val": "UD05 · ConfigMaps i Secrets",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -2868,6 +3816,20 @@
      "texto": "Práctica 3.5 · Configuración, secretos, sondas y recursos",
      "texto_val": "Práctica 3.5 · Configuración, secretos, sondas y recursos",
      "nivel": 3
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud08-buenas-practicas/ud08-practicas/#ejercicio-82--contraseñas-como-secretos",
+     "texto": "Ejercicio 8.2 · Contraseñas como secretos",
+     "texto_val": "Exercici 8.2 · Contrasenyes com a secrets",
+     "nivel": 1
+    },
+    {
+     "a": "curso-kubernetes",
+     "ruta": "ud05-configuracion/ud05-practicas/#ejercicio-51--la-aplicación-de-socios-en-su-espacio-de-nombres",
+     "texto": "Ejercicio 5.1 · ConfigMap y Secret para la aplicación",
+     "texto_val": "Exercici 5.1 · ConfigMap i Secret per a l'aplicació",
+     "nivel": 2
     }
    ]
   }

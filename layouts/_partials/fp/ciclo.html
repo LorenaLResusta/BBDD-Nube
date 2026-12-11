@@ -1,0 +1,39 @@
+{{- /* Barra del ciclo, en todas las páginas: el camino del ciclo (ASIR, DAM, DAW o Especialización) con esta asignatura marcada
+     y los botones para ir a la asignatura anterior y a la siguiente. La especialización continúa los ciclos de grado superior. */ -}}
+{{- $f := partial "fp/datos.html" . -}}
+{{- $yo := $f.yo.id -}}
+{{- if and $yo $f.d.ciclos -}}
+{{- $val := eq site.Language.Lang "val" -}}
+{{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end -}}
+{{- $txt := dict
+  "es" (dict "ciclo" "Tu ciclo" "ant" "Asignatura anterior" "sig" "Asignatura siguiente" "antes" "Vienes de" "despues" "Después del ciclo" "inicio" "Inicio del ciclo")
+  "val" (dict "ciclo" "El teu cicle" "ant" "Assignatura anterior" "sig" "Assignatura següent" "antes" "Véns de" "despues" "Després del cicle" "inicio" "Inici del cicle")
+  "en" (dict "ciclo" "Your programme" "ant" "Previous subject" "sig" "Next subject" "antes" "Coming from" "despues" "After the programme" "inicio" "Start of the programme") -}}
+{{- $t := index $txt site.Language.Lang | default (index $txt (cond (eq site.Language.Lang "ar") "en" "es")) -}}
+<nav class="fpr-box fpr-ciclo" aria-label="{{ $t.ciclo }}">
+{{- range $c := $f.d.ciclos }}{{ if in $f.yo.ciclos $c.id }}
+  {{- $i := -1 -}}{{- range $k, $p := $c.pasos -}}{{- if eq $p.a $yo -}}{{- $i = $k -}}{{- end -}}{{- end -}}
+  {{- $n := len $c.pasos }}
+  <div class="fpr-ci">
+    <a class="fpr-ci-sig" href="{{ $c.url }}" title="{{ $c.nombre }}">{{ $c.sigla }}</a>
+    <ol class="fpr-ci-pasos">
+      {{- $grupo := "" }}
+      {{- range $k, $p := $c.pasos }}{{ $a := index $urls $p.a }}
+      {{- if and (not $p.propio) (ne $grupo "fuera") }}{{ $grupo = "fuera" }}<li class="fpr-ci-sep" aria-hidden="true">{{ $t.despues }}</li>{{ end }}
+      <li{{ if not $p.propio }} class="fpr-ci-fuera"{{ end }} style="--c:var(--fp{{ $a.nivel }})"><a href="{{ if eq $p.a $yo }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ if and $val $a.val }}val/{{ end }}{{ end }}" title="{{ $a.nombre }} · {{ $p.grupo }}"{{ if eq $p.a $yo }} aria-current="page"{{ end }}><i></i>{{ $a.corto }}</a></li>
+      {{- end }}
+    </ol>
+    <span class="fpr-ci-pn">
+      {{- if gt $i 0 }}{{ $p := index $c.pasos (sub $i 1) }}{{ $a := index $urls $p.a }}
+      <a rel="prev" href="{{ $a.url }}{{ if and $val $a.val }}val/{{ end }}" title="{{ $t.ant }}: {{ $a.nombre }}"><span aria-hidden="true">←</span> {{ $a.corto }}</a>
+      {{- else }}{{ range $c.antes }}
+      <a rel="prev" href="{{ .url }}" title="{{ $t.antes }} {{ .sigla }}"><span aria-hidden="true">←</span> {{ .sigla }}</a>
+      {{- end }}{{ end }}
+      {{- if and (ge $i 0) (lt (add $i 1) $n) }}{{ $p := index $c.pasos (add $i 1) }}{{ $a := index $urls $p.a }}
+      <a rel="next" href="{{ $a.url }}{{ if and $val $a.val }}val/{{ end }}" title="{{ $t.sig }}: {{ $a.nombre }}">{{ $a.corto }} <span aria-hidden="true">→</span></a>
+      {{- end }}
+    </span>
+  </div>
+{{- end }}{{ end }}
+</nav>
+{{- end -}}

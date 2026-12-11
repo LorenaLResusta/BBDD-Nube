@@ -1,0 +1,34 @@
+{{- /* Conceptos relacionados con uno dado, cada uno con un enlace para verlo (teoría) y otro para practicarlo.
+     Se prefiere esta asignatura; si no lo trabaja, el apartado más básico de otra. Recibe dict "f" "c". */ -}}
+{{- $f := .f -}}{{- $c := .c -}}
+{{- $yo := $f.yo.id -}}
+{{- $val := eq site.Language.Lang "val" -}}
+{{- with $c.rel -}}
+{{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end -}}
+{{- $cs := dict -}}{{- range $f.d.conceptos -}}{{- $cs = merge $cs (dict .id .) -}}{{- end -}}
+{{- $txt := dict
+  "es" (dict "t" "Conceptos relacionados" "ver" "Ver" "prac" "Practicar" "mapa" "En el mapa")
+  "val" (dict "t" "Conceptes relacionats" "ver" "Veure" "prac" "Practicar" "mapa" "En el mapa")
+  "en" (dict "t" "Related concepts" "ver" "Study" "prac" "Practise" "mapa" "On the map") -}}
+{{- $t := index $txt site.Language.Lang | default (index $txt (cond (eq site.Language.Lang "ar") "en" "es")) -}}
+<p class="fpr-sub">{{ $t.t }}</p>
+<ul class="fpr-rel">
+{{- range . }}{{ with index $cs . }}
+  {{- $o := . -}}
+  {{- $v := dict -}}{{- with where $o.enlaces "a" $yo }}{{ $v = index . 0 }}{{ else }}{{ with sort $o.enlaces "nivel" }}{{ $v = index . 0 }}{{ end }}{{ end -}}
+  {{- $p := dict -}}{{- with where ($o.practicas | default slice) "a" $yo }}{{ $p = index . 0 }}{{ else }}{{ with sort ($o.practicas | default slice) "nivel" }}{{ $p = index . 0 }}{{ end }}{{ end }}
+  <li>
+    <b>{{ cond $val ($o.nombre_val | default $o.nombre) $o.nombre }}</b>
+    <span>
+    {{- with $v.a }}{{ $a := index $urls . }}
+      <a href="{{ if eq . $yo }}{{ partial "fp/aqui.html" (dict "f" $f "ruta" $v.ruta) }}{{ else }}{{ $a.url }}{{ $v.ruta }}{{ end }}" title="{{ $a.corto }} · {{ cond $val ($v.texto_val | default $v.texto) $v.texto }}">{{ $t.ver }}<small>{{ $a.corto }}</small></a>
+    {{- end }}
+    {{- with $p.a }}{{ $a := index $urls . }}
+      <a href="{{ if eq . $yo }}{{ partial "fp/aqui.html" (dict "f" $f "ruta" $p.ruta) }}{{ else }}{{ $a.url }}{{ $p.ruta }}{{ end }}" title="{{ $a.corto }} · {{ cond $val ($p.texto_val | default $p.texto) $p.texto }}">{{ $t.prac }}<small>{{ $a.corto }}</small></a>
+    {{- end }}
+      <a href="{{ $f.d.portal }}#{{ $o.id }}">{{ $t.mapa }}</a>
+    </span>
+  </li>
+{{- end }}{{ end }}
+</ul>
+{{- end -}}

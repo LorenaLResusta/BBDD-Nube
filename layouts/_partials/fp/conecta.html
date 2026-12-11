@@ -36,6 +36,7 @@
   <details{{ if or $prac (and (eq $i 0) (not $.IsHome)) }} open{{ end }}>
     <summary>{{ cond $val ($c.nombre_val | default $c.nombre) $c.nombre }}<span aria-hidden="true">{{ range $n := slice 1 2 3 }}{{ if or (where $c.enlaces "nivel" $n) (where ($c.practicas | default slice) "nivel" $n) }}<i style="--c:var(--fp{{ $n }})"></i>{{ end }}{{ end }}</span></summary>
     <p>{{ cond $val ($c.desc_val | default $c.desc) $c.desc }}</p>
+    {{- partial "fp/recorrido.html" (dict "f" $f "c" $c "rel" $rel) }}
     {{- with index $aquiP $c.nombre }}
     <p class="fpr-en"><b>{{ $f.t.estaPag }}:</b> {{ range $k, $x := . }}{{ if $k }} · {{ end }}<a href="{{ partial "fp/aqui.html" (dict "f" $f "ruta" $x.ruta) }}">{{ cond $val ($x.texto_val | default $x.texto) $x.texto }}</a>{{ end }}</p>
     {{- end }}
@@ -57,6 +58,7 @@
       {{- end }}{{ end }}
     </ol>
     {{- end }}{{ end }}
+    {{- partial "fp/relacionados.html" (dict "f" $f "c" $c) }}
   </details>
   {{- end }}
   <p class="fpr-pie"><a href="{{ $f.d.portal }}">{{ $f.t.ver }} →</a></p>

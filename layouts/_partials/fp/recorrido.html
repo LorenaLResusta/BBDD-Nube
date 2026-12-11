@@ -1,0 +1,42 @@
+{{- /* Recorrido de un concepto: todos sus pasos (teoría y prácticas) de la base a la especialización, con la posición
+     de esta página y los botones «Paso anterior» y «Paso siguiente». Recibe dict "f" "c" (concepto) "rel" (ruta de la página). */ -}}
+{{- $f := .f -}}{{- $c := .c -}}{{- $rel := .rel -}}
+{{- $yo := $f.yo.id -}}
+{{- $val := eq site.Language.Lang "val" -}}
+{{- $urls := dict -}}{{- $ord := dict -}}
+{{- range $i, $a := $f.d.asignaturas -}}{{- $urls = merge $urls (dict $a.id $a) -}}{{- $ord = merge $ord (dict $a.id $i) -}}{{- end -}}
+{{- $txt := dict
+  "es" (dict "ver" "Ver" "prac" "Practicar" "ant" "Paso anterior" "sig" "Paso siguiente" "rec" "Recorrido" "de" "de" "inicio" "Es el primer paso" "fin" "Es el último paso")
+  "val" (dict "ver" "Veure" "prac" "Practicar" "ant" "Pas anterior" "sig" "Pas següent" "rec" "Recorregut" "de" "de" "inicio" "És el primer pas" "fin" "És l'últim pas")
+  "en" (dict "ver" "Study" "prac" "Practise" "ant" "Previous step" "sig" "Next step" "rec" "Path" "de" "of" "inicio" "First step" "fin" "Last step") -}}
+{{- $t := index $txt site.Language.Lang | default (index $txt (cond (eq site.Language.Lang "ar") "en" "es")) -}}
+{{- /* Pasos ordenados: nivel, asignatura, teoría antes que práctica */ -}}
+{{- $pasos := slice -}}
+{{- range $tipo := slice "enlaces" "practicas" -}}
+  {{- range $k, $e := index $c $tipo | default slice -}}
+    {{- $clave := printf "%d-%02d-%d-%03d" (int $e.nivel) (index $ord $e.a | default 99) (cond (eq $tipo "enlaces") 0 1) $k -}}
+    {{- $pasos = $pasos | append (dict "k" $clave "e" $e "prac" (eq $tipo "practicas")) -}}
+  {{- end -}}
+{{- end -}}
+{{- $pasos = sort $pasos "k" -}}
+{{- /* Posición: el paso de esta página; si no hay, el primero de esta asignatura */ -}}
+{{- $i := -1 -}}
+{{- range $k, $p := $pasos -}}{{- if and (lt $i 0) (eq $p.e.a $yo) (eq (index (split $p.e.ruta "#") 0) $rel) -}}{{- $i = $k -}}{{- end -}}{{- end -}}
+{{- if lt $i 0 -}}{{- range $k, $p := $pasos -}}{{- if and (lt $i 0) (eq $p.e.a $yo) -}}{{- $i = $k -}}{{- end -}}{{- end -}}{{- end -}}
+{{- if ge $i 0 -}}
+{{- $n := len $pasos -}}
+<div class="fpr-rec">
+  <p class="fpr-rec-t">{{ $t.rec }} · {{ add $i 1 }} {{ $t.de }} {{ $n }}</p>
+  <ol class="fpr-rec-barra" aria-hidden="true">
+    {{- range $k, $p := $pasos }}<li style="--c:var(--fp{{ int $p.e.nivel }})" class="{{ if eq $k $i }}aqui{{ end }}{{ if $p.prac }} prac{{ end }}"></li>{{ end }}
+  </ol>
+  <div class="fpr-rec-pn">
+    {{- if gt $i 0 }}{{ $p := index $pasos (sub $i 1) }}{{ $a := index $urls $p.e.a }}
+    <a rel="prev" href="{{ if eq $p.e.a $yo }}{{ partial "fp/aqui.html" (dict "f" $f "ruta" $p.e.ruta) }}{{ else }}{{ $a.url }}{{ $p.e.ruta }}{{ end }}" style="--c:var(--fp{{ int $p.e.nivel }})"><small><span aria-hidden="true">←</span> {{ $t.ant }} · {{ cond $p.prac $t.prac $t.ver }} · {{ $a.corto }}</small>{{ cond $val ($p.e.texto_val | default $p.e.texto) $p.e.texto }}</a>
+    {{- else }}<span class="fpr-rec-fin">{{ $t.inicio }}</span>{{ end }}
+    {{- if lt (add $i 1) $n }}{{ $p := index $pasos (add $i 1) }}{{ $a := index $urls $p.e.a }}
+    <a rel="next" class="fpr-rec-s" href="{{ if eq $p.e.a $yo }}{{ partial "fp/aqui.html" (dict "f" $f "ruta" $p.e.ruta) }}{{ else }}{{ $a.url }}{{ $p.e.ruta }}{{ end }}" style="--c:var(--fp{{ int $p.e.nivel }})"><small>{{ $t.sig }} · {{ cond $p.prac $t.prac $t.ver }} · {{ $a.corto }} <span aria-hidden="true">→</span></small>{{ cond $val ($p.e.texto_val | default $p.e.texto) $p.e.texto }}</a>
+    {{- else }}<span class="fpr-rec-fin fpr-rec-s">{{ $t.fin }}</span>{{ end }}
+  </div>
+</div>
+{{- end -}}

@@ -7,13 +7,17 @@
 <nav class="fpr-box fpr-menu" aria-label="{{ $f.t.menu }}">
   <details open>
     <summary>{{ $f.t.mapa }}</summary>
-    {{- range $n := slice 1 2 3 }}
-    <div class="fpr-niv" style="--c:var(--fp{{ $n }})">{{ index $f.niv $n }} · {{ index $f.cuando $n }}</div>
-    <ul>
-      {{- range where $f.d.asignaturas "nivel" $n }}
-      <li><a href="{{ cond (eq .id $f.yo.id) site.Home.RelPermalink .url }}" style="--c:var(--fp{{ $n }})" title="{{ .nombre }} · {{ .curso }}"{{ if eq .id $f.yo.id }} aria-current="page"{{ end }}><i></i>{{ .corto }}<small>{{ .curso }}</small></a></li>
-      {{- end }}
-    </ul>
+    {{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end }}
+    {{- range $c := $f.d.ciclos }}
+    {{- $mio := in $f.yo.ciclos $c.id }}
+    <details class="fpr-ci-m"{{ if $mio }} open{{ end }}>
+      <summary title="{{ $c.nombre }}">{{ $c.sigla }}</summary>
+      {{- $g := "" }}
+      {{- range $c.pasos }}{{ $a := index $urls .a }}
+      {{- if ne .grupo $g }}{{ if $g }}</ul>{{ end }}{{ $g = .grupo }}<div class="fpr-niv">{{ .grupo }}</div><ul>{{ end }}
+      <li><a href="{{ if eq .a $f.yo.id }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ if and $val $a.val }}val/{{ end }}{{ end }}" style="--c:var(--fp{{ $a.nivel }})" title="{{ $a.nombre }} · {{ $a.curso }}"{{ if eq .a $f.yo.id }} aria-current="page"{{ end }}><i></i>{{ $a.corto }}<small>{{ index $f.niv (int $a.nivel) }}</small></a></li>
+      {{- end }}{{ if $g }}</ul>{{ end }}
+    </details>
     {{- end }}
   </details>
   {{- $mios := slice -}}
@@ -26,12 +30,16 @@
     <ul class="fpr-lista">
       {{- range . }}
       {{- $otras := slice -}}{{- range .c.enlaces -}}{{- if and (ne .a $f.yo.id) (not (in $otras .a)) -}}{{- $otras = $otras | append .a -}}{{- end -}}{{- end }}
-      <li><a href="{{ $base }}{{ .e.ruta }}">{{ cond $val .c.nombre_val .c.nombre }}<small title="+{{ len $otras }} {{ $f.t.mas }}">+{{ len $otras }}</small></a></li>
+      <li><a href="{{ partial "fp/aqui.html" (dict "f" $f "ruta" .e.ruta) }}">{{ cond $val .c.nombre_val .c.nombre }}<small title="+{{ len $otras }} {{ $f.t.mas }}">+{{ len $otras }}</small></a></li>
       {{- end }}
     </ul>
     <p class="fpr-nada" hidden>{{ $f.t.nada }}</p>
   </details>
   {{- end }}
+  <form class="fpr-busca" action="{{ $f.d.portal }}" method="get" role="search">
+    <label for="fpr-g">{{ cond $val "On apareix un concepte?" (cond (eq site.Language.Lang "en") "Where does a concept appear?" "¿Dónde aparece un concepto?") }}</label>
+    <input id="fpr-g" class="fpr-q" name="q" type="search" placeholder="{{ cond $val "còpies, SQL, Docker…" (cond (eq site.Language.Lang "en") "backups, SQL, Docker…" "copias, SQL, Docker…") }}">
+  </form>
   <ul class="fpr-enl">
     <li><a href="{{ $f.d.portal }}">{{ $f.t.mapaC }} <span aria-hidden="true">→</span></a></li>
     <li><a href="{{ $inicio }}">{{ $f.t.portal }} <span aria-hidden="true">→</span></a></li>
