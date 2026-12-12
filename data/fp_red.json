@@ -77,11 +77,35 @@
    ]
   },
   {
+   "id": "devops",
+   "corto": "DevOps",
+   "nombre": "Metodología DevOps: preparación de entornos de despliegue",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Metodologia-DevOps/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
    "id": "despliegue",
    "corto": "Despliegue",
    "nombre": "Despliegue de plataformas de ejecución de contenedores",
    "curso": "Curso de especialización",
    "url": "https://lorenalresusta.github.io/Despliegue-Contenedores/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "integracion",
+   "corto": "Integración continua",
+   "nombre": "Flujos de integración continua",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Integracion-Continua/",
    "nivel": 3,
    "val": false,
    "ciclos": [
@@ -180,7 +204,17 @@
      "propio": false
     },
     {
+     "a": "devops",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "despliegue",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "integracion",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
     },
@@ -223,7 +257,17 @@
      "propio": false
     },
     {
+     "a": "devops",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "despliegue",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "integracion",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
     },
@@ -266,7 +310,17 @@
      "propio": false
     },
     {
+     "a": "devops",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "despliegue",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "integracion",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
     },
@@ -299,7 +353,17 @@
      "propio": true
     },
     {
+     "a": "devops",
+     "grupo": "Despliegue de productos software en contenedores (RD 144/2026)",
+     "propio": true
+    },
+    {
      "a": "despliegue",
+     "grupo": "Despliegue de productos software en contenedores (RD 144/2026)",
+     "propio": true
+    },
+    {
+     "a": "integracion",
      "grupo": "Despliegue de productos software en contenedores (RD 144/2026)",
      "propio": true
     },
@@ -1017,10 +1081,10 @@
    "id": "c-seguridad-de-aplicaciones-web",
    "rel": [
     "c-virtualizacion-y-alta-disponibilidad",
+    "c-autenticacion-y-mfa",
     "c-indices-y-rendimiento",
     "c-contrasenas-hash-y-sal",
-    "c-autenticacion-y-mfa",
-    "c-programar-en-el-servidor"
+    "c-pruebas-y-calidad-del-software"
    ],
    "nombre": "Seguridad de aplicaciones web",
    "desc": "XSS, CSRF e inyección SQL: cómo se atacan y cómo se prueban.",
@@ -1061,6 +1125,13 @@
      "texto": "UD02 · Pruebas con OWASP ZAP",
      "texto_val": "UD02 · Proves amb OWASP ZAP",
      "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud02-validacion/ud02-teoria/#5-seguridad-del-código-sast",
+     "texto": "UD02 · Análisis de seguridad del código (SAST)",
+     "texto_val": "UD02 · Anàlisi de seguretat del codi (SAST)",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -1097,6 +1168,20 @@
      "ruta": "ud02-validacion-sistema/ud02-practicas/#práctica-25--prueba-de-seguridad-con-owasp-zap",
      "texto": "Práctica 2.5 · Prueba de seguridad con OWASP ZAP",
      "texto_val": "Práctica 2.5 · Prueba de seguridad con OWASP ZAP",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud02-validacion/ud02-practicas/#práctica-24--análisis-de-seguridad-con-semgrep-y-codeql",
+     "texto": "Práctica 2.4 · Análisis de seguridad con Semgrep y CodeQL",
+     "texto_val": "Práctica 2.4 · Análisis de seguridad con Semgrep y CodeQL",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud02-validacion/ud02-practicas/#práctica-25--reto-el-módulo-de-búsqueda",
+     "texto": "Práctica 2.5 · Reto: el módulo de búsqueda",
+     "texto_val": "Práctica 2.5 · Reto: el módulo de búsqueda",
      "nivel": 3
     }
    ]
@@ -1371,8 +1456,8 @@
   {
    "id": "c-actualizaciones-y-vulnerabilidades",
    "rel": [
-    "c-imagenes-de-contenedor-y-kubernetes",
     "c-fortificacion-y-control-de-acceso",
+    "c-imagenes-de-contenedor-y-kubernetes",
     "c-monitorizacion-deteccion-y-respuesta",
     "c-secretos-y-configuracion",
     "c-virtualizacion-y-alta-disponibilidad"
@@ -1430,6 +1515,20 @@
      "texto": "UD03 · Rolling update y rollout undo",
      "texto_val": "UD03 · Rolling update i rollout undo",
      "nivel": 2
+    },
+    {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-teoria/#5-validación-calidad-seguridad-y-dependencias",
+     "texto": "UD04 · Validación, seguridad y dependencias",
+     "texto_val": "UD04 · Validació, seguretat i dependències",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud02-validacion/ud02-teoria/#4-versiones-de-las-librerías",
+     "texto": "UD02 · Versiones de las librerías bajo control",
+     "texto_val": "UD02 · Versions de les llibreries sota control",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -1476,6 +1575,20 @@
      "nivel": 3
     },
     {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-practicas/#práctica-45--seguridad-del-código-y-de-las-dependencias",
+     "texto": "Práctica 4.5 · Seguridad del código y de las dependencias",
+     "texto_val": "Práctica 4.5 · Seguridad del código y de las dependencias",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud02-validacion/ud02-practicas/#práctica-23--versiones-de-las-librerías-bajo-control",
+     "texto": "Práctica 2.3 · Versiones de las librerías bajo control",
+     "texto_val": "Práctica 2.3 · Versiones de las librerías bajo control",
+     "nivel": 3
+    },
+    {
      "a": "curso-docker",
      "ruta": "ud08-buenas-practicas/ud08-practicas/#ejercicio-84--análisis-de-vulnerabilidades",
      "texto": "Ejercicio 8.4 · Análisis de vulnerabilidades",
@@ -1495,8 +1608,8 @@
    "id": "c-copias-de-seguridad-y-recuperacion",
    "rel": [
     "c-tareas-programadas",
-    "c-actualizaciones-y-vulnerabilidades",
     "c-fortificacion-y-control-de-acceso",
+    "c-actualizaciones-y-vulnerabilidades",
     "c-monitorizacion-deteccion-y-respuesta",
     "c-postgresql-y-mariadb-en-produccion"
    ],
@@ -1567,6 +1680,13 @@
      "texto": "Tema 4 · Copia nocturna con expdp y cron",
      "texto_val": "Tema 4 · Copia nocturna con expdp y cron",
      "nivel": 2
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-teoria/#6-copias-de-seguridad-y-recuperación",
+     "texto": "UD01 · Copia y recuperación del repositorio",
+     "texto_val": "UD01 · Còpia i recuperació del repositori",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -1625,6 +1745,13 @@
      "texto": "Práctica 4.1 · Copia nocturna de EduGest",
      "texto_val": "Práctica 4.1 · Copia nocturna de EduGest",
      "nivel": 2
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-practicas/#práctica-15--copia-programada-y-restauración-comprobada",
+     "texto": "Práctica 1.5 · Copia programada y restauración comprobada",
+     "texto_val": "Práctica 1.5 · Copia programada y restauración comprobada",
+     "nivel": 3
     },
     {
      "a": "curso-docker",
@@ -1875,8 +2002,8 @@
    "id": "c-fortificacion-y-control-de-acceso",
    "rel": [
     "c-monitorizacion-deteccion-y-respuesta",
-    "c-registros-logs-y-auditoria",
     "c-actualizaciones-y-vulnerabilidades",
+    "c-registros-logs-y-auditoria",
     "c-cortafuegos-y-segmentacion-de-red",
     "c-imagenes-de-contenedor-y-kubernetes"
    ],
@@ -1961,6 +2088,20 @@
      "texto": "UD04 · Usuarios, sudo y ACL",
      "texto_val": "UD04 · Usuaris, sudo i ACL",
      "nivel": 2
+    },
+    {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-teoria/#3-acceso-usuarios-perfiles-y-credenciales",
+     "texto": "UD04 · Usuarios, perfiles y credenciales del repositorio",
+     "texto_val": "UD04 · Usuaris, perfils i credencials del repositori",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-teoria/#4-autenticación-y-autorización-de-las-integraciones",
+     "texto": "UD01 · Permisos mínimos de las integraciones",
+     "texto_val": "UD01 · Permisos mínims de les integracions",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -1993,6 +2134,27 @@
      "nivel": 3
     },
     {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-practicas/#práctica-41--organización-equipos-y-perfiles",
+     "texto": "Práctica 4.1 · Organización, equipos y perfiles",
+     "texto_val": "Práctica 4.1 · Organización, equipos y perfiles",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-practicas/#práctica-42--proteger-la-rama-principal",
+     "texto": "Práctica 4.2 · Proteger la rama principal",
+     "texto_val": "Práctica 4.2 · Proteger la rama principal",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-practicas/#práctica-13--accesos-a-la-medida-de-cada-integración",
+     "texto": "Práctica 1.3 · Accesos a la medida de cada integración",
+     "texto_val": "Práctica 1.3 · Accesos a la medida de cada integración",
+     "nivel": 3
+    },
+    {
      "a": "curso-docker",
      "ruta": "ud08-buenas-practicas/ud08-practicas/#ejercicio-81--endurecer-la-web-de-la-foguera",
      "texto": "Ejercicio 8.1 · Endurecer la web de la foguera",
@@ -2012,10 +2174,10 @@
    "id": "c-monitorizacion-deteccion-y-respuesta",
    "rel": [
     "c-fortificacion-y-control-de-acceso",
+    "c-tareas-programadas",
     "c-registros-logs-y-auditoria",
     "c-actualizaciones-y-vulnerabilidades",
-    "c-cortafuegos-y-segmentacion-de-red",
-    "c-tareas-programadas"
+    "c-imagenes-de-contenedor-y-kubernetes"
    ],
    "nombre": "Monitorización, detección y respuesta",
    "desc": "Observar el sistema, detectar lo anormal y actuar.",
@@ -2077,6 +2239,27 @@
      "texto": "UD08 · Sondas de salud",
      "texto_val": "UD08 · Sondes de salut",
      "nivel": 2
+    },
+    {
+     "a": "devops",
+     "ruta": "ud06-automatizacion/ud06-teoria/#6-métricas-rendimiento-y-capacidad",
+     "texto": "UD06 · Métricas, rendimiento y capacidad",
+     "texto_val": "UD06 · Mètriques, rendiment i capacitat",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud06-automatizacion/ud06-teoria/#8-acciones-automáticas-ante-errores",
+     "texto": "UD06 · Acciones automáticas ante errores",
+     "texto_val": "UD06 · Accions automàtiques davant d'errors",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud06-comunicacion/ud06-teoria/#3-notificaciones-que-sirven",
+     "texto": "UD06 · Alertas y avisos en el chat del equipo",
+     "texto_val": "UD06 · Alertes i avisos en el xat de l'equip",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -2128,6 +2311,27 @@
      "texto": "Práctica 5.1 · Panel de monitorización",
      "texto_val": "Práctica 5.1 · Panel de monitorización",
      "nivel": 2
+    },
+    {
+     "a": "devops",
+     "ruta": "ud06-automatizacion/ud06-practicas/#práctica-64--métricas-paneles-e-informe-de-capacidad",
+     "texto": "Práctica 6.4 · Métricas, paneles e informe de capacidad",
+     "texto_val": "Práctica 6.4 · Métricas, paneles e informe de capacidad",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud06-automatizacion/ud06-practicas/#práctica-65--acciones-automáticas-ante-errores",
+     "texto": "Práctica 6.5 · Acciones automáticas ante errores",
+     "texto_val": "Práctica 6.5 · Acciones automáticas ante errores",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud06-comunicacion/ud06-practicas/#práctica-63--notificaciones-de-la-ci-las-tareas-y-las-alertas",
+     "texto": "Práctica 6.3 · Notificaciones de la CI, las tareas y las alertas",
+     "texto_val": "Práctica 6.3 · Notificaciones de la CI, las tareas y las alertas",
+     "nivel": 3
     },
     {
      "a": "curso-kubernetes",
@@ -2222,11 +2426,11 @@
   {
    "id": "c-virtualizacion-y-alta-disponibilidad",
    "rel": [
-    "c-cortafuegos-y-segmentacion-de-red",
     "c-imagenes-de-contenedor-y-kubernetes",
-    "c-registros-logs-y-auditoria",
+    "c-cortafuegos-y-segmentacion-de-red",
     "c-actualizaciones-y-vulnerabilidades",
-    "c-fortificacion-y-control-de-acceso"
+    "c-fortificacion-y-control-de-acceso",
+    "c-registros-logs-y-auditoria"
    ],
    "nombre": "Virtualización y alta disponibilidad",
    "desc": "Máquinas virtuales, contenedores y réplicas para que el servicio no se detenga.",
@@ -2301,6 +2505,13 @@
      "ruta": "ud01-virtualizacion-ligera/ud01-practicas/#práctica-11--máquina-virtual-frente-a-contenedor",
      "texto": "UD01 · Máquina virtual frente a contenedor",
      "texto_val": "UD01 · Màquina virtual enfront de contenidor",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud06-automatizacion/ud06-teoria/#5-reglas-de-seguridad-niveles-de-servicio-y-consumo",
+     "texto": "UD06 · Niveles de servicio y límites de consumo",
+     "texto_val": "UD06 · Nivells de servei i límits de consum",
      "nivel": 3
     }
    ],
@@ -2444,7 +2655,7 @@
     "c-servidores-web-https-y-proxy-inverso",
     "c-postgresql-y-mariadb-en-produccion",
     "c-almacenamiento-de-objetos-s3",
-    "c-docker-compose"
+    "c-fortificacion-y-control-de-acceso"
    ],
    "nombre": "Nube e infraestructura híbrida",
    "desc": "Servicios gestionados y su combinación con la infraestructura propia.",
@@ -2492,6 +2703,27 @@
      "texto": "Entorno · Infraestructura como código con OpenTofu",
      "texto_val": "Entorn · Infraestructura com a codi amb OpenTofu",
      "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud02-infraestructura/",
+     "texto": "UD02 · Infraestructura propia frente a nube",
+     "texto_val": "UD02 · Infraestructura pròpia enfront del núvol",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud03-modelos-nube/ud03-teoria/#3-modelos-de-servicio",
+     "texto": "UD03 · Modelos de servicio en la nube",
+     "texto_val": "UD03 · Models de servei en el núvol",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud03-modelos-nube/ud03-teoria/#2-administración-y-gobernanza-de-entornos-híbridos-y-multinube",
+     "texto": "UD03 · Gobernanza de entornos híbridos y multinube",
+     "texto_val": "UD03 · Governança d'entorns híbrids i multinúvol",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -2528,6 +2760,27 @@
      "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-63--replicación-lógica-de-la-nube-a-la-oficina",
      "texto": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
      "texto_val": "Práctica 6.3 · Replicación lógica de la nube a la oficina",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud02-infraestructura/ud02-practicas/#práctica-22--recorrido-por-una-nube-pública-y-su-calculadora-de-precios",
+     "texto": "Práctica 2.2 · Recorrido por una nube pública y su calculadora de precios",
+     "texto_val": "Práctica 2.2 · Recorrido por una nube pública y su calculadora de precios",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud03-modelos-nube/ud03-practicas/#práctica-31--la-misma-base-de-datos-en-iaas-y-en-paas",
+     "texto": "Práctica 3.1 · La misma base de datos en IaaS y en PaaS",
+     "texto_val": "Práctica 3.1 · La misma base de datos en IaaS y en PaaS",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud03-modelos-nube/ud03-practicas/#práctica-34--gobernanza-de-un-entorno-híbrido",
+     "texto": "Práctica 3.4 · Gobernanza de un entorno híbrido",
+     "texto_val": "Práctica 3.4 · Gobernanza de un entorno híbrido",
      "nivel": 3
     }
    ]
@@ -3326,10 +3579,10 @@
   {
    "id": "c-autenticacion-y-mfa",
    "rel": [
+    "c-fortificacion-y-control-de-acceso",
     "c-cortafuegos-y-segmentacion-de-red",
     "c-ciberseguridad-amenazas-y-proteccion",
     "c-registros-logs-y-auditoria",
-    "c-contrasenas-hash-y-sal",
     "c-actualizaciones-y-vulnerabilidades"
    ],
    "nombre": "Autenticación y MFA",
@@ -3385,6 +3638,13 @@
      "texto": "UD06 · Autenticación multifactor",
      "texto_val": "UD06 · Autenticació multifactor",
      "nivel": 1
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-teoria/#4-autenticación-y-autorización-de-las-integraciones",
+     "texto": "UD01 · Tokens y claves de las integraciones",
+     "texto_val": "UD01 · Tokens i claus de les integracions",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -3525,9 +3785,9 @@
    "rel": [
     "c-copias-de-seguridad-y-recuperacion",
     "c-monitorizacion-deteccion-y-respuesta",
-    "c-actualizaciones-y-vulnerabilidades",
     "c-fortificacion-y-control-de-acceso",
-    "c-programar-en-el-servidor"
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-imagenes-de-contenedor-y-kubernetes"
    ],
    "nombre": "Tareas programadas",
    "desc": "Que el sistema haga solo lo que se repite: copias, limpiezas e informes.",
@@ -3575,6 +3835,13 @@
      "texto": "UD08 · Job y CronJob",
      "texto_val": "UD08 · Job i CronJob",
      "nivel": 2
+    },
+    {
+     "a": "devops",
+     "ruta": "ud06-automatizacion/ud06-teoria/#4-flujos-de-mantenimiento-y-despliegue",
+     "texto": "UD06 · Flujos de mantenimiento programados",
+     "texto_val": "UD06 · Fluxos de manteniment programats",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -3614,6 +3881,20 @@
      "nivel": 2
     },
     {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-practicas/#práctica-15--copia-programada-y-restauración-comprobada",
+     "texto": "Práctica 1.5 · Copia programada y restauración comprobada",
+     "texto_val": "Práctica 1.5 · Copia programada y restauración comprobada",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud06-automatizacion/ud06-practicas/#práctica-62--servidores-docker-con-roles-y-un-flujo-de-mantenimiento",
+     "texto": "Práctica 6.2 · Servidores Docker con roles y un flujo de mantenimiento",
+     "texto_val": "Práctica 6.2 · Servidores Docker con roles y un flujo de mantenimiento",
+     "nivel": 3
+    },
+    {
      "a": "curso-kubernetes",
      "ruta": "ud08-salud-recursos/ud08-practicas/#ejercicio-84--copia-nocturna",
      "texto": "Ejercicio 8.4 · Copia nocturna con un CronJob",
@@ -3626,10 +3907,10 @@
    "id": "c-imagenes-de-contenedor-y-kubernetes",
    "rel": [
     "c-actualizaciones-y-vulnerabilidades",
+    "c-secretos-y-configuracion",
     "c-fortificacion-y-control-de-acceso",
-    "c-virtualizacion-y-alta-disponibilidad",
     "c-monitorizacion-deteccion-y-respuesta",
-    "c-registros-logs-y-auditoria"
+    "c-virtualizacion-y-alta-disponibilidad"
    ],
    "nombre": "Imágenes de contenedor y Kubernetes",
    "desc": "Empaquetar una aplicación en una imagen y dejar que un orquestador la mantenga viva.",
@@ -3698,6 +3979,27 @@
      "texto": "UD04 · Services",
      "texto_val": "UD04 · Services",
      "nivel": 2
+    },
+    {
+     "a": "devops",
+     "ruta": "ud01-metodologias/ud01-teoria/#7-contenedores-en-un-flujo-cicd",
+     "texto": "UD01 · Contenedores en un flujo CI/CD",
+     "texto_val": "UD01 · Contenidors en un flux CI/CD",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud04-artefactos/ud04-teoria/#1-artefactos-y-registros",
+     "texto": "UD04 · Imágenes como artefactos y registros",
+     "texto_val": "UD04 · Imatges com a artefactes i registres",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud04-artefactos/ud04-teoria/#3-saber-qué-hay-dentro-y-quién-lo-hizo",
+     "texto": "UD04 · SBOM, firma y procedencia",
+     "texto_val": "UD04 · SBOM, signatura i procedència",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -3737,6 +4039,27 @@
      "nivel": 3
     },
     {
+     "a": "devops",
+     "ruta": "ud01-metodologias/ud01-practicas/#práctica-13--del-commit-al-contenedor",
+     "texto": "Práctica 1.3 · Del commit al contenedor",
+     "texto_val": "Práctica 1.3 · Del commit al contenedor",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud04-artefactos/ud04-practicas/#práctica-41--imágenes-versionadas-desde-git",
+     "texto": "Práctica 4.1 · Imágenes versionadas desde Git",
+     "texto_val": "Práctica 4.1 · Imágenes versionadas desde Git",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud04-artefactos/ud04-practicas/#práctica-42--sbom-firma-y-procedencia",
+     "texto": "Práctica 4.2 · SBOM, firma y procedencia",
+     "texto_val": "Práctica 4.2 · SBOM, firma y procedencia",
+     "nivel": 3
+    },
+    {
      "a": "curso-docker",
      "ruta": "ud04-dockerfile/ud04-practicas/",
      "texto": "Prácticas 4 · Tu primera imagen con Dockerfile",
@@ -3755,11 +4078,11 @@
   {
    "id": "c-secretos-y-configuracion",
    "rel": [
+    "c-imagenes-de-contenedor-y-kubernetes",
     "c-actualizaciones-y-vulnerabilidades",
     "c-fortificacion-y-control-de-acceso",
     "c-servidores-web-https-y-proxy-inverso",
-    "c-docker-compose",
-    "c-imagenes-de-contenedor-y-kubernetes"
+    "c-docker-compose"
    ],
    "nombre": "Secretos y configuración",
    "desc": "Contraseñas y claves fuera del código: variables, ficheros protegidos y gestores de secretos.",
@@ -3807,6 +4130,27 @@
      "texto": "UD05 · ConfigMaps y Secrets",
      "texto_val": "UD05 · ConfigMaps i Secrets",
      "nivel": 2
+    },
+    {
+     "a": "devops",
+     "ruta": "ud05-entornos-codigo/ud05-teoria/#5-el-estado-y-los-secretos",
+     "texto": "UD05 · El estado y los secretos de OpenTofu",
+     "texto_val": "UD05 · L'estat i els secrets d'OpenTofu",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud05-entornos-codigo/ud05-teoria/#4-parámetros-por-entorno",
+     "texto": "UD05 · Parámetros por entorno",
+     "texto_val": "UD05 · Paràmetres per entorn",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud04-artefactos/ud04-teoria/#2-versión-y-configuración-parámetros-de-integración",
+     "texto": "UD04 · Parámetros de integración",
+     "texto_val": "UD04 · Paràmetres d'integració",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -3815,6 +4159,20 @@
      "ruta": "ud03-kubernetes/ud03-practicas/#práctica-35--configuración-secretos-sondas-y-recursos",
      "texto": "Práctica 3.5 · Configuración, secretos, sondas y recursos",
      "texto_val": "Práctica 3.5 · Configuración, secretos, sondas y recursos",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud05-entornos-codigo/ud05-practicas/#práctica-52--estado-compartido-y-cifrado",
+     "texto": "Práctica 5.2 · Estado compartido y cifrado",
+     "texto_val": "Práctica 5.2 · Estado compartido y cifrado",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud04-artefactos/ud04-practicas/#práctica-45--parámetros-reutilizables-y-únicos",
+     "texto": "Práctica 4.5 · Parámetros reutilizables y únicos",
+     "texto_val": "Práctica 4.5 · Parámetros reutilizables y únicos",
      "nivel": 3
     },
     {
@@ -3830,6 +4188,460 @@
      "texto": "Ejercicio 5.1 · ConfigMap y Secret para la aplicación",
      "texto_val": "Exercici 5.1 · ConfigMap i Secret per a l'aplicació",
      "nivel": 2
+    }
+   ]
+  },
+  {
+   "id": "c-metodologias-agiles-y-devops",
+   "rel": [
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-imagenes-de-contenedor-y-kubernetes",
+    "c-control-de-versiones-con-git",
+    "c-integracion-y-entrega-continuas-ci-cd",
+    "c-actualizaciones-y-vulnerabilidades"
+   ],
+   "nombre": "Metodologías ágiles y DevOps",
+   "desc": "Cómo se organiza el trabajo de un equipo: cascada, Scrum, Kanban y la cultura DevOps que une desarrollo y operaciones.",
+   "nombre_val": "Metodologies àgils i DevOps",
+   "desc_val": "Com s'organitza el treball d'un equip: cascada, Scrum, Kanban i la cultura DevOps que uneix desenvolupament i operacions.",
+   "enlaces": [
+    {
+     "a": "devops",
+     "ruta": "ud01-metodologias/ud01-teoria/#2-la-metodología-en-cascada",
+     "texto": "UD01 · La metodología en cascada",
+     "texto_val": "UD01 · La metodologia en cascada",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud01-metodologias/ud01-teoria/#3-las-metodologías-ágiles",
+     "texto": "UD01 · Metodologías ágiles",
+     "texto_val": "UD01 · Metodologies àgils",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud01-metodologias/ud01-teoria/#5-devops",
+     "texto": "UD01 · DevOps",
+     "texto_val": "UD01 · DevOps",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud01-metodologias/ud01-teoria/#4-herramientas-de-gestión-de-proyectos",
+     "texto": "UD01 · Herramientas de gestión de proyectos",
+     "texto_val": "UD01 · Eines de gestió de projectes",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud06-comunicacion/ud06-teoria/#1-plataformas-de-comunicación-y-de-gestión",
+     "texto": "UD06 · Comunicación y gestión del equipo",
+     "texto_val": "UD06 · Comunicació i gestió de l'equip",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud06-comunicacion/ud06-teoria/#5-medir-el-equipo-las-métricas-dora",
+     "texto": "UD06 · Métricas DORA",
+     "texto_val": "UD06 · Mètriques DORA",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "devops",
+     "ruta": "ud01-metodologias/ud01-practicas/#práctica-11--cascada-frente-a-scrum-el-mismo-encargo-dos-veces",
+     "texto": "Práctica 1.1 · Cascada frente a Scrum: el mismo encargo dos veces",
+     "texto_val": "Práctica 1.1 · Cascada frente a Scrum: el mismo encargo dos veces",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud01-metodologias/ud01-practicas/#práctica-12--un-tablero-ágil-en-github-projects",
+     "texto": "Práctica 1.2 · Un tablero ágil en GitHub Projects",
+     "texto_val": "Práctica 1.2 · Un tablero ágil en GitHub Projects",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud06-comunicacion/ud06-practicas/#práctica-61--el-canal-y-el-tablero-del-equipo",
+     "texto": "Práctica 6.1 · El canal y el tablero del equipo",
+     "texto_val": "Práctica 6.1 · El canal y el tablero del equipo",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud06-comunicacion/ud06-practicas/#práctica-65--métricas-dora-del-equipo",
+     "texto": "Práctica 6.5 · Métricas DORA del equipo",
+     "texto_val": "Práctica 6.5 · Métricas DORA del equipo",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "id": "c-control-de-versiones-con-git",
+   "rel": [
+    "c-fortificacion-y-control-de-acceso",
+    "c-integracion-y-entrega-continuas-ci-cd",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-metodologias-agiles-y-devops"
+   ],
+   "nombre": "Control de versiones con Git",
+   "desc": "Ramas, fusiones, etiquetas y revisiones: la historia del código como base del trabajo en equipo.",
+   "nombre_val": "Control de versions amb Git",
+   "desc_val": "Branques, fusions, etiquetes i revisions: la història del codi com a base del treball en equip.",
+   "enlaces": [
+    {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-teoria/#2-git-y-los-flujos-de-ramas",
+     "texto": "UD04 · Git y los flujos de ramas",
+     "texto_val": "UD04 · Git i els fluxos de branques",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-teoria/#1-ramas-estables-y-ramas-de-trabajo",
+     "texto": "UD01 · Ramas estables y ramas de trabajo",
+     "texto_val": "UD01 · Branques estables i branques de treball",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-teoria/#2-fusionar-rebasar-y-resolver-conflictos",
+     "texto": "UD01 · Fusionar, rebasar y resolver conflictos",
+     "texto_val": "UD01 · Fusionar, rebasar i resoldre conflictes",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-teoria/#3-versiones-y-etiquetas",
+     "texto": "UD01 · Versiones y etiquetas",
+     "texto_val": "UD01 · Versions i etiquetes",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud05-rama-estable/ud05-teoria/#1-commits-convencionales",
+     "texto": "UD05 · Commits convencionales",
+     "texto_val": "UD05 · Commits convencionals",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud06-comunicacion/ud06-teoria/#4-relacionar-los-errores-con-el-código",
+     "texto": "UD06 · De un error a su commit",
+     "texto_val": "UD06 · D'un error al seu commit",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-practicas/#práctica-11--ramas-fusiones-y-conflictos",
+     "texto": "Práctica 1.1 · Ramas, fusiones y conflictos",
+     "texto_val": "Práctica 1.1 · Ramas, fusiones y conflictos",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud01-repositorios/ud01-practicas/#práctica-12--versiones-con-etiquetas-y-semver",
+     "texto": "Práctica 1.2 · Versiones con etiquetas y SemVer",
+     "texto_val": "Práctica 1.2 · Versiones con etiquetas y SemVer",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud05-rama-estable/ud05-practicas/#práctica-52--conflictos-en-equipo",
+     "texto": "Práctica 5.2 · Conflictos en equipo",
+     "texto_val": "Práctica 5.2 · Conflictos en equipo",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud06-comunicacion/ud06-practicas/#práctica-64--de-un-error-a-su-commit",
+     "texto": "Práctica 6.4 · De un error a su commit",
+     "texto_val": "Práctica 6.4 · De un error a su commit",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-practicas/#práctica-42--proteger-la-rama-principal",
+     "texto": "Práctica 4.2 · Proteger la rama principal",
+     "texto_val": "Práctica 4.2 · Proteger la rama principal",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "id": "c-pruebas-y-calidad-del-software",
+   "rel": [
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-seguridad-de-aplicaciones-web",
+    "c-integracion-y-entrega-continuas-ci-cd",
+    "c-fortificacion-y-control-de-acceso",
+    "c-virtualizacion-y-alta-disponibilidad"
+   ],
+   "nombre": "Pruebas y calidad del software",
+   "desc": "Pruebas automáticas, análisis estático y criterios de calidad que deciden si un cambio puede entrar.",
+   "nombre_val": "Proves i qualitat del programari",
+   "desc_val": "Proves automàtiques, anàlisi estàtica i criteris de qualitat que decideixen si un canvi pot entrar.",
+   "enlaces": [
+    {
+     "a": "integracion",
+     "ruta": "ud02-validacion/ud02-teoria/#2-pruebas",
+     "texto": "UD02 · Pruebas unitarias y de integración",
+     "texto_val": "UD02 · Proves unitàries i d'integració",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud02-validacion/ud02-teoria/#3-sintaxis-y-semántica",
+     "texto": "UD02 · Sintaxis y semántica",
+     "texto_val": "UD02 · Sintaxi i semàntica",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-teoria/#5-validación-calidad-seguridad-y-dependencias",
+     "texto": "UD04 · Validación del código",
+     "texto_val": "UD04 · Validació del codi",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud02-validacion-sistema/ud02-teoria/#61-pruebas-de-rendimiento-con-k6",
+     "texto": "UD02 · Pruebas de rendimiento con k6",
+     "texto_val": "UD02 · Proves de rendiment amb k6",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "integracion",
+     "ruta": "ud02-validacion/ud02-practicas/#práctica-21--pruebas-unitarias-y-cobertura",
+     "texto": "Práctica 2.1 · Pruebas unitarias y cobertura",
+     "texto_val": "Práctica 2.1 · Pruebas unitarias y cobertura",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud02-validacion/ud02-practicas/#práctica-22--sintaxis-y-semántica-automáticas",
+     "texto": "Práctica 2.2 · Sintaxis y semántica automáticas",
+     "texto_val": "Práctica 2.2 · Sintaxis y semántica automáticas",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud03-pipelines/ud03-practicas/#práctica-32--pruebas-de-integración-con-servicios-reales",
+     "texto": "Práctica 3.2 · Pruebas de integración con servicios reales",
+     "texto_val": "Práctica 3.2 · Pruebas de integración con servicios reales",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-practicas/#práctica-43--validar-antes-del-commit-con-pre-commit",
+     "texto": "Práctica 4.3 · Validar antes del commit con pre-commit",
+     "texto_val": "Práctica 4.3 · Validar antes del commit con pre-commit",
+     "nivel": 3
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud02-validacion-sistema/ud02-practicas/#práctica-25--prueba-de-seguridad-con-owasp-zap",
+     "texto": "Práctica 2.5 · Prueba de seguridad con OWASP ZAP",
+     "texto_val": "Práctica 2.5 · Prueba de seguridad con OWASP ZAP",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "id": "c-integracion-y-entrega-continuas-ci-cd",
+   "rel": [
+    "c-control-de-versiones-con-git",
+    "c-pruebas-y-calidad-del-software",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-fortificacion-y-control-de-acceso",
+    "c-imagenes-de-contenedor-y-kubernetes"
+   ],
+   "nombre": "Integración y entrega continuas (CI/CD)",
+   "desc": "Cada cambio se valida, se construye y se publica de forma automática con un pipeline.",
+   "nombre_val": "Integració i lliurament continus (CI/CD)",
+   "desc_val": "Cada canvi es valida, es construeix i es publica de manera automàtica amb un pipeline.",
+   "enlaces": [
+    {
+     "a": "devops",
+     "ruta": "ud01-metodologias/ud01-teoria/#6-integración-y-despliegue-continuos-cicd",
+     "texto": "UD01 · Integración y despliegue continuos",
+     "texto_val": "UD01 · Integració i desplegament continus",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud03-pipelines/ud03-teoria/#2-github-actions-a-fondo",
+     "texto": "UD03 · GitHub Actions a fondo",
+     "texto_val": "UD03 · GitHub Actions a fons",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud03-pipelines/ud03-teoria/#4-rendimiento-caché-paralelismo-matrices-y-artefactos",
+     "texto": "UD03 · Caché, paralelismo y matrices",
+     "texto_val": "UD03 · Memòria cau, paral·lelisme i matrius",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud03-pipelines/ud03-teoria/#5-plantillas-código-de-integración-reutilizable",
+     "texto": "UD03 · Plantillas reutilizables",
+     "texto_val": "UD03 · Plantilles reutilitzables",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud05-rama-estable/ud05-teoria/#3-la-cola-de-fusión",
+     "texto": "UD05 · La cola de fusión",
+     "texto_val": "UD05 · La cua de fusió",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud05-entornos-codigo/ud05-teoria/#6-flujos-de-trabajo-que-crean-los-entornos",
+     "texto": "UD05 · Flujos que crean los entornos",
+     "texto_val": "UD05 · Fluxos que creen els entorns",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "devops",
+     "ruta": "ud04-repositorios/ud04-practicas/#práctica-44--comprobaciones-obligatorias-en-la-ci",
+     "texto": "Práctica 4.4 · Comprobaciones obligatorias en la CI",
+     "texto_val": "Práctica 4.4 · Comprobaciones obligatorias en la CI",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud05-entornos-codigo/ud05-practicas/#práctica-54--un-flujo-de-trabajo-que-crea-los-entornos",
+     "texto": "Práctica 5.4 · Un flujo de trabajo que crea los entornos",
+     "texto_val": "Práctica 5.4 · Un flujo de trabajo que crea los entornos",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud03-pipelines/ud03-practicas/#práctica-31--anatomía-de-un-flujo",
+     "texto": "Práctica 3.1 · Anatomía de un flujo",
+     "texto_val": "Práctica 3.1 · Anatomía de un flujo",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud03-pipelines/ud03-practicas/#práctica-33--un-pipeline-rápido",
+     "texto": "Práctica 3.3 · Un pipeline rápido",
+     "texto_val": "Práctica 3.3 · Un pipeline rápido",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud03-pipelines/ud03-practicas/#práctica-36--reto-cinco-pipelines-rotos",
+     "texto": "Práctica 3.6 · Reto: cinco pipelines rotos",
+     "texto_val": "Práctica 3.6 · Reto: cinco pipelines rotos",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud05-rama-estable/ud05-practicas/#práctica-51--commits-convencionales-y-cola-de-fusión",
+     "texto": "Práctica 5.1 · Commits convencionales y cola de fusión",
+     "texto_val": "Práctica 5.1 · Commits convencionales y cola de fusión",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "id": "c-infraestructura-como-codigo",
+   "rel": [
+    "c-secretos-y-configuracion",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-nube-e-infraestructura-hibrida",
+    "c-imagenes-de-contenedor-y-kubernetes",
+    "c-integracion-y-entrega-continuas-ci-cd"
+   ],
+   "nombre": "Infraestructura como código",
+   "desc": "Servidores, redes y servicios descritos en ficheros versionados y aplicados con una herramienta.",
+   "nombre_val": "Infraestructura com a codi",
+   "desc_val": "Servidors, xarxes i serveis descrits en fitxers versionats i aplicats amb una eina.",
+   "enlaces": [
+    {
+     "a": "devops",
+     "ruta": "ud05-entornos-codigo/ud05-teoria/#2-infraestructura-como-código",
+     "texto": "UD05 · Infraestructura como código",
+     "texto_val": "UD05 · Infraestructura com a codi",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud05-entornos-codigo/ud05-teoria/#3-opentofu",
+     "texto": "UD05 · OpenTofu",
+     "texto_val": "UD05 · OpenTofu",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud06-automatizacion/ud06-teoria/#2-ansible",
+     "texto": "UD06 · Ansible",
+     "texto_val": "UD06 · Ansible",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud04-artefactos/ud04-teoria/#5-ciclo-de-vida-de-la-infraestructura",
+     "texto": "UD04 · Ciclo de vida de la infraestructura",
+     "texto_val": "UD04 · Cicle de vida de la infraestructura",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "guia/entorno/#3-infraestructura-como-código-con-opentofu",
+     "texto": "Entorno · Infraestructura como código con OpenTofu",
+     "texto_val": "Entorn · Infraestructura com a codi amb OpenTofu",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "devops",
+     "ruta": "ud05-entornos-codigo/ud05-practicas/#práctica-51--primeros-pasos-con-opentofu",
+     "texto": "Práctica 5.1 · Primeros pasos con OpenTofu",
+     "texto_val": "Práctica 5.1 · Primeros pasos con OpenTofu",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud05-entornos-codigo/ud05-practicas/#práctica-53--revisión-y-producción-con-un-módulo-y-dos-ficheros-de-parámetros",
+     "texto": "Práctica 5.3 · Revisión y producción con un módulo y dos ficheros de parámetros",
+     "texto_val": "Práctica 5.3 · Revisión y producción con un módulo y dos ficheros de parámetros",
+     "nivel": 3
+    },
+    {
+     "a": "devops",
+     "ruta": "ud06-automatizacion/ud06-practicas/#práctica-61--ansible-desde-cero",
+     "texto": "Práctica 6.1 · Ansible desde cero",
+     "texto_val": "Práctica 6.1 · Ansible desde cero",
+     "nivel": 3
+    },
+    {
+     "a": "integracion",
+     "ruta": "ud04-artefactos/ud04-practicas/#práctica-44--ciclo-de-vida-de-la-infraestructura",
+     "texto": "Práctica 4.4 · Ciclo de vida de la infraestructura",
+     "texto_val": "Práctica 4.4 · Ciclo de vida de la infraestructura",
+     "nivel": 3
+    },
+    {
+     "a": "bbdd-nube",
+     "ruta": "ud04-bases-datos/ud04-practicas/#práctica-41--rds-postgresql-con-opentofu",
+     "texto": "Práctica 4.1 · RDS PostgreSQL con OpenTofu",
+     "texto_val": "Práctica 4.1 · RDS PostgreSQL con OpenTofu",
+     "nivel": 3
     }
    ]
   }
