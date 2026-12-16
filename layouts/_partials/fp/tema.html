@@ -79,4 +79,25 @@ body{font-family:"Helvetica Neue",Helvetica,Arial,system-ui,-apple-system,"Segoe
 .fpr-top .fpr-dd-p{border-color:var(--fp-ci,currentColor);border-top-width:4px;border-radius:0 0 10px 10px}
 .fpr-top .fpr-dd-t{color:var(--fp-ci,inherit)}
 .fpr-top li a[aria-current]{box-shadow:inset 3px 0 0 var(--fp-a);background:var(--fp-soft)}
+/* Avisos (> [!NOTE], [!TIP], [!IMPORTANT], [!WARNING], [!CAUTION]): cada tipo con su color, icono y nombre */
+.markdown blockquote.book-hint{--av:var(--accent-color,var(--fp-a));position:relative;margin:1.25rem 0;padding:2.3rem 1.1rem .9rem 1.1rem;border:1px solid color-mix(in srgb,var(--av) 30%,transparent);border-left:6px solid var(--av);border-radius:0 12px 12px 0;background:color-mix(in srgb,var(--av) 8%,var(--body-background))}
+.markdown blockquote.book-hint::before{position:absolute;top:.7rem;left:1.1rem;font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--av)}
+.markdown blockquote.book-hint>:first-child{margin-top:0}.markdown blockquote.book-hint>:last-child{margin-bottom:0}
+.markdown blockquote.book-hint.note{--av:var(--color-accent-note)}.markdown blockquote.book-hint.note::before{content:"ℹ️ Nota"}
+.markdown blockquote.book-hint.tip{--av:var(--color-accent-tip)}.markdown blockquote.book-hint.tip::before{content:"✅ Recomendación"}
+.markdown blockquote.book-hint.important{--av:var(--color-accent-important)}.markdown blockquote.book-hint.important::before{content:"⭐ Importante"}
+.markdown blockquote.book-hint.warning{--av:var(--color-accent-warning)}.markdown blockquote.book-hint.warning::before{content:"⚠️ Atención"}
+.markdown blockquote.book-hint.caution{--av:var(--color-accent-caution)}.markdown blockquote.book-hint.caution::before{content:"⛔ Peligro"}
+.markdown blockquote.book-hint.danger{--av:var(--color-accent-caution)}.markdown blockquote.book-hint.danger::before{content:"⛔ Peligro"}
+.markdown blockquote.book-hint.info{--av:var(--color-accent-note)}.markdown blockquote.book-hint.info::before{content:"ℹ️ Nota"}
+:lang(ca) .markdown blockquote.book-hint.note::before,:lang(ca) .markdown blockquote.book-hint.info::before{content:"ℹ️ Nota"}
+:lang(ca) .markdown blockquote.book-hint.tip::before{content:"✅ Recomanació"}
+:lang(ca) .markdown blockquote.book-hint.important::before{content:"⭐ Important"}
+:lang(ca) .markdown blockquote.book-hint.warning::before{content:"⚠️ Atenció"}
+:lang(ca) .markdown blockquote.book-hint:is(.caution,.danger)::before{content:"⛔ Perill"}
+:lang(en) .markdown blockquote.book-hint.note::before,:lang(en) .markdown blockquote.book-hint.info::before{content:"ℹ️ Note"}
+:lang(en) .markdown blockquote.book-hint.tip::before{content:"✅ Tip"}
+:lang(en) .markdown blockquote.book-hint.important::before{content:"⭐ Important"}
+:lang(en) .markdown blockquote.book-hint.warning::before{content:"⚠️ Warning"}
+:lang(en) .markdown blockquote.book-hint:is(.caution,.danger)::before{content:"⛔ Danger"}
 </style>
