@@ -1,4 +1,4 @@
-{{- /* Barra superior común de FP, a todo el ancho (en Relearn, sobre la columna del contenido): solo DAM, DAW, ASIR (módulos por curso, data/fp_ciclos.json) y los cursos (un submenú por curso) de
+{{- /* Barra superior común de FP, a todo el ancho (en Relearn, sobre la columna del contenido): solo DAM, DAW, ASIR (módulos por curso, data/fp_ciclos.json) y un menú por cada curso de especialización de
      especialización de la GVA (data/fp_cursos.json) con sus módulos. La barra lateral izquierda queda solo para esta asignatura. */ -}}
 {{- $f := partial "fp/datos.html" . -}}
 {{- if $f.yo.id -}}
@@ -31,51 +31,39 @@
       </details>
       {{- end }}{{ end }}
       {{- with hugo.Data.fp_cursos }}
-      {{- $esp := false -}}{{- range .cursos -}}{{- range .modulos -}}{{- if eq .a $f.yo.id -}}{{- $esp = true -}}{{- end -}}{{- end -}}{{- end }}
-      <details class="fpr-dd fpr-dd-e">
-        <summary{{ if $esp }} class="fpr-on"{{ end }}>{{ cond $val "Cursos d'especialització" (cond $en "Specialisation courses" "Cursos de especialización") }}</summary>
+      <span class="fpr-sep">{{ cond $val "Cursos d'especialització" (cond $en "Specialisation courses" "Cursos de especialización") }}</span>
+      {{- range $i, $cu := .cursos }}
+      {{- $aqui := false -}}{{- range .modulos -}}{{- if eq .a $f.yo.id -}}{{- $aqui = true -}}{{- end -}}{{- end }}
+      <details class="fpr-dd fpr-dd-c">
+        <summary title="{{ .nombre }}"{{ if $aqui }} class="fpr-on"{{ end }}>{{ .corto | default .nombre }}</summary>
         <div class="fpr-dd-p">
-          {{- range $i, $cu := .cursos }}
-          {{- $aqui := false -}}{{- range .modulos -}}{{- if eq .a $f.yo.id -}}{{- $aqui = true -}}{{- end -}}{{- end }}
-          <details class="fpr-sub" name="fpr-ce"{{ if or $aqui (and (not $esp) (eq $i 0)) }} open{{ end }}>
-            <summary{{ if $aqui }} class="fpr-on"{{ end }}>{{ .nombre }}</summary>
-            <div class="fpr-sub-p">
-              <a class="fpr-dd-t" href="{{ .gva }}" title="{{ cond $val "Fitxa del curs a la Generalitat Valenciana" (cond $en "Course page at the Generalitat Valenciana" "Ficha del curso en la Generalitat Valenciana") }}">{{ .nombre }} <span aria-hidden="true">↗</span></a>
-              <ul>
-                {{- range .modulos }}{{ $a := index $urls .a }}
-                <li>{{ if $a }}<a href="{{ if eq .a $f.yo.id }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ end }}" style="--c:var(--fp{{ $a.nivel }})"{{ if eq .a $f.yo.id }} aria-current="page"{{ end }}><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></a>{{ else }}<span class="fpr-sin"><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></span>{{ end }}</li>
-                {{- end }}
-              </ul>
-            </div>
-          </details>
-          {{- end }}
+          <a class="fpr-dd-t" href="{{ .gva }}" title="{{ cond $val "Fitxa del curs a la Generalitat Valenciana" (cond $en "Course page at the Generalitat Valenciana" "Ficha del curso en la Generalitat Valenciana") }}">{{ .nombre }} <span aria-hidden="true">↗</span></a>
+          <ul>
+            {{- range .modulos }}{{ $a := index $urls .a }}
+            <li>{{ if $a }}<a href="{{ if eq .a $f.yo.id }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ end }}" style="--c:var(--fp{{ $a.nivel }})"{{ if eq .a $f.yo.id }} aria-current="page"{{ end }}><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></a>{{ else }}<span class="fpr-sin"><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></span>{{ end }}</li>
+            {{- end }}
+          </ul>
         </div>
       </details>
+      {{- end }}
       {{- end }}
     </nav>
   </div>
 </header>
 <style>
-#fpr-top .fpr-dd-e{position:static}
-#fpr-top .fpr-dd-e>.fpr-dd-p{display:block;left:1rem;right:auto;width:min(50rem,calc(100vw - 2rem));min-height:20rem;padding:.6rem 0;position:absolute}
-#fpr-top .fpr-sub>summary{list-style:none;cursor:pointer;width:17rem;padding:.45rem 1rem;font-size:.84rem;line-height:1.3;border-left:3px solid transparent}
-#fpr-top .fpr-sub>summary::-webkit-details-marker{display:none}
-#fpr-top .fpr-sub>summary::after{content:"›";float:right;margin-left:.5rem;color:var(--fp1)}
-#fpr-top .fpr-sub>summary:hover,#fpr-top .fpr-sub[open]>summary{background:var(--fpl);border-left-color:var(--fpi);font-weight:600}
-#fpr-top .fpr-sub>summary.fpr-on{font-weight:700}
-#fpr-top .fpr-sub-p{position:absolute;left:18rem;right:0;top:0;bottom:0;overflow:auto;padding:.75rem 1.25rem .9rem;border-left:1px solid var(--fpl)}
-#fpr-top .fpr-sub-p .fpr-dd-t{font-size:.84rem;padding-bottom:.3rem;margin-bottom:.25rem;border-bottom:1px solid var(--fpl)}
-#fpr-top .fpr-sub-p .fpr-dd-t span{color:var(--fp1);font-weight:400}
-@media (max-width:56rem){#fpr-top .fpr-dd-e>.fpr-dd-p{position:static;width:auto;min-height:0;padding:0 0 .6rem}
-#fpr-top .fpr-sub>summary{width:auto;padding:.45rem .25rem}#fpr-top .fpr-sub>summary::after{content:"+"}#fpr-top .fpr-sub[open]>summary::after{content:"−"}
-#fpr-top .fpr-sub-p{position:static;border-left:0;padding:.2rem .25rem .7rem 1rem}}
+@media (min-width:56.01rem){#fpr-top .fpr-top-nav{flex-wrap:wrap}}
+#fpr-top .fpr-sin{color:color-mix(in srgb,currentColor 55%,transparent)}
+#fpr-top .fpr-sep{align-self:center;margin:0 .1rem 0 .9rem;padding-left:.9rem;border-left:1px solid var(--fpl);font-size:.68rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:color-mix(in srgb,currentColor 60%,transparent);white-space:nowrap}
+#fpr-top .fpr-dd-c>.fpr-dd-p{width:min(30rem,calc(100vw - 2rem))}
+#fpr-top .fpr-dd-c .fpr-dd-t{font-size:.84rem;line-height:1.3;padding-bottom:.3rem;margin-bottom:.25rem;border-bottom:1px solid var(--fpl)}
+#fpr-top .fpr-dd-c .fpr-dd-t span{color:var(--fp1);font-weight:400}
+@media (max-width:56rem){#fpr-top .fpr-sep{display:block;margin:.6rem 0 .2rem;padding:0;border:0}#fpr-top .fpr-dd-c>.fpr-dd-p{width:auto}}
 </style>
 <script>
 (function(){var h=document.getElementById("fpr-top");if(!h)return;var rb=document.getElementById("R-body");if(rb){rb.insertBefore(h,rb.firstChild);h.classList.add("fpr-top-rl")}else document.body.insertBefore(h,document.body.firstChild);
 var r=document.documentElement,mq=matchMedia("(max-width:56rem)");function alto(){r.style.setProperty("--fpr-h",(mq.matches||rb?0:h.offsetHeight)+"px")}
 alto();addEventListener("resize",alto);if(window.ResizeObserver)new ResizeObserver(alto).observe(h);
-h.querySelectorAll(".fpr-sub").forEach(function(d){d.addEventListener("mouseenter",function(){if(!mq.matches&&!d.open){h.querySelectorAll(".fpr-sub").forEach(function(o){o.open=o===d})}});d.addEventListener("toggle",function(){if(d.open)h.querySelectorAll(".fpr-sub").forEach(function(o){if(o!==d)o.open=false})})});
-var dd=h.querySelectorAll(".fpr-dd");dd.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)dd.forEach(function(o){if(o!==d)o.open=false})})});
+var dd=h.querySelectorAll(".fpr-dd");dd.forEach(function(d){d.addEventListener("toggle",function(){if(!d.open)return;dd.forEach(function(o){if(o!==d)o.open=false});var p=d.querySelector(".fpr-dd-p");if(!p||mq.matches)return;p.style.left="";var r=p.getBoundingClientRect(),x=r.right-(document.documentElement.clientWidth-8);if(x>0)p.style.left=Math.min(0,-x)+"px"})});
 document.addEventListener("click",function(e){if(!e.target.closest(".fpr-dd"))dd.forEach(function(o){o.open=false})});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")dd.forEach(function(o){if(o.open){o.open=false;o.querySelector("summary").focus()}})});
 })();
