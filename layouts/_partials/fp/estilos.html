@@ -7,28 +7,69 @@ html[data-r-theme-variant*="light"]:root :is(.fpr-box,.fpr-pn){--fp1:#6b6b6b;--f
 .fpr-box a,.fpr-pn a{text-decoration:none;color:inherit}
 .fpr-box a:focus-visible,.fpr-pn a:focus-visible,.fpr-box summary:focus-visible,.fpr-q:focus-visible{outline:2px solid var(--fpi);outline-offset:2px}
 .fpr-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-/* Menú lateral */
-.fpr-menu{border-top:2px solid var(--fpi);border-bottom:1px solid var(--fpl);padding:.6rem 0 .5rem;margin:0 0 1rem}
-.fpr-menu details{margin:0 0 .35rem}
-.fpr-menu summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.4rem;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.35rem 0}
-.fpr-menu summary::-webkit-details-marker{display:none}
-.fpr-menu summary::after{content:"+";margin-left:auto;font-size:1rem;font-weight:400;line-height:1}
-.fpr-menu details[open]>summary::after{content:"−"}
+/* Barra superior común: ciclos, conceptos, mapa y buscador. La barra lateral queda para la asignatura. */
+.fpr-top{position:sticky;top:0;z-index:40;background:var(--fpf);color:var(--fpi);border-bottom:1px solid var(--fpl);font-size:.875rem}
+.fpr-top-1{display:flex;align-items:center;gap:.25rem 1rem;padding:0 1rem;min-height:3rem;border-bottom:1px solid var(--fpl)}
+.fpr-marca{flex:none;font-weight:800;font-size:1rem;letter-spacing:-.01em;white-space:nowrap;margin-right:.5rem}
+.fpr-mv,.fpr-mv-b{display:none}
+.fpr-top-nav{display:flex;align-items:stretch;gap:0;flex:1;min-width:0;align-self:stretch}
+.fpr-dd{position:relative;display:flex}
+.fpr-dd>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.4rem;padding:0 .7rem;font-weight:700;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+.fpr-dd>summary::-webkit-details-marker{display:none}
+.fpr-dd>summary::after{content:"";width:.35rem;height:.35rem;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.12rem) rotate(45deg)}
+.fpr-dd[open]>summary::after{transform:translateY(.08rem) rotate(-135deg)}
+.fpr-dd>summary:hover,.fpr-dd[open]>summary,.fpr-top-a:hover{background:var(--fps)}
+.fpr-dd>summary.fpr-on{border-bottom-color:var(--fpi)}
+.fpr-dd-p{position:absolute;left:0;top:100%;z-index:45;width:min(26rem,calc(100vw - 2rem));max-height:calc(100vh - 7rem);overflow:auto;background:var(--fpf);border:1.5px solid var(--fpi);padding:.75rem 1rem .9rem;box-shadow:0 10px 30px rgba(0,0,0,.14)}
+.fpr-dd-t{display:block;font-weight:700;margin:0 0 .3rem}
+a.fpr-dd-t:hover{text-decoration:underline!important}
+.fpr-top ul{list-style:none;margin:0;padding:0}
+.fpr-top li a{display:flex;align-items:center;gap:.5rem;padding:.35rem .45rem;margin:0 -.45rem;border-radius:3px;line-height:1.3}
+.fpr-top li a:hover{background:var(--fps)}
+.fpr-top li a span{flex:1}
+.fpr-top li a i{width:.55rem;height:.55rem;border-radius:50%;border:2px solid var(--c);flex:none}
+.fpr-top li a[aria-current]{font-weight:700;box-shadow:inset 2px 0 0 var(--fpi)}
+.fpr-top li a[aria-current] i{background:var(--c)}
+.fpr-top li small{flex:none;font-size:.72rem;color:var(--fp1);white-space:nowrap}
+.fpr-top-a{flex:none;display:flex;align-items:center;padding:0 .7rem;font-weight:700;white-space:nowrap}
+.fpr-busca{margin:0 0 0 auto;display:flex;align-items:center}
+.fpr-busca .fpr-q{width:15rem;margin:0}
 .fpr-n{font-weight:400;letter-spacing:0;border:1px solid var(--fpl);border-radius:999px;padding:0 .4rem;font-size:.7rem}
-.fpr-niv{display:flex;align-items:center;gap:.45rem;margin:.55rem 0 .15rem;font-size:.7rem;font-weight:600;color:var(--c)}
+.fpr-niv{display:flex;align-items:center;gap:.45rem;margin:.55rem 0 .15rem;font-size:.7rem;font-weight:600;color:var(--fp1)}
 .fpr-niv::after{content:"";flex:1;height:1px;background:var(--fpl)}
-.fpr-menu ul{list-style:none;margin:0;padding:0}
-.fpr-menu li a{display:flex;align-items:center;gap:.5rem;padding:.3rem .4rem;border-radius:3px}
-.fpr-menu li a:hover{background:var(--fps)}
-.fpr-menu li a i{width:.55rem;height:.55rem;border-radius:50%;border:2px solid var(--c);flex:none}
-.fpr-menu li a[aria-current]{font-weight:700;box-shadow:inset 2px 0 0 var(--fpi)}
-.fpr-menu li a[aria-current] i{background:var(--c)}
-.fpr-menu small{margin-left:auto;font-size:.7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:48%;color:var(--fp1)}
 .fpr-q{width:100%;box-sizing:border-box;font:inherit;padding:.35rem .5rem;margin:.2rem 0 .4rem;border:1px solid var(--fpl);border-radius:3px;background:transparent;color:inherit}
 .fpr-lista{max-height:22rem;overflow-y:auto}
 .fpr-nada{margin:.3rem .4rem;color:var(--fp1)}
-.fpr-enl{border-top:1px solid var(--fpl);margin-top:.4rem!important;padding-top:.35rem!important}
-.fpr-enl a{font-weight:600}
+.fpr-top .fpr-ciclo{margin:0;padding:0 1rem;border:0}
+.fpr-top .fpr-ci{border-bottom:0;padding:.3rem 0}
+.fpr-top .fpr-ci+.fpr-ci{border-top:1px solid var(--fpl)}
+/* Los paneles fijos del tema (menú de la asignatura y «En esta página») empiezan bajo la barra */
+.book-menu .book-menu-content,.book-toc .book-toc-content{top:var(--fpr-h,0px)}
+@media (max-width:72rem){.fpr-busca .fpr-q{width:11rem}}
+.fpr-top-rl{position:relative;z-index:200}
+@media (min-width:56.01rem){.fpr-top-rl .fpr-busca .fpr-q{width:10rem}}
+@media (min-width:56.01rem) and (max-width:85rem){.fpr-top-rl .fpr-top-a{display:none}}
+@media (max-width:62rem){.fpr-top-a{display:none}}
+@media (max-width:56rem){
+.fpr-top{position:static}
+.fpr-top-1{flex-wrap:wrap;padding:.4rem 1rem}
+.fpr-mv-b{display:inline-flex;align-items:center;margin-left:auto;border:1px solid var(--fpi);border-radius:3px;padding:.25rem .6rem;font-weight:700;cursor:pointer}
+.fpr-mv-b::after{content:"+";margin-left:.45rem;font-weight:400}
+.fpr-mv:checked+.fpr-mv-b::after{content:"−"}
+.fpr-mv:focus-visible+.fpr-mv-b{outline:2px solid var(--fpi);outline-offset:2px}
+.fpr-mv{display:block;position:absolute;opacity:0;width:1px;height:1px}
+.fpr-top-nav{display:none;flex:1 1 100%;flex-direction:column;padding:.3rem 0 .6rem}
+.fpr-mv:checked~.fpr-top-nav{display:flex}
+.fpr-dd{display:block;border-top:1px solid var(--fpl)}
+.fpr-dd>summary{padding:.6rem 0;justify-content:space-between;border-bottom:0;margin:0}
+.fpr-dd>summary.fpr-on{box-shadow:inset 3px 0 0 var(--fpi);padding-left:.6rem}
+.fpr-dd-p{position:static;width:auto;max-height:none;border:0;box-shadow:none;padding:0 0 .6rem}
+.fpr-top-a{flex:none;display:flex;padding:.6rem 0;border-top:1px solid var(--fpl)}
+.fpr-busca{margin:.4rem 0 0}.fpr-busca .fpr-q{width:100%}
+.fpr-top .fpr-ci{flex-wrap:wrap}
+.fpr-top .fpr-ciclo .fpr-ci-pasos{flex:1 1 100%;flex-wrap:wrap}
+.fpr-top .fpr-ciclo .fpr-ci-pn{margin-left:0}
+}
 /* Bloque «Conecta con otras asignaturas» */
 .fpr{margin:3rem 0 1rem;padding-top:1.25rem;border-top:2px solid var(--fpi);font-size:1rem}
 .fpr>h2{margin:0 0 .25rem}
@@ -103,8 +144,6 @@ html[data-r-theme-variant*="light"]:root :is(.fpr-box,.fpr-pn){--fp1:#6b6b6b;--f
 .fpr-ciclo .fpr-ci-pn{display:flex;flex:none;gap:.4rem;margin-left:auto}
 .fpr-ciclo .fpr-ci-pn a{display:inline-block;border:1px solid var(--fpl);border-radius:3px;padding:.15rem .5rem;white-space:nowrap;font-weight:600}
 .fpr-ci-pn a:hover{border-color:var(--fpi);background:var(--fps)}
-.fpr-menu .fpr-ci-m{margin:.2rem 0 .3rem .2rem}
-.fpr-menu .fpr-ci-m>summary{font-size:.75rem;letter-spacing:.04em}
 /* Recorrido de un concepto: posición y paso anterior / siguiente */
 .fpr-rec{margin:.2rem .9rem .6rem;padding:.6rem .7rem;background:var(--fps);border-radius:3px}
 .fpr-rec-t{margin:0 0 .35rem;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--fp1)}
@@ -127,5 +166,4 @@ html[data-r-theme-variant*="light"]:root :is(.fpr-box,.fpr-pn){--fp1:#6b6b6b;--f
 .fpr-rel a:hover{border-color:var(--fpi);background:var(--fps)}
 .fpr-rel a small{font-weight:400;color:var(--fp1);font-size:.72rem}
 @media (max-width:40rem){.fpr-rec-pn{grid-template-columns:1fr}.fpr-rec-pn .fpr-rec-s{grid-column:1;text-align:left;align-items:flex-start}.fpr-ci-pn{margin-left:0}}
-.fpr-busca{margin:.5rem 0 0}.fpr-busca label{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:0 0 .2rem}
 </style>
