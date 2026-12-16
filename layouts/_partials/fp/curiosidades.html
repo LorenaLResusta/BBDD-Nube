@@ -1,0 +1,25 @@
+{{- /* «¿Sabías que…?» y «Caso real» de la unidad (data/fp_curiosidades.json, generado por FP/tools/curiosidades.py).
+     Solo en castellano. Se pintan al final y un script los coloca entre los apartados de la página. */ -}}
+{{- if and .File (in (slice "es" "") site.Language.Lang) -}}
+{{- with hugo.Data.fp_curiosidades -}}{{- with index .paginas (replace $.File.Path "\\" "/") -}}
+<div class="fpc-cajas" id="fpc-cajas">
+{{- range . }}{{ $s := eq .tipo "sabias" }}
+<aside class="fpc fpc-{{ .tipo }}" aria-label="{{ cond $s "¿Sabías que…?" "Caso real" }}">
+  <p class="fpc-et"><span aria-hidden="true">{{ cond $s "💡" "🌍" }}</span>{{ cond $s "¿Sabías que…?" "Caso real" }}</p>
+  <h4>{{ .titulo }}</h4>
+  <p>{{ .texto }}</p>
+  <p class="fpc-f">Fuente: <a href="{{ .url }}" target="_blank" rel="noopener">{{ .fuente }}</a> ↗</p>
+</aside>
+{{- end }}
+</div>
+<script>
+(function(){var w=document.getElementById("fpc-cajas");if(!w)return;
+var art=document.querySelector(".book-page article.markdown")||w.parentNode;
+var h=[].filter.call(art.querySelectorAll("h2"),function(x){return !x.closest(".fpr,.fpr-box,.fpc,details,.book-tabs")});
+var c=w.querySelectorAll(".fpc");if(!c.length)return;
+var pos=h.length>=3?[1,Math.max(2,Math.round(h.length*2/3))]:(h.length==2?[1,-1]:[-1,-1]);
+[].forEach.call(c,function(b,i){var k=pos[i]===undefined?-1:pos[i];var t=h[k];if(t)t.parentNode.insertBefore(b,t);else art.appendChild(b)});
+w.remove()})();
+</script>
+{{- end -}}{{- end -}}
+{{- end -}}

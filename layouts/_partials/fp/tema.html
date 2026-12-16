@@ -1,42 +1,82 @@
+{{- /* Tema común de las webs de FP: limpio y con color. Cada asignatura tiene su color (--fp-a), los niveles y los ciclos
+     tienen los suyos, y las cajas «¿Sabías que…?» y «Caso real» (fp/curiosidades.html) son iguales en todas las webs. */ -}}
+{{- $colores := dict
+  "gbd" (slice "#0f766e" "#2dd4bf") "bbdd" (slice "#1d4ed8" "#60a5fa") "iaw" (slice "#c2410c" "#fb923c")
+  "seguridad-y-alta-disponibilidad" (slice "#b91c1c" "#f87171") "asgbd" (slice "#6d28d9" "#a78bfa")
+  "docker" (slice "#0369a1" "#38bdf8") "kubernetes" (slice "#4338ca" "#818cf8")
+  "despliegue-contenedores" (slice "#0e7490" "#22d3ee") "mantenimiento-contenedores" (slice "#15803d" "#4ade80")
+  "bbdd-nube" (slice "#a21caf" "#e879f9") "digitalizacion" (slice "#b45309" "#fbbf24")
+  "metodologia-devops" (slice "#be185d" "#f472b6") "integracion-continua" (slice "#047857" "#34d399")
+  "incidentes-ciberseguridad" (slice "#be123c" "#fb7185") -}}
+{{- $repo := index (split (strings.TrimSuffix "/" (urls.Parse site.BaseURL).Path) "/") 1 | default "" | lower -}}
+{{- $c := index $colores $repo | default (slice "#2563eb" "#60a5fa") -}}
 <style>
-/* Aspecto común de las webs de FP: blanco y negro, limpio y sobrio. Va fuera de las capas del tema, por eso prevalece. */
-:root{--body-background:#fff;--body-font-color:#111;--color-link:#111;--color-visited-link:#111;
-  --gray-100:#f5f5f5;--gray-200:#e5e5e5;--gray-500:#8a8a8a;
-  --color-accent-default:#6b6b6b;--color-accent-note:#111;--color-accent-tip:#4a4a4a;--color-accent-important:#000;--color-accent-warning:#6b6b6b;--color-accent-caution:#000;
-  --bd-accent:#111;--sad-accent:#111;color-scheme:light}
-:root[data-theme=dark]{--body-background:#0f0f0f;--body-font-color:#ededed;--color-link:#fff;--color-visited-link:#fff;
-  --gray-100:#181818;--gray-200:#262626;--gray-500:#7a7a7a;
-  --color-accent-default:#9a9a9a;--color-accent-note:#f2f2f2;--color-accent-tip:#bdbdbd;--color-accent-important:#fff;--color-accent-warning:#9a9a9a;--color-accent-caution:#fff;
-  --bd-accent:#f2f2f2;--sad-accent:#f2f2f2;color-scheme:dark}
-@media (prefers-color-scheme:dark){:root[data-theme=auto]{--body-background:#0f0f0f;--body-font-color:#ededed;--color-link:#fff;--color-visited-link:#fff;
-  --gray-100:#181818;--gray-200:#262626;--gray-500:#7a7a7a;
-  --color-accent-default:#9a9a9a;--color-accent-note:#f2f2f2;--color-accent-tip:#bdbdbd;--color-accent-important:#fff;--color-accent-warning:#9a9a9a;--color-accent-caution:#fff;
-  --bd-accent:#f2f2f2;--sad-accent:#f2f2f2;color-scheme:dark}}
+/* Paleta común. --fp-a: color de la asignatura; --fp-n1..3: niveles; --fp-dam/daw/asir/esp: ciclos y cursos. */
+:root{--fp-a:{{ index $c 0 | safeCSS }};--fp-ink:#14161a;--fp-bg:#fff;--fp-soft:color-mix(in srgb,var(--fp-a) 7%,#fff);--fp-line:color-mix(in srgb,var(--fp-a) 22%,#e5e7eb);
+  --fp-n1:#16a34a;--fp-n2:#2563eb;--fp-n3:#9333ea;--fp-dam:#db2777;--fp-daw:#ea580c;--fp-asir:#0891b2;--fp-esp:#7c3aed;
+  --body-background:#fff;--body-font-color:#1f2328;--color-link:var(--fp-a);--color-visited-link:var(--fp-a);
+  --gray-100:#f6f7f9;--gray-200:#e6e8ec;--gray-500:#8b93a1;
+  --color-accent-default:#64748b;--color-accent-note:#2563eb;--color-accent-tip:#16a34a;--color-accent-important:#9333ea;--color-accent-warning:#d97706;--color-accent-caution:#dc2626;
+  --bd-accent:var(--fp-a);--sad-accent:var(--fp-a);color-scheme:light}
+:root[data-theme=dark]{--fp-a:{{ index $c 1 | safeCSS }};--fp-ink:#eef0f3;--fp-bg:#111318;--fp-soft:color-mix(in srgb,var(--fp-a) 12%,#111318);--fp-line:color-mix(in srgb,var(--fp-a) 30%,#2a2e36);
+  --fp-n1:#4ade80;--fp-n2:#60a5fa;--fp-n3:#c084fc;--fp-dam:#f472b6;--fp-daw:#fb923c;--fp-asir:#22d3ee;--fp-esp:#a78bfa;
+  --body-background:#111318;--body-font-color:#e6e8eb;--color-link:var(--fp-a);--color-visited-link:var(--fp-a);
+  --gray-100:#191c22;--gray-200:#2a2e36;--gray-500:#7d8594;
+  --color-accent-default:#94a3b8;--color-accent-note:#60a5fa;--color-accent-tip:#4ade80;--color-accent-important:#c084fc;--color-accent-warning:#fbbf24;--color-accent-caution:#f87171;
+  --bd-accent:var(--fp-a);--sad-accent:var(--fp-a);color-scheme:dark}
+@media (prefers-color-scheme:dark){:root[data-theme=auto]{--fp-a:{{ index $c 1 | safeCSS }};--fp-ink:#eef0f3;--fp-bg:#111318;--fp-soft:color-mix(in srgb,var(--fp-a) 12%,#111318);--fp-line:color-mix(in srgb,var(--fp-a) 30%,#2a2e36);
+  --fp-n1:#4ade80;--fp-n2:#60a5fa;--fp-n3:#c084fc;--fp-dam:#f472b6;--fp-daw:#fb923c;--fp-asir:#22d3ee;--fp-esp:#a78bfa;
+  --body-background:#111318;--body-font-color:#e6e8eb;--color-link:var(--fp-a);--color-visited-link:var(--fp-a);
+  --gray-100:#191c22;--gray-200:#2a2e36;--gray-500:#7d8594;
+  --color-accent-default:#94a3b8;--color-accent-note:#60a5fa;--color-accent-tip:#4ade80;--color-accent-important:#c084fc;--color-accent-warning:#fbbf24;--color-accent-caution:#f87171;
+  --bd-accent:var(--fp-a);--sad-accent:var(--fp-a);color-scheme:dark}}
 body{font-family:"Helvetica Neue",Helvetica,Arial,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+/* Títulos con el color de la asignatura */
 .markdown h1,.markdown h2,.markdown h3,.markdown h4{font-weight:700;letter-spacing:-.012em;line-height:1.2}
-.markdown h1{font-size:2.1rem;border-bottom:2px solid var(--body-font-color);padding-bottom:.4rem}
-.markdown h2{padding-bottom:.25rem;border-bottom:1px solid var(--gray-200)}
-.markdown a,.book-toc a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:var(--gray-500)}
+.markdown h1{font-size:2.1rem;padding-bottom:.5rem;border-bottom:0;background:linear-gradient(90deg,var(--fp-a),var(--fp-n2) 45%,var(--fp-n3) 70%,var(--fp-daw)) bottom left/100% 4px no-repeat}
+.markdown h2{padding:.1rem 0 .3rem .7rem;border-bottom:1px solid var(--fp-line);box-shadow:inset 4px 0 0 var(--fp-a)}
+.markdown h3{color:var(--fp-a)}
+.markdown a{color:var(--fp-a);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:color-mix(in srgb,var(--fp-a) 45%,transparent)}
 .markdown a:hover{text-decoration-color:currentColor;text-decoration-thickness:2px}
-.markdown blockquote,.book-hint,.markdown-alert{border-radius:2px}
+.markdown blockquote{border-left-color:var(--fp-a);background:var(--fp-soft);border-radius:0 8px 8px 0}
+.markdown .book-hint,.markdown-alert{border-radius:0 8px 8px 0}
+.markdown code:not(pre code){background:var(--fp-soft);border:1px solid var(--fp-line);border-radius:4px;padding:.05em .3em}
+.markdown table th{background:var(--fp-soft)!important;border-bottom:2px solid var(--fp-a)}
+.markdown table tr:nth-child(2n) td{background:color-mix(in srgb,var(--gray-100) 60%,transparent)}
+/* Menú de la asignatura y «En esta página» */
 .book-brand{letter-spacing:-.01em}
+.book-brand a{color:var(--fp-a)}
 .book-menu{border-right:1px solid var(--gray-200)}
-.book-menu a{color:var(--body-font-color);opacity:1}
-.book-menu a:hover{text-decoration:underline;text-underline-offset:.2em}
-.book-menu a.active{font-weight:700;color:var(--body-font-color);box-shadow:inset 2px 0 0 var(--body-font-color);padding-left:.5rem}
+.book-menu a{color:var(--body-font-color);opacity:1;border-radius:6px}
+.book-menu a:hover{color:var(--fp-a);text-decoration:none}
+.book-menu a.active{font-weight:700;color:var(--fp-a);background:var(--fp-soft);box-shadow:inset 3px 0 0 var(--fp-a);padding-left:.5rem}
 .book-toc{border-left:1px solid var(--gray-200)}
 .book-toc a{color:var(--body-font-color)}
-.book-search input{border-radius:2px;border:1px solid var(--gray-200);background:var(--body-background)}
-.book-search input:focus{border-color:var(--body-font-color);outline:0}
-.markdown table th{background:var(--gray-100)!important}
+.book-toc a:hover,.book-toc a.active{color:var(--fp-a)}
+.book-search input{border-radius:8px;border:1px solid var(--gray-200);background:var(--body-background)}
+.book-search input:focus{border-color:var(--fp-a);outline:0;box-shadow:0 0 0 3px color-mix(in srgb,var(--fp-a) 20%,transparent)}
 /* En oscuro los acentos son claros: el texto blanco de insignias y botones pasa a oscuro */
 :root[data-theme=dark] :is(.bd-btn,.bd-ce-code,.bd-ra-code,.bd-chip.on,.bd-pasos-badge,.bd-pasos-dot.on,.bd-pill,.bd-pipe span.cur,.bd-w button,.sad-btn,.sad-ce-code,.sad-ra-code,.sad-chip.on,.sad-pasos-badge,.sad-pasos-dot.on,.sad-pill,.sad-pipe span.cur,.sad-w button,.bd-check-badge){color:var(--body-background)!important}
 @media (prefers-color-scheme:dark){:root[data-theme=auto] :is(.bd-btn,.bd-ce-code,.bd-ra-code,.bd-chip.on,.bd-pasos-badge,.bd-pasos-dot.on,.bd-pill,.bd-pipe span.cur,.bd-w button,.sad-btn,.sad-ce-code,.sad-ra-code,.sad-chip.on,.sad-pasos-badge,.sad-pasos-dot.on,.sad-pill,.sad-pipe span.cur,.sad-w button,.bd-check-badge){color:var(--body-background)!important}}
 .fpr-lang{display:flex;align-items:center;gap:.5rem;margin:0 0 1rem;position:relative}
-.fpr-lang select{flex:1;font:inherit;color:var(--body-font-color);background:var(--body-background);border:1px solid var(--gray-500);border-radius:2px;padding:.4rem 2rem .4rem .6rem;cursor:pointer;appearance:none;-webkit-appearance:none;
+.fpr-lang select{flex:1;font:inherit;color:var(--body-font-color);background:var(--body-background);border:1px solid var(--gray-500);border-radius:8px;padding:.4rem 2rem .4rem .6rem;cursor:pointer;appearance:none;-webkit-appearance:none;
   background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 14px) 52%,calc(100% - 9px) 52%;background-size:5px 5px;background-repeat:no-repeat}
-.fpr-lang select:hover,.fpr-lang select:focus{border-color:var(--body-font-color);outline:0}
-.fpr-lang select:focus-visible{outline:2px solid var(--body-font-color);outline-offset:2px}
+.fpr-lang select:hover,.fpr-lang select:focus{border-color:var(--fp-a);outline:0}
+.fpr-lang select:focus-visible{outline:2px solid var(--fp-a);outline-offset:2px}
 .fpr-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-::selection{background:var(--body-font-color);color:var(--body-background)}
+::selection{background:color-mix(in srgb,var(--fp-a) 30%,transparent)}
+/* Barra superior: franja de colores y cada ciclo con el suyo */
+.fpr-top::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--fp-dam) 0 25%,var(--fp-daw) 25% 50%,var(--fp-asir) 50% 75%,var(--fp-esp) 75%)}
+.fpr-top .fpr-marca{color:var(--fp-ink)}
+.fpr-top .fpr-marca::before{content:"";display:inline-block;width:.7rem;height:.7rem;margin-right:.45rem;border-radius:3px;vertical-align:-.05rem;background:conic-gradient(var(--fp-dam) 0 25%,var(--fp-daw) 0 50%,var(--fp-asir) 0 75%,var(--fp-esp) 0)}
+.fpr-top-nav>.fpr-dd:nth-of-type(1){--fp-ci:var(--fp-dam)}
+.fpr-top-nav>.fpr-dd:nth-of-type(2){--fp-ci:var(--fp-daw)}
+.fpr-top-nav>.fpr-dd:nth-of-type(3){--fp-ci:var(--fp-asir)}
+.fpr-top-nav>.fpr-dd-e{--fp-ci:var(--fp-esp)}
+.fpr-top .fpr-dd>summary{color:var(--fp-ci,inherit)}
+.fpr-top .fpr-dd>summary.fpr-on{border-bottom-color:var(--fp-ci,currentColor)}
+.fpr-top .fpr-dd>summary:hover,.fpr-top .fpr-dd[open]>summary{background:color-mix(in srgb,var(--fp-ci,#888) 10%,transparent)}
+.fpr-top .fpr-dd-p{border-color:var(--fp-ci,currentColor);border-top-width:4px;border-radius:0 0 10px 10px}
+.fpr-top .fpr-dd-t{color:var(--fp-ci,inherit)}
+.fpr-top li a[aria-current]{box-shadow:inset 3px 0 0 var(--fp-a);background:var(--fp-soft)}
 </style>

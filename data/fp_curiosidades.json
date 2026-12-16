@@ -1,0 +1,116 @@
+{
+ "paginas": {
+  "ud01-seleccion-almacenamiento/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "S3 cumple 20 años",
+    "texto": "Amazon S3 se abrió al público el 14 de marzo de 2006 y fue de los primeros servicios de AWS. Hoy guarda cientos de billones de objetos.",
+    "fuente": "Wikipedia · Amazon S3",
+    "url": "https://en.wikipedia.org/wiki/Amazon_S3"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Estadísticas reales de discos que fallan",
+    "texto": "Backblaze publica cada trimestre la tasa de fallos de los cientos de miles de discos de sus centros de datos, por modelo. Son datos reales para decidir qué almacenamiento comprar.",
+    "fuente": "Backblaze · Hard drive test data",
+    "url": "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data"
+   }
+  ],
+  "ud02-almacenamiento-objetos/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Once nueves",
+    "texto": "AWS diseña S3 para una durabilidad del 99,999999999 % («once nueves»): si guardas 10 millones de objetos, de media perderías uno cada 10 000 años.",
+    "fuente": "AWS · S3 storage classes",
+    "url": "https://aws.amazon.com/s3/storage-classes/"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un error al teclear tumbó media Internet",
+    "texto": "El 28 de febrero de 2017 un técnico de AWS escribió mal un comando y retiró más servidores de S3 de los previstos en us-east-1. Durante unas cuatro horas fallaron miles de webs y servicios que dependían de esa región.",
+    "fuente": "AWS · Summary of the Amazon S3 service disruption",
+    "url": "https://aws.amazon.com/message/41926/"
+   }
+  ],
+  "ud03-bloques-ficheros/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "NFS tiene 40 años",
+    "texto": "Sun Microsystems creó NFS en 1984 para compartir ficheros por red como si fueran locales. Los servicios de ficheros en la nube (EFS, Azure Files, Filestore) siguen hablando NFS o SMB.",
+    "fuente": "Wikipedia · Network File System",
+    "url": "https://es.wikipedia.org/wiki/Network_File_System"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Volúmenes atascados en us-east-1",
+    "texto": "En abril de 2011 un cambio de red mal hecho provocó que miles de volúmenes EBS de AWS se quedaran bloqueados en us-east-1. Reddit, Quora y otros estuvieron caídos durante horas o días.",
+    "fuente": "AWS · Summary of the EC2 and EBS service event",
+    "url": "https://aws.amazon.com/message/65648/"
+   }
+  ],
+  "ud04-bases-datos/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Bases de datos sin servidor que cuidar",
+    "texto": "Amazon RDS apareció en 2009 y Aurora en 2014. Con un servicio administrado el proveedor se ocupa de parches, copias y réplicas; tú te ocupas del diseño y las consultas.",
+    "fuente": "Wikipedia · Amazon RDS",
+    "url": "https://en.wikipedia.org/wiki/Amazon_Relational_Database_Service"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Amazon apaga su último Oracle",
+    "texto": "En 2019 la parte de comercio de Amazon terminó de migrar unas 7500 bases de datos Oracle (75 petabytes) a servicios de AWS como Aurora y DynamoDB.",
+    "fuente": "AWS News Blog · Amazon turned off its final Oracle database",
+    "url": "https://aws.amazon.com/blogs/aws/migration-complete-amazons-consumer-business-just-turned-off-its-final-oracle-database/"
+   }
+  ],
+  "ud05-transferencia-sincronizacion/ud05-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Un camión con 100 petabytes",
+    "texto": "AWS Snowmobile era un contenedor de 14 metros en un camión que transportaba hasta 100 PB de datos. A veces la carretera es más rápida que la fibra. AWS lo retiró en 2024.",
+    "fuente": "AWS News Blog · AWS Snowmobile",
+    "url": "https://aws.amazon.com/blogs/aws/aws-snowmobile-move-exabytes-of-data-to-the-cloud-in-weeks/"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "La foto del agujero negro viajó en avión",
+    "texto": "Para la primera imagen de un agujero negro (2019), el Event Horizon Telescope reunió unos 5 petabytes. Era más rápido enviar los discos duros en avión que mandar los datos por Internet.",
+    "fuente": "Wikipedia · Event Horizon Telescope",
+    "url": "https://es.wikipedia.org/wiki/Event_Horizon_Telescope"
+   }
+  ],
+  "ud06-nube-hibrida/ud06-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La nube en tu propio centro de datos",
+    "texto": "Con AWS Outposts (2019), Azure Stack o Google Distributed Cloud el proveedor instala su hardware en tu centro de datos y lo gestionas con las mismas herramientas que la nube pública.",
+    "fuente": "AWS · Outposts",
+    "url": "https://aws.amazon.com/outposts/"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Dropbox se va (en parte) de AWS",
+    "texto": "En 2016 Dropbox pasó cerca del 90 % de los datos de sus usuarios de Amazon S3 a su propia infraestructura, Magic Pocket, y siguió usando AWS para otras partes. Es un ejemplo real de modelo híbrido.",
+    "fuente": "Dropbox Tech · Magic Pocket infrastructure",
+    "url": "https://dropbox.tech/infrastructure/magic-pocket-infrastructure"
+   }
+  ],
+  "ud07-analitica-olap/ud07-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "OLAP lo bautizó Codd",
+    "texto": "El término OLAP (procesamiento analítico en línea) lo acuñó Codd en 1993, el mismo que inventó el modelo relacional, para distinguir el análisis del día a día transaccional (OLTP).",
+    "fuente": "Wikipedia · OLAP",
+    "url": "https://es.wikipedia.org/wiki/OLAP"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Pop-Tarts antes de un huracán",
+    "texto": "Analizando el historial de ventas, Walmart descubrió que antes de un huracán no solo se vendían linternas: las Pop-Tarts de fresa multiplicaban por siete sus ventas. Lo contó The New York Times en 2004.",
+    "fuente": "The New York Times · What Wal-Mart knows about customers' habits",
+    "url": "https://www.nytimes.com/2004/11/14/business/yourmoney/what-walmart-knows-about-customers-habits.html"
+   }
+  ]
+ }
+}
