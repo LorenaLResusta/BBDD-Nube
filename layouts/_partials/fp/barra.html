@@ -1,5 +1,5 @@
 {{- /* Barra superior común de FP, a todo el ancho (en Relearn, sobre la columna del contenido): solo DAM, DAW, ASIR y los cursos de
-     especialización de la GVA (data/fp_cursos.json) con sus módulos; debajo, el camino del ciclo. La barra lateral izquierda queda solo para esta asignatura. */ -}}
+     especialización de la GVA (data/fp_cursos.json) con sus módulos. La barra lateral izquierda queda solo para esta asignatura. */ -}}
 {{- $f := partial "fp/datos.html" . -}}
 {{- if $f.yo.id -}}
 {{- $val := eq site.Language.Lang "val" -}}
@@ -46,7 +46,6 @@
       {{- end }}
     </nav>
   </div>
-  {{- partial "fp/ciclo.html" . -}}
 </header>
 <script>
 (function(){var h=document.getElementById("fpr-top");if(!h)return;var rb=document.getElementById("R-body");if(rb){rb.insertBefore(h,rb.firstChild);h.classList.add("fpr-top-rl")}else document.body.insertBefore(h,document.body.firstChild);
