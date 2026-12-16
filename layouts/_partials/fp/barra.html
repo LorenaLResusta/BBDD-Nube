@@ -31,7 +31,7 @@
       </details>
       {{- end }}{{ end }}
       {{- with hugo.Data.fp_cursos }}
-      <span class="fpr-sep">{{ cond $val "Cursos d'especialització" (cond $en "Specialisation courses" "Cursos de especialización") }}</span>
+      <span class="fpr-sep" title="{{ cond $val "Cursos d'especialització" (cond $en "Specialisation courses" "Cursos de especialización") }}">{{ cond $val "Especialització" (cond $en "Specialisation" "Especialización") }}</span>
       {{- range $i, $cu := .cursos }}
       {{- $aqui := false -}}{{- range .modulos -}}{{- if eq .a $f.yo.id -}}{{- $aqui = true -}}{{- end -}}{{- end }}
       <details class="fpr-dd fpr-dd-c">
@@ -46,18 +46,36 @@
         </div>
       </details>
       {{- end }}
+      {{- with .apoyo }}
+      {{- $aqui := false -}}{{- range . -}}{{- if eq .a $f.yo.id -}}{{- $aqui = true -}}{{- end -}}{{- end }}
+      <details class="fpr-dd fpr-dd-c fpr-dd-apoyo">
+        <summary{{ if $aqui }} class="fpr-on"{{ end }}>{{ cond $val "Cursos de suport" (cond $en "Support courses" "Cursos de apoyo") }}</summary>
+        <div class="fpr-dd-p">
+          <span class="fpr-dd-t">{{ cond $val "Cursos de suport" (cond $en "Support courses" "Cursos de apoyo") }}</span>
+          <ul>
+            {{- range . }}{{ $a := index $urls .a }}
+            <li>{{ if $a }}<a href="{{ if eq .a $f.yo.id }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ end }}" style="--c:var(--fp{{ $a.nivel }})"{{ if eq .a $f.yo.id }} aria-current="page"{{ end }}><i></i><span>{{ .nombre }}</span><small>{{ .desc }}</small></a>{{ else }}<span class="fpr-sin"><i></i><span>{{ .nombre }}</span><small>{{ .desc }}</small></span>{{ end }}</li>
+            {{- end }}
+          </ul>
+        </div>
+      </details>
+      {{- end }}
       {{- end }}
     </nav>
   </div>
 </header>
 <style>
 @media (min-width:56.01rem){#fpr-top .fpr-top-nav{flex-wrap:wrap}}
+@media (min-width:56.01rem) and (max-width:96rem){#fpr-top .fpr-top-nav>.fpr-dd>summary{padding:0 .5rem;gap:.3rem}#fpr-top .fpr-sep{margin-left:.5rem;padding-left:.5rem}#fpr-top .fpr-dd-apoyo{margin-left:.5rem;padding-left:.15rem}}
 #fpr-top .fpr-sin{color:color-mix(in srgb,currentColor 55%,transparent)}
 #fpr-top .fpr-sep{align-self:center;margin:0 .1rem 0 .9rem;padding-left:.9rem;border-left:1px solid var(--fpl);font-size:.68rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:color-mix(in srgb,currentColor 60%,transparent);white-space:nowrap}
 #fpr-top .fpr-dd-c>.fpr-dd-p{width:min(30rem,calc(100vw - 2rem))}
+#fpr-top .fpr-dd-apoyo{margin-left:.9rem;padding-left:.4rem;border-left:1px solid var(--fpl)}
+#fpr-top .fpr-dd-apoyo small{max-width:12rem;text-align:right}
+#fpr-top .fpr-dd-apoyo>.fpr-dd-p{left:auto;right:0;width:min(26rem,calc(100vw - 2rem))}
 #fpr-top .fpr-dd-c .fpr-dd-t{font-size:.84rem;line-height:1.3;padding-bottom:.3rem;margin-bottom:.25rem;border-bottom:1px solid var(--fpl)}
 #fpr-top .fpr-dd-c .fpr-dd-t span{color:var(--fp1);font-weight:400}
-@media (max-width:56rem){#fpr-top .fpr-sep{display:block;margin:.6rem 0 .2rem;padding:0;border:0}#fpr-top .fpr-dd-c>.fpr-dd-p{width:auto}}
+@media (max-width:56rem){#fpr-top .fpr-dd-apoyo{margin:.4rem 0 0;padding:0;border-left:0}#fpr-top .fpr-dd-apoyo>.fpr-dd-p{width:auto}#fpr-top .fpr-sep{display:block;margin:.6rem 0 .2rem;padding:0;border:0}#fpr-top .fpr-dd-c>.fpr-dd-p{width:auto}}
 </style>
 <script>
 (function(){var h=document.getElementById("fpr-top");if(!h)return;var rb=document.getElementById("R-body");if(rb){rb.insertBefore(h,rb.firstChild);h.classList.add("fpr-top-rl")}else document.body.insertBefore(h,document.body.firstChild);

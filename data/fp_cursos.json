@@ -222,5 +222,22 @@
       ],
       "corto": "Nube"
     }
+  ],
+  "apoyo": [
+    {
+      "nombre": "Curso de Docker",
+      "desc": "Contenedores desde cero",
+      "a": "curso-docker"
+    },
+    {
+      "nombre": "Curso de Kubernetes",
+      "desc": "Orquestación de contenedores",
+      "a": "curso-kubernetes"
+    },
+    {
+      "nombre": "Curso de Git",
+      "desc": "Control de versiones con Git y GitHub",
+      "a": "curso-git"
+    }
   ]
 }
