@@ -1,0 +1,73 @@
+{
+  "_nota": "Módulos de cada ciclo por curso (currículo GVA). 'a' = id de la asignatura en fp_red.json si tiene web; vacío si no.",
+  "ciclos": [
+    {"id": "dam", "cursos": [
+      {"curso": 1, "modulos": [
+        {"nombre": "Bases de datos", "a": "bbdd"},
+        {"nombre": "Programación", "a": ""},
+        {"nombre": "Sistemas informáticos", "a": ""},
+        {"nombre": "Lenguajes de marcas y sistemas de gestión de información", "a": ""},
+        {"nombre": "Entornos de desarrollo", "a": ""},
+        {"nombre": "Digitalización aplicada a los sectores productivos", "a": "digitalizacion"},
+        {"nombre": "Itinerario personal para la empleabilidad I", "a": ""},
+        {"nombre": "Inglés profesional", "a": ""},
+        {"nombre": "Proyecto intermodular 1", "a": ""}
+      ]},
+      {"curso": 2, "modulos": [
+        {"nombre": "Acceso a datos", "a": ""},
+        {"nombre": "Desarrollo de interfaces", "a": ""},
+        {"nombre": "Programación multimedia y dispositivos móviles", "a": ""},
+        {"nombre": "Programación de servicios y procesos", "a": ""},
+        {"nombre": "Sistemas de gestión empresarial", "a": ""},
+        {"nombre": "Sostenibilidad aplicada al sistema productivo", "a": ""},
+        {"nombre": "Itinerario personal para la empleabilidad II", "a": ""},
+        {"nombre": "Proyecto intermodular 2", "a": ""}
+      ]}
+    ]},
+    {"id": "daw", "cursos": [
+      {"curso": 1, "modulos": [
+        {"nombre": "Bases de datos", "a": "bbdd"},
+        {"nombre": "Programación", "a": ""},
+        {"nombre": "Sistemas informáticos", "a": ""},
+        {"nombre": "Lenguajes de marcas y sistemas de gestión de información", "a": ""},
+        {"nombre": "Entornos de desarrollo", "a": ""},
+        {"nombre": "Digitalización aplicada a los sectores productivos", "a": "digitalizacion"},
+        {"nombre": "Itinerario personal para la empleabilidad I", "a": ""},
+        {"nombre": "Inglés profesional", "a": ""},
+        {"nombre": "Proyecto intermodular 1", "a": ""}
+      ]},
+      {"curso": 2, "modulos": [
+        {"nombre": "Desarrollo web en entorno cliente", "a": ""},
+        {"nombre": "Desarrollo web en entorno servidor", "a": ""},
+        {"nombre": "Despliegue de aplicaciones web", "a": ""},
+        {"nombre": "Diseño de interfaces web", "a": ""},
+        {"nombre": "Sostenibilidad aplicada al sistema productivo", "a": ""},
+        {"nombre": "Itinerario personal para la empleabilidad II", "a": ""},
+        {"nombre": "Proyecto intermodular 2", "a": ""}
+      ]}
+    ]},
+    {"id": "asir", "cursos": [
+      {"curso": 1, "modulos": [
+        {"nombre": "Gestión de bases de datos", "a": "gbd"},
+        {"nombre": "Planificación y administración de redes", "a": "redes"},
+        {"nombre": "Implantación de sistemas operativos", "a": ""},
+        {"nombre": "Fundamentos de hardware", "a": ""},
+        {"nombre": "Lenguajes de marcas y sistemas de gestión de información", "a": ""},
+        {"nombre": "Itinerario personal para la empleabilidad I", "a": ""},
+        {"nombre": "Inglés profesional", "a": ""},
+        {"nombre": "Proyecto intermodular 1", "a": ""}
+      ]},
+      {"curso": 2, "modulos": [
+        {"nombre": "Implantación de aplicaciones web", "a": "iaw"},
+        {"nombre": "Administración de sistemas gestores de bases de datos", "a": "asgbd"},
+        {"nombre": "Seguridad y alta disponibilidad", "a": "sad"},
+        {"nombre": "Digitalización aplicada a los sectores productivos", "a": "digitalizacion"},
+        {"nombre": "Administración de sistemas operativos", "a": ""},
+        {"nombre": "Servicios de red e Internet", "a": ""},
+        {"nombre": "Sostenibilidad aplicada al sistema productivo", "a": ""},
+        {"nombre": "Itinerario personal para la empleabilidad II", "a": ""},
+        {"nombre": "Proyecto intermodular 2", "a": ""}
+      ]}
+    ]}
+  ]
+}
