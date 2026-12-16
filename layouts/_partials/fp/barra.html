@@ -1,19 +1,19 @@
-{{- /* Barra superior común de FP, a todo el ancho (en Relearn, sobre la columna del contenido): los ciclos con sus asignaturas por nivel, los conceptos de esta asignatura,
-     el mapa, el portal y el buscador; debajo, el camino del ciclo. La barra lateral izquierda queda solo para esta asignatura. */ -}}
+{{- /* Barra superior común de FP, a todo el ancho (en Relearn, sobre la columna del contenido): solo DAM, DAW, ASIR y los cursos de
+     especialización de la GVA (data/fp_cursos.json) con sus módulos; debajo, el camino del ciclo. La barra lateral izquierda queda solo para esta asignatura. */ -}}
 {{- $f := partial "fp/datos.html" . -}}
 {{- if $f.yo.id -}}
 {{- $val := eq site.Language.Lang "val" -}}
 {{- $en := eq site.Language.Lang "en" -}}
 {{- $inicio := replace $f.d.portal "mapa.html" "" -}}
 {{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end -}}
-{{- $donde := cond $val "On apareix un concepte?" (cond $en "Where does a concept appear?" "¿Dónde aparece un concepto?") -}}
 <header class="fpr-box fpr-top" id="fpr-top">
   <div class="fpr-top-1">
     <a class="fpr-marca" href="{{ $inicio }}">{{ $f.t.portal }}</a>
     <input type="checkbox" id="fpr-mv" class="fpr-mv" aria-label="{{ $f.t.menu }}">
     <label for="fpr-mv" class="fpr-mv-b" aria-hidden="true">{{ cond $val "Cicles i assignatures" (cond $en "Programmes and subjects" "Ciclos y asignaturas") }}</label>
     <nav class="fpr-top-nav" aria-label="{{ $f.t.menu }}">
-      {{- range $c := $f.d.ciclos }}
+      {{- $ci := dict -}}{{- range $f.d.ciclos -}}{{- $ci = merge $ci (dict .id .) -}}{{- end -}}
+      {{- range $id := slice "dam" "daw" "asir" }}{{ with index $ci $id }}{{ $c := . }}
       <details class="fpr-dd">
         <summary title="{{ $c.nombre }}"{{ if in $f.yo.ciclos $c.id }} class="fpr-on"{{ end }}>{{ $c.sigla }}</summary>
         <div class="fpr-dd-p">
@@ -25,31 +25,25 @@
           {{- end }}{{ if $g }}</ul>{{ end }}
         </div>
       </details>
-      {{- end }}
-      {{- $mios := slice -}}
-      {{- range $f.d.conceptos -}}{{- $c := . -}}{{- with where $c.enlaces "a" $f.yo.id -}}{{- $mios = $mios | append (dict "c" $c "e" (index . 0)) -}}{{- end -}}{{- end -}}
-      {{- with $mios }}
-      <details class="fpr-dd fpr-dd-c">
-        <summary>{{ $f.t.comun }} <span class="fpr-n">{{ len . }}</span></summary>
+      {{- end }}{{ end }}
+      {{- with hugo.Data.fp_cursos }}
+      {{- $esp := false -}}{{- range .cursos -}}{{- range .modulos -}}{{- if eq .a $f.yo.id -}}{{- $esp = true -}}{{- end -}}{{- end -}}{{- end }}
+      <details class="fpr-dd fpr-dd-e">
+        <summary{{ if $esp }} class="fpr-on"{{ end }}>{{ cond $val "Cursos d'especialització" (cond $en "Specialisation courses" "Cursos de especialización") }}</summary>
         <div class="fpr-dd-p">
-          <div class="fpr-dd-t">{{ $f.t.tus }}</div>
-          <label class="fpr-sr" for="fpr-q">{{ $f.t.filtro }}</label>
-          <input id="fpr-q" class="fpr-q" type="search" placeholder="{{ $f.t.filtro }}…" autocomplete="off">
-          <ul class="fpr-lista">
-            {{- range . }}
-            {{- $otras := slice -}}{{- range .c.enlaces -}}{{- if and (ne .a $f.yo.id) (not (in $otras .a)) -}}{{- $otras = $otras | append .a -}}{{- end -}}{{- end }}
-            <li><a href="{{ partial "fp/aqui.html" (dict "f" $f "ruta" .e.ruta) }}"><span>{{ cond $val .c.nombre_val .c.nombre }}</span><small title="+{{ len $otras }} {{ $f.t.mas }}">+{{ len $otras }}</small></a></li>
-            {{- end }}
-          </ul>
-          <p class="fpr-nada" hidden>{{ $f.t.nada }}</p>
+          {{- range .cursos }}
+          <section class="fpr-curso">
+            <a class="fpr-dd-t" href="{{ .gva }}" title="{{ cond $val "Fitxa del curs a la Generalitat Valenciana" (cond $en "Course page at the Generalitat Valenciana" "Ficha del curso en la Generalitat Valenciana") }}">{{ .nombre }} <span aria-hidden="true">↗</span></a>
+            <ul>
+              {{- range .modulos }}{{ $a := index $urls .a }}
+              <li>{{ if $a }}<a href="{{ if eq .a $f.yo.id }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ end }}" style="--c:var(--fp{{ $a.nivel }})"{{ if eq .a $f.yo.id }} aria-current="page"{{ end }}><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></a>{{ else }}<span class="fpr-sin"><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></span>{{ end }}</li>
+              {{- end }}
+            </ul>
+          </section>
+          {{- end }}
         </div>
       </details>
       {{- end }}
-      <a class="fpr-top-a" href="{{ $f.d.portal }}">{{ $f.t.mapaC }}</a>
-      <form class="fpr-busca" action="{{ $f.d.portal }}" method="get" role="search">
-        <label class="fpr-sr" for="fpr-g">{{ $donde }}</label>
-        <input id="fpr-g" class="fpr-q" name="q" type="search" placeholder="{{ $donde }}">
-      </form>
     </nav>
   </div>
   {{- partial "fp/ciclo.html" . -}}
@@ -61,8 +55,6 @@ alto();addEventListener("resize",alto);if(window.ResizeObserver)new ResizeObserv
 var dd=h.querySelectorAll(".fpr-dd");dd.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)dd.forEach(function(o){if(o!==d)o.open=false})})});
 document.addEventListener("click",function(e){if(!e.target.closest(".fpr-dd"))dd.forEach(function(o){o.open=false})});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")dd.forEach(function(o){if(o.open){o.open=false;o.querySelector("summary").focus()}})});
-var q=document.getElementById("fpr-q");if(!q)return;var ls=h.querySelectorAll(".fpr-lista li"),no=h.querySelector(".fpr-nada");
-function n(s){return s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase()}
-q.addEventListener("input",function(){var v=n(q.value.trim()),k=0;ls.forEach(function(li){var ok=!v||n(li.textContent).indexOf(v)>-1;li.hidden=!ok;if(ok)k++});no.hidden=k>0})})();
+})();
 </script>
 {{- end -}}
