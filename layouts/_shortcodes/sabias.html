@@ -1,0 +1,9 @@
+{{- /* Caja «¿Sabías que…?» o «Caso real» del tema común de FP (mismas clases que fp/curiosidades.html). Uso:
+  {{< sabias titulo="…" fuente="Wikipedia · …" url="https://…" >}}Texto con **markdown**.{{< /sabias >}} */ -}}
+{{- $s := eq "sabias" "sabias" -}}
+<aside class="fpc fpc-sabias" aria-label="{{ cond $s "¿Sabías que…?" "Caso real" }}">
+  <p class="fpc-et"><span aria-hidden="true">{{ cond $s "💡" "🌍" }}</span>{{ cond $s "¿Sabías que…?" "Caso real" }}</p>
+  {{- with .Get "titulo" }}<h4>{{ . }}</h4>{{ end }}
+  <div>{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+  {{- with .Get "url" }}<p class="fpc-f">Fuente: <a href="{{ . }}" target="_blank" rel="noopener">{{ $.Get "fuente" | default . }}</a> ↗</p>{{ end }}
+</aside>
