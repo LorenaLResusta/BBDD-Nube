@@ -42,7 +42,8 @@
           "t": "9 · Proyecto final",
           "ruta": "ud09-proyecto/"
         }
-      ]
+      ],
+      "desc": "Contenedores desde cero"
     },
     {
       "corto": "Kubernetes",
@@ -89,7 +90,8 @@
           "t": "10 · Proyecto final",
           "ruta": "ud10-proyecto/"
         }
-      ]
+      ],
+      "desc": "Orquestación de contenedores"
     },
     {
       "corto": "Git",
@@ -136,7 +138,8 @@
           "t": "10 · Proyecto final",
           "ruta": "ud10-proyecto/"
         }
-      ]
+      ],
+      "desc": "Control de versiones con Git y GitHub"
     }
   ],
   "pildoras": []
