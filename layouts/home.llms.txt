@@ -1,0 +1,19 @@
+{{- /* llms.txt: mapa del sitio en texto plano para asistentes de IA (https://llmstxt.org). Igual en todas las webs. */ -}}
+{{- $f := partial "fp/datos.html" . -}}
+# {{ site.Title }}
+
+> {{ or .Description site.Copyright .Title | plainify | htmlUnescape | strings.TrimSpace }}
+
+Apuntes de FP ({{ with $f.yo.curso }}{{ . }}, {{ end }}idioma: {{ site.Language.Label }}). Cada página tiene una versión en texto plano (Markdown original) en la misma ruta, terminada en index.txt: léela en lugar del HTML.
+{{- with hugo.Sites }}{{ if gt (len .) 1 }}
+Idiomas: {{ range $i, $s := . }}{{ if $i }}, {{ end }}{{ $s.Language.Label }} ({{ $s.Home.Permalink }}llms.txt){{ end }}.
+{{- end }}{{ end }}
+
+## Contenido
+{{ partial "fp/llms-arbol.html" (dict "p" . "n" 0) }}
+## Red de FP
+
+- [Portal FP]({{ $f.d.portal }}): ciclos, asignaturas y mapa de conceptos comunes ({{ strings.TrimSuffix "mapa.html" $f.d.portal }}llms.txt)
+{{- range $f.d.asignaturas }}{{ if ne .id $f.yo.id }}
+- [{{ .nombre }} ({{ .corto }})]({{ .url }}): {{ .curso }} · {{ .url }}llms.txt
+{{- end }}{{ end }}

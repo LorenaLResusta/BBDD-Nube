@@ -1,0 +1,13 @@
+{{- /* Versión en texto plano de una sección: su Markdown y la lista de sus páginas. */ -}}
+# {{ .Title }}
+URL: {{ .Permalink }}
+Asignatura: {{ site.Title }}
+
+{{ .RawContent }}
+{{- with .Pages.ByWeight }}
+
+## Páginas
+{{- range . }}
+- {{ .LinkTitle }}: {{ .Permalink }}{{ with .OutputFormats.Get "texto" }} (texto: {{ .Permalink }}){{ end }}
+{{- end }}
+{{- end }}

@@ -1,13 +1,6 @@
 {{- /* Tema común de las webs de FP: limpio y con color. Cada asignatura tiene su color (--fp-a), los niveles y los ciclos
      tienen los suyos, y las cajas «¿Sabías que…?» y «Caso real» (fp/curiosidades.html) son iguales en todas las webs. */ -}}
-{{- $colores := dict
-  "gbd" (slice "#0f766e" "#2dd4bf") "bbdd" (slice "#1d4ed8" "#60a5fa") "iaw" (slice "#c2410c" "#fb923c")
-  "seguridad-y-alta-disponibilidad" (slice "#b91c1c" "#f87171") "asgbd" (slice "#6d28d9" "#a78bfa")
-  "docker" (slice "#0369a1" "#38bdf8") "kubernetes" (slice "#4338ca" "#818cf8")
-  "despliegue-contenedores" (slice "#0e7490" "#22d3ee") "mantenimiento-contenedores" (slice "#15803d" "#4ade80")
-  "bbdd-nube" (slice "#a21caf" "#e879f9") "digitalizacion" (slice "#b45309" "#fbbf24")
-  "metodologia-devops" (slice "#be185d" "#f472b6") "integracion-continua" (slice "#047857" "#34d399")
-  "incidentes-ciberseguridad" (slice "#be123c" "#fb7185") -}}
+{{- $colores := partial "fp/colores.html" . -}}
 {{- $repo := index (split (strings.TrimSuffix "/" (urls.Parse site.BaseURL).Path) "/") 1 | default "" | lower -}}
 {{- $c := index $colores $repo | default (slice "#2563eb" "#60a5fa") -}}
 <style>
@@ -81,7 +74,7 @@ body{font-family:"Helvetica Neue",Helvetica,Arial,system-ui,-apple-system,"Segoe
 .fpr-top li a[aria-current]{box-shadow:inset 3px 0 0 var(--fp-a);background:var(--fp-soft)}
 /* Avisos (> [!NOTE], [!TIP], [!IMPORTANT], [!WARNING], [!CAUTION]): cada tipo con su color, icono y nombre */
 .markdown blockquote.book-hint{--av:var(--accent-color,var(--fp-a));position:relative;margin:1.25rem 0;padding:2.3rem 1.1rem .9rem 1.1rem;border:1px solid color-mix(in srgb,var(--av) 30%,transparent);border-left:6px solid var(--av);border-radius:0 12px 12px 0;background:color-mix(in srgb,var(--av) 8%,var(--body-background))}
-.markdown blockquote.book-hint::before{position:absolute;top:.7rem;left:1.1rem;font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--av)}
+.markdown blockquote.book-hint::before{position:absolute;top:.7rem;left:1.1rem;font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--av);bottom:auto;width:auto;background:none;border-radius:0;white-space:nowrap}
 .markdown blockquote.book-hint>:first-child{margin-top:0}.markdown blockquote.book-hint>:last-child{margin-bottom:0}
 .markdown blockquote.book-hint.note{--av:var(--color-accent-note)}.markdown blockquote.book-hint.note::before{content:"ℹ️ Nota"}
 .markdown blockquote.book-hint.tip{--av:var(--color-accent-tip)}.markdown blockquote.book-hint.tip::before{content:"✅ Recomendación"}
