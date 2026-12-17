@@ -149,6 +149,18 @@
    ]
   },
   {
+   "id": "curso-git",
+   "corto": "Curso de Git",
+   "nombre": "Git desde cero",
+   "curso": "Antes de entregar en GitHub y de la especialización",
+   "url": "https://lorenalresusta.github.io/Git/",
+   "nivel": 1,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
    "id": "curso-docker",
    "corto": "Curso de Docker",
    "nombre": "Docker desde cero",
@@ -204,6 +216,11 @@
      "a": "sad",
      "grupo": "2.º curso",
      "propio": true
+    },
+    {
+     "a": "curso-git",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
     },
     {
      "a": "curso-docker",
@@ -264,6 +281,11 @@
      "propio": true
     },
     {
+     "a": "curso-git",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "curso-docker",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -322,6 +344,11 @@
      "propio": true
     },
     {
+     "a": "curso-git",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "curso-docker",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -370,13 +397,18 @@
    "url": "https://lorenalresusta.github.io/FP/especializacion.html",
    "pasos": [
     {
+     "a": "curso-git",
+     "grupo": "Cursos de apoyo: Git y contenedores desde cero",
+     "propio": true
+    },
+    {
      "a": "curso-docker",
-     "grupo": "Cursos de apoyo: contenedores desde cero",
+     "grupo": "Cursos de apoyo: Git y contenedores desde cero",
      "propio": true
     },
     {
      "a": "curso-kubernetes",
-     "grupo": "Cursos de apoyo: contenedores desde cero",
+     "grupo": "Cursos de apoyo: Git y contenedores desde cero",
      "propio": true
     },
     {
@@ -3613,6 +3645,13 @@
      "texto": "UD06 · Túneles SSH",
      "texto_val": "UD06 · Túnels SSH",
      "nivel": 3
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud05-remotos/ud05-teoria/#2-https-o-ssh",
+     "texto": "UD05 · Claves SSH para GitHub",
+     "texto_val": "UD05 · Claves SSH para GitHub",
+     "nivel": 1
     }
    ],
    "practicas": [
@@ -3657,6 +3696,13 @@
      "texto": "Práctica 6.1 · Túneles SSH",
      "texto_val": "Práctica 6.1 · Túneles SSH",
      "nivel": 3
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud05-remotos/ud05-practicas/#ejercicio-51--tu-clave-ssh",
+     "texto": "Ejercicio 5.1 · Tu clave SSH para GitHub",
+     "texto_val": "Ejercicio 5.1 · Tu clave SSH para GitHub",
+     "nivel": 1
     }
    ]
   },
@@ -4337,6 +4383,13 @@
      "texto": "UD04 · Parámetros de integración",
      "texto_val": "UD04 · Paràmetres d'integració",
      "nivel": 3
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud09-buenas-practicas/ud09-teoria/#3-secretos-lo-que-nunca-debe-entrar-en-un-commit",
+     "texto": "UD09 · Secretos fuera del repositorio",
+     "texto_val": "UD09 · Secretos fuera del repositorio",
+     "nivel": 1
     }
    ],
    "practicas": [
@@ -4374,6 +4427,20 @@
      "texto": "Ejercicio 5.1 · ConfigMap y Secret para la aplicación",
      "texto_val": "Exercici 5.1 · ConfigMap i Secret per a l'aplicació",
      "nivel": 2
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud08-herramientas/ud08-practicas/#ejercicio-82--un-hook-que-guarda-secretos",
+     "texto": "Ejercicio 8.2 · Un hook que bloquea secretos",
+     "texto_val": "Ejercicio 8.2 · Un hook que bloquea secretos",
+     "nivel": 1
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud09-buenas-practicas/ud09-practicas/#ejercicio-93--el-secreto-que-se-escapó-sin-subir",
+     "texto": "Ejercicio 9.3 · El secreto que se escapó",
+     "texto_val": "Ejercicio 9.3 · El secreto que se escapó",
+     "nivel": 1
     }
    ]
   },
@@ -4468,11 +4535,11 @@
   {
    "id": "c-control-de-versiones-con-git",
    "rel": [
-    "c-fortificacion-y-control-de-acceso",
     "c-integracion-y-entrega-continuas-ci-cd",
+    "c-fortificacion-y-control-de-acceso",
+    "c-secretos-y-configuracion",
     "c-actualizaciones-y-vulnerabilidades",
-    "c-monitorizacion-deteccion-y-respuesta",
-    "c-metodologias-agiles-y-devops"
+    "c-monitorizacion-deteccion-y-respuesta"
    ],
    "nombre": "Control de versiones con Git",
    "desc": "Ramas, fusiones, etiquetas y revisiones: la historia del código como base del trabajo en equipo.",
@@ -4520,6 +4587,41 @@
      "texto": "UD06 · De un error a su commit",
      "texto_val": "UD06 · D'un error al seu commit",
      "nivel": 3
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud02-primeros-commits/ud02-teoria/",
+     "texto": "UD02 · Primeros commits desde cero",
+     "texto_val": "UD02 · Primeros commits desde cero",
+     "nivel": 1
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud04-ramas/ud04-teoria/#6-conflictos",
+     "texto": "UD04 · Ramas, fusiones y conflictos",
+     "texto_val": "UD04 · Ramas, fusiones y conflictos",
+     "nivel": 1
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud06-equipo/ud06-teoria/#1-github-flow",
+     "texto": "UD06 · GitHub Flow y pull requests",
+     "texto_val": "UD06 · GitHub Flow y pull requests",
+     "nivel": 1
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud07-reescribir/ud07-teoria/#1-rebase-empezar-más-tarde",
+     "texto": "UD07 · Rebase, stash y reflog",
+     "texto_val": "UD07 · Rebase, stash y reflog",
+     "nivel": 1
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud08-herramientas/ud08-teoria/#1-etiquetas-nombres-fijos-para-versiones",
+     "texto": "UD08 · Etiquetas y versiones semánticas",
+     "texto_val": "UD08 · Etiquetas y versiones semánticas",
+     "nivel": 1
     }
    ],
    "practicas": [
@@ -4557,6 +4659,34 @@
      "texto": "Práctica 4.2 · Proteger la rama principal",
      "texto_val": "Práctica 4.2 · Proteger la rama principal",
      "nivel": 3
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud04-ramas/ud04-practicas/#ejercicio-43--tu-primer-conflicto",
+     "texto": "Ejercicio 4.3 · Tu primer conflicto",
+     "texto_val": "Ejercicio 4.3 · Tu primer conflicto",
+     "nivel": 1
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud06-equipo/ud06-practicas/#ejercicio-62--una-pr-revisada",
+     "texto": "Ejercicio 6.2 · Una pull request revisada",
+     "texto_val": "Ejercicio 6.2 · Una pull request revisada",
+     "nivel": 1
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud07-reescribir/ud07-practicas/#ejercicio-72--limpiar-antes-de-la-pr",
+     "texto": "Ejercicio 7.2 · Limpiar la rama con rebase interactivo",
+     "texto_val": "Ejercicio 7.2 · Limpiar la rama con rebase interactivo",
+     "nivel": 1
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud08-herramientas/ud08-practicas/#ejercicio-84--caza-del-commit-culpable",
+     "texto": "Ejercicio 8.4 · Caza del commit culpable con bisect",
+     "texto_val": "Ejercicio 8.4 · Caza del commit culpable con bisect",
+     "nivel": 1
     }
    ]
   },
@@ -4645,10 +4775,10 @@
    "id": "c-integracion-y-entrega-continuas-ci-cd",
    "rel": [
     "c-control-de-versiones-con-git",
+    "c-secretos-y-configuracion",
     "c-pruebas-y-calidad-del-software",
     "c-actualizaciones-y-vulnerabilidades",
-    "c-fortificacion-y-control-de-acceso",
-    "c-imagenes-de-contenedor-y-kubernetes"
+    "c-fortificacion-y-control-de-acceso"
    ],
    "nombre": "Integración y entrega continuas (CI/CD)",
    "desc": "Cada cambio se valida, se construye y se publica de forma automática con un pipeline.",
@@ -4696,6 +4826,13 @@
      "texto": "UD05 · Flujos que crean los entornos",
      "texto_val": "UD05 · Fluxos que creen els entorns",
      "nivel": 3
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud08-herramientas/ud08-teoria/#6-hooks-en-el-servidor-github-actions",
+     "texto": "UD08 · Hooks y primer workflow de GitHub Actions",
+     "texto_val": "UD08 · Hooks y primer workflow de GitHub Actions",
+     "nivel": 1
     }
    ],
    "practicas": [
@@ -4740,6 +4877,13 @@
      "texto": "Práctica 5.1 · Commits convencionales y cola de fusión",
      "texto_val": "Práctica 5.1 · Commits convencionales y cola de fusión",
      "nivel": 3
+    },
+    {
+     "a": "curso-git",
+     "ruta": "ud06-equipo/ud06-practicas/#reto-66--main-protegida",
+     "texto": "Reto 6.6 · main protegida con un ruleset",
+     "texto_val": "Reto 6.6 · main protegida con un ruleset",
+     "nivel": 1
     }
    ]
   },
