@@ -32,84 +32,16 @@
           "cod": "5025",
           "nombre": "Hacking ético",
           "horas": "120 h",
-          "a": ""
+          "a": "hacking"
         },
         {
           "cod": "5026",
           "nombre": "Normativa de ciberseguridad",
           "horas": "30 h",
-          "a": ""
+          "a": "normativa"
         }
       ],
       "corto": "Ciberseguridad"
-    },
-    {
-      "nombre": "Desarrollo de aplicaciones en lenguaje Python",
-      "gva": "https://ceice.gva.es/es/web/formacion-profesional/publicador-de-cursos-especialitzacio/-/asset_publisher/MRg14dkTb9DQ/content/ciberseguridad-en-entornos-de-las-tecnolog%25C3%25ADas-de-la-informaci%25C3%25B3n-duplica-0-1?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId=399256030&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_redirect=https%3A%2F%2Fceice.gva.es%2Fes%2Fweb%2Fformacion-profesional%2Fpublicador-de-cursos-especialitzacio%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId%3D399256030",
-      "modulos": [
-        {
-          "cod": "5098",
-          "nombre": "Entornos y sintaxis en Python",
-          "horas": "55 h",
-          "a": ""
-        },
-        {
-          "cod": "5099",
-          "nombre": "Estructuras de control en Python",
-          "horas": "85 h",
-          "a": ""
-        },
-        {
-          "cod": "5100",
-          "nombre": "Programación orientada a objetos",
-          "horas": "145 h",
-          "a": ""
-        },
-        {
-          "cod": "5101",
-          "nombre": "Análisis de datos con Python",
-          "horas": "145 h",
-          "a": ""
-        }
-      ],
-      "corto": "Python"
-    },
-    {
-      "nombre": "Desarrollo de videojuegos y realidad virtual",
-      "gva": "https://ceice.gva.es/web/formacion-profesional/publicador-de-cursos-especialitzacio/-/asset_publisher/MRg14dkTb9DQ/content/desarrollo-de-videojuegos-y-realidad-virtual?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId=390408768&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_redirect=https%3A%2F%2Fceice.gva.es%2Fes%2Fweb%2Fformacion-profesional%2Fpublicador-de-cursos-especialitzacio%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId%3D390408768",
-      "modulos": [
-        {
-          "cod": "5048",
-          "nombre": "Programación y motores de videojuegos",
-          "horas": "150 h",
-          "a": ""
-        },
-        {
-          "cod": "5049",
-          "nombre": "Diseño gráfico 2D y 3D",
-          "horas": "150 h",
-          "a": ""
-        },
-        {
-          "cod": "5050",
-          "nombre": "Programación en red e inteligencia artificial",
-          "horas": "90 h",
-          "a": ""
-        },
-        {
-          "cod": "5051",
-          "nombre": "Realidad virtual y realidad aumentada",
-          "horas": "90 h",
-          "a": ""
-        },
-        {
-          "cod": "5052",
-          "nombre": "Diseño, gestión, publicación y producción",
-          "horas": "120 h",
-          "a": ""
-        }
-      ],
-      "corto": "Videojuegos y RV"
     },
     {
       "nombre": "Despliegue de productos software en contenedores",
@@ -149,6 +81,43 @@
       "corto": "Contenedores"
     },
     {
+      "nombre": "Recursos y servicios en la nube",
+      "gva": "https://ceice.gva.es/web/formacion-profesional/publicador-de-cursos-especialitzacio/-/asset_publisher/MRg14dkTb9DQ/content/administraci%25C3%2593n-de-recursos-y-servicios-en-la-nube?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId=390408798&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_redirect=https%3A%2F%2Fceice.gva.es%2Fes%2Fweb%2Fformacion-profesional%2Fpublicador-de-cursos-especialitzacio%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId%3D390408798",
+      "modulos": [
+        {
+          "cod": "5160",
+          "nombre": "Fundamentos y configuración inicial de servicios en la nube",
+          "horas": "130 h",
+          "a": ""
+        },
+        {
+          "cod": "5161",
+          "nombre": "Administración de recursos de computación en la nube",
+          "horas": "180 h",
+          "a": ""
+        },
+        {
+          "cod": "5162",
+          "nombre": "Administración de bases de datos y almacenamiento en la nube",
+          "horas": "150 h",
+          "a": "bbdd-nube"
+        },
+        {
+          "cod": "5163",
+          "nombre": "Administración de redes en la nube",
+          "horas": "150 h",
+          "a": ""
+        },
+        {
+          "cod": "5164",
+          "nombre": "Despliegue de servicios administrados en la nube",
+          "horas": "90 h",
+          "a": ""
+        }
+      ],
+      "corto": "Nube"
+    },
+    {
       "nombre": "Inteligencia artificial y big data",
       "gva": "https://ceice.gva.es/web/formacion-profesional/publicador-de-cursos-especialitzacio/-/asset_publisher/MRg14dkTb9DQ/content/inteligencia-artificial-y-big-data?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId=390408782&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_redirect=https%3A%2F%2Fceice.gva.es%2Fes%2Fweb%2Fformacion-profesional%2Fpublicador-de-cursos-especialitzacio%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId%3D390408782",
       "modulos": [
@@ -186,41 +155,72 @@
       "corto": "IA y big data"
     },
     {
-      "nombre": "Recursos y servicios en la nube",
-      "gva": "https://ceice.gva.es/web/formacion-profesional/publicador-de-cursos-especialitzacio/-/asset_publisher/MRg14dkTb9DQ/content/administraci%25C3%2593n-de-recursos-y-servicios-en-la-nube?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId=390408798&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_redirect=https%3A%2F%2Fceice.gva.es%2Fes%2Fweb%2Fformacion-profesional%2Fpublicador-de-cursos-especialitzacio%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId%3D390408798",
+      "nombre": "Desarrollo de videojuegos y realidad virtual",
+      "gva": "https://ceice.gva.es/web/formacion-profesional/publicador-de-cursos-especialitzacio/-/asset_publisher/MRg14dkTb9DQ/content/desarrollo-de-videojuegos-y-realidad-virtual?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId=390408768&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_redirect=https%3A%2F%2Fceice.gva.es%2Fes%2Fweb%2Fformacion-profesional%2Fpublicador-de-cursos-especialitzacio%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId%3D390408768",
       "modulos": [
         {
-          "cod": "5160",
-          "nombre": "Fundamentos y configuración inicial de servicios en la nube",
-          "horas": "130 h",
-          "a": ""
-        },
-        {
-          "cod": "5161",
-          "nombre": "Administración de recursos de computación en la nube",
-          "horas": "180 h",
-          "a": ""
-        },
-        {
-          "cod": "5162",
-          "nombre": "Administración de bases de datos y almacenamiento en la nube",
-          "horas": "150 h",
-          "a": "bbdd-nube"
-        },
-        {
-          "cod": "5163",
-          "nombre": "Administración de redes en la nube",
+          "cod": "5048",
+          "nombre": "Programación y motores de videojuegos",
           "horas": "150 h",
           "a": ""
         },
         {
-          "cod": "5164",
-          "nombre": "Despliegue de servicios administrados en la nube",
+          "cod": "5049",
+          "nombre": "Diseño gráfico 2D y 3D",
+          "horas": "150 h",
+          "a": ""
+        },
+        {
+          "cod": "5050",
+          "nombre": "Programación en red e inteligencia artificial",
           "horas": "90 h",
+          "a": ""
+        },
+        {
+          "cod": "5051",
+          "nombre": "Realidad virtual y realidad aumentada",
+          "horas": "90 h",
+          "a": ""
+        },
+        {
+          "cod": "5052",
+          "nombre": "Diseño, gestión, publicación y producción",
+          "horas": "120 h",
           "a": ""
         }
       ],
-      "corto": "Nube"
+      "corto": "Videojuegos y RV"
+    },
+    {
+      "nombre": "Desarrollo de aplicaciones en lenguaje Python",
+      "gva": "https://ceice.gva.es/es/web/formacion-profesional/publicador-de-cursos-especialitzacio/-/asset_publisher/MRg14dkTb9DQ/content/ciberseguridad-en-entornos-de-las-tecnolog%25C3%25ADas-de-la-informaci%25C3%25B3n-duplica-0-1?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId=399256030&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_redirect=https%3A%2F%2Fceice.gva.es%2Fes%2Fweb%2Fformacion-profesional%2Fpublicador-de-cursos-especialitzacio%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId%3D399256030",
+      "modulos": [
+        {
+          "cod": "5098",
+          "nombre": "Entornos y sintaxis en Python",
+          "horas": "55 h",
+          "a": ""
+        },
+        {
+          "cod": "5099",
+          "nombre": "Estructuras de control en Python",
+          "horas": "85 h",
+          "a": ""
+        },
+        {
+          "cod": "5100",
+          "nombre": "Programación orientada a objetos",
+          "horas": "145 h",
+          "a": ""
+        },
+        {
+          "cod": "5101",
+          "nombre": "Análisis de datos con Python",
+          "horas": "145 h",
+          "a": ""
+        }
+      ],
+      "corto": "Python"
     }
   ],
   "apoyo": [
