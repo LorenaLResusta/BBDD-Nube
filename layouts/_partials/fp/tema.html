@@ -7,7 +7,7 @@
   "despliegue-contenedores" (slice "#0e7490" "#22d3ee") "mantenimiento-contenedores" (slice "#15803d" "#4ade80")
   "bbdd-nube" (slice "#a21caf" "#e879f9") "digitalizacion" (slice "#b45309" "#fbbf24")
   "metodologia-devops" (slice "#be185d" "#f472b6") "integracion-continua" (slice "#047857" "#34d399")
-  "incidentes-ciberseguridad" (slice "#be123c" "#fb7185") -}}
+  "incidentes-ciberseguridad" (slice "#be123c" "#fb7185") "git" (slice "#a16207" "#facc15") -}}
 {{- $repo := index (split (strings.TrimSuffix "/" (urls.Parse site.BaseURL).Path) "/") 1 | default "" | lower -}}
 {{- $c := index $colores $repo | default (slice "#2563eb" "#60a5fa") -}}
 <style>
