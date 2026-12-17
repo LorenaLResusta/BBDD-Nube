@@ -42,9 +42,9 @@
    "id": "digitalizacion",
    "corto": "Digitalización",
    "nombre": "Digitalización aplicada a los sectores productivos",
-   "curso": "Ciclos de grado superior",
+   "curso": "2.º DAM, DAW y ASIR",
    "url": "https://lorenalresusta.github.io/Digitalizacion/",
-   "nivel": 1,
+   "nivel": 2,
    "val": false,
    "ciclos": [
     "asir",
@@ -283,11 +283,6 @@
      "propio": true
     },
     {
-     "a": "digitalizacion",
-     "grupo": "Común a los ciclos de grado superior",
-     "propio": true
-    },
-    {
      "a": "iaw",
      "grupo": "2.º curso",
      "propio": true
@@ -299,6 +294,11 @@
     },
     {
      "a": "sad",
+     "grupo": "2.º curso",
+     "propio": true
+    },
+    {
+     "a": "digitalizacion",
      "grupo": "2.º curso",
      "propio": true
     },
@@ -381,12 +381,12 @@
      "propio": true
     },
     {
-     "a": "digitalizacion",
-     "grupo": "Común a los ciclos de grado superior",
+     "a": "acceso",
+     "grupo": "2.º curso",
      "propio": true
     },
     {
-     "a": "acceso",
+     "a": "digitalizacion",
      "grupo": "2.º curso",
      "propio": true
     },
@@ -470,7 +470,7 @@
     },
     {
      "a": "digitalizacion",
-     "grupo": "Común a los ciclos de grado superior",
+     "grupo": "2.º curso",
      "propio": true
     },
     {
@@ -3132,10 +3132,10 @@
    "id": "c-riesgos-marco-legal-y-proteccion-de-datos",
    "rel": [
     "c-fortificacion-y-control-de-acceso",
+    "c-ciberseguridad-amenazas-y-proteccion",
     "c-copias-de-seguridad-y-recuperacion",
     "c-monitorizacion-deteccion-y-respuesta",
-    "c-actualizaciones-y-vulnerabilidades",
-    "c-ciberseguridad-amenazas-y-proteccion"
+    "c-actualizaciones-y-vulnerabilidades"
    ],
    "nombre": "Riesgos, marco legal y protección de datos",
    "desc": "Qué obliga la ley y cómo se cumple al operar y al dar de baja un servicio.",
@@ -3165,9 +3165,30 @@
     },
     {
      "a": "normativa",
-     "ruta": "#normativa",
-     "texto": "Qué normas te tocan, reales decretos y reloj del incidente",
-     "texto_val": "Quines normes et toquen, reials decrets i rellotge de l'incident",
+     "ruta": "ud04-datos/ud04-teoria/#2-conceptos-principios-y-derechos",
+     "texto": "UD04 · Principios del RGPD, bases y derechos",
+     "texto_val": "UD04 · Principis del RGPD, bases i drets",
+     "nivel": 3
+    },
+    {
+     "a": "normativa",
+     "ruta": "ud04-datos/ud04-teoria/#4-análisis-de-riesgos-y-evaluación-de-impacto",
+     "texto": "UD04 · Análisis de riesgos y EIPD",
+     "texto_val": "UD04 · Anàlisi de riscos i AIPD",
+     "nivel": 3
+    },
+    {
+     "a": "normativa",
+     "ruta": "ud03-penal/ud03-teoria/#1-cuándo-responde-penalmente-una-empresa",
+     "texto": "UD03 · Responsabilidad penal de la empresa",
+     "texto_val": "UD03 · Responsabilitat penal de l'empresa",
+     "nivel": 3
+    },
+    {
+     "a": "normativa",
+     "ruta": "ud05-ciberseguridad/ud05-teoria/#1-el-mapa-normativo",
+     "texto": "UD05 · Mapa normativo: ENS, NIS2, CRA y DORA",
+     "texto_val": "UD05 · Mapa normatiu: ENS, NIS2, CRA i DORA",
      "nivel": 3
     },
     {
@@ -3241,6 +3262,34 @@
      "texto": "Práctica 5.1 · Plan de baja, borrado de datos personales y retirada del servicio",
      "texto_val": "Práctica 5.1 · Plan de baja, borrado de datos personales y retirada del servicio",
      "nivel": 3
+    },
+    {
+     "a": "normativa",
+     "ruta": "ud04-datos/ud04-practicas/#práctica-41--registro-de-actividades-de-tratamiento",
+     "texto": "Práctica 4.1 · Registro de actividades de tratamiento",
+     "texto_val": "Práctica 4.1 · Registro de actividades de tratamiento",
+     "nivel": 3
+    },
+    {
+     "a": "normativa",
+     "ruta": "ud04-datos/ud04-practicas/#práctica-43--nextcloud-con-privacidad-por-defecto",
+     "texto": "Práctica 4.3 · Nextcloud con privacidad por defecto",
+     "texto_val": "Práctica 4.3 · Nextcloud con privacidad por defecto",
+     "nivel": 3
+    },
+    {
+     "a": "normativa",
+     "ruta": "ud04-datos/ud04-practicas/#práctica-44--análisis-de-riesgos-y-eipd",
+     "texto": "Práctica 4.4 · Análisis de riesgos y EIPD",
+     "texto_val": "Práctica 4.4 · Análisis de riesgos y EIPD",
+     "nivel": 3
+    },
+    {
+     "a": "normativa",
+     "ruta": "ud02-sistema/ud02-practicas/#práctica-23--matriz-de-riesgos-de-cumplimiento",
+     "texto": "Práctica 2.3 · Matriz de riesgos de cumplimiento",
+     "texto_val": "Práctica 2.3 · Matriz de riesgos de cumplimiento",
+     "nivel": 3
     }
    ]
   },
@@ -3270,7 +3319,7 @@
      "ruta": "ud03/",
      "texto": "UD03 · Computación en la nube",
      "texto_val": "UD03 · Computació en el núvol",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "iaw",
@@ -3284,7 +3333,7 @@
      "ruta": "ud03/03-3-servicios-en-la-nube/#31-iaas-infraestructura-como-servicio",
      "texto": "UD03 · IaaS, PaaS y SaaS",
      "texto_val": "UD03 · IaaS, PaaS i SaaS",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "iaw",
@@ -3328,7 +3377,7 @@
      "ruta": "ud03/10-guia-de-entrega-ud03/",
      "texto": "Guía de entrega (UD03)",
      "texto_val": "Guía de entrega (UD03)",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "iaw",
@@ -3400,7 +3449,7 @@
      "ruta": "ud05/",
      "texto": "UD05 · Big data",
      "texto_val": "UD05 · Big data",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "bbdd",
@@ -3421,7 +3470,7 @@
      "ruta": "ud05/05-5-almacenamiento-de-big-data-en-la-nube/#52-modelos-data-warehouse-data-lake-y-lakehouse",
      "texto": "UD05 · Data warehouse, data lake y lakehouse",
      "texto_val": "UD05 · Data warehouse, data lake i lakehouse",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "bbdd-nube",
@@ -3446,8 +3495,8 @@
     "c-autenticacion-y-mfa",
     "c-fortificacion-y-control-de-acceso",
     "c-monitorizacion-deteccion-y-respuesta",
-    "c-actualizaciones-y-vulnerabilidades",
-    "c-cortafuegos-y-segmentacion-de-red"
+    "c-riesgos-marco-legal-y-proteccion-de-datos",
+    "c-actualizaciones-y-vulnerabilidades"
    ],
    "nombre": "Ciberseguridad: amenazas y protección",
    "desc": "Las amenazas a una organización digital y cómo se protege un sistema real.",
@@ -3473,7 +3522,7 @@
      "ruta": "ud06/",
      "texto": "UD06 · Ciberseguridad",
      "texto_val": "UD06 · Ciberseguretat",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "sad",
@@ -3495,9 +3544,23 @@
      "texto": "UD05 · Seguridad de contenedores",
      "texto_val": "UD05 · Seguretat de contenidors",
      "nivel": 3
+    },
+    {
+     "a": "normativa",
+     "ruta": "ud05-ciberseguridad/ud05-teoria/#2-el-esquema-nacional-de-seguridad",
+     "texto": "UD05 · Esquema Nacional de Seguridad",
+     "texto_val": "UD05 · Esquema Nacional de Seguretat",
+     "nivel": 3
     }
    ],
    "practicas": [
+    {
+     "a": "normativa",
+     "ruta": "ud05-ciberseguridad/ud05-practicas/#práctica-53--aplicabilidad-y-controles-ens-nis2-y-cra",
+     "texto": "Práctica 5.3 · Aplicabilidad y controles: ENS, NIS2 y CRA",
+     "texto_val": "Práctica 5.3 · Aplicabilidad y controles: ENS, NIS2 y CRA",
+     "nivel": 3
+    },
     {
      "a": "incidentes",
      "ruta": "ud01-prevencion/ud01-practicas/#práctica-14--simulacro-de-phishing-en-el-laboratorio",
@@ -3510,14 +3573,14 @@
      "ruta": "ud06/08-ejercicios/",
      "texto": "Ejercicios",
      "texto_val": "Ejercicios",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "digitalizacion",
      "ruta": "ud06/09-tareas-planes-de-gestion-de-riesgos/",
      "texto": "Tareas. Planes de gestión de riesgos",
      "texto_val": "Tareas. Planes de gestión de riesgos",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "sad",
@@ -3997,7 +4060,7 @@
      "ruta": "ud05/05-5-almacenamiento-de-big-data-en-la-nube/#54-diseño-del-almacenamiento-particionado-replicación-y-rendimiento",
      "texto": "UD05 · Particionado y replicación",
      "texto_val": "UD05 · Particionament i replicació",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "asgbd",
@@ -4384,7 +4447,7 @@
      "ruta": "ud06/05-5-contrasenas-y-autenticacion/#53-autenticación-multifactor-mfa",
      "texto": "UD06 · Autenticación multifactor",
      "texto_val": "UD06 · Autenticació multifactor",
-     "nivel": 1
+     "nivel": 2
     },
     {
      "a": "integracion",
