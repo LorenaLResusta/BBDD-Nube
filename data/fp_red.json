@@ -101,6 +101,33 @@
    ]
   },
   {
+   "id": "pro",
+   "corto": "PRO",
+   "nombre": "Programación",
+   "curso": "1.º DAM y DAW",
+   "url": "https://lorenalresusta.github.io/Programacion/",
+   "nivel": 1,
+   "val": false,
+   "ciclos": [
+    "dam",
+    "daw"
+   ]
+  },
+  {
+   "id": "lmsgi",
+   "corto": "LMSGI",
+   "nombre": "Lenguajes de marcas y sistemas de gestión de información",
+   "curso": "1.º DAM, DAW y ASIR",
+   "url": "https://lorenalresusta.github.io/LM/",
+   "nivel": 1,
+   "val": false,
+   "ciclos": [
+    "asir",
+    "dam",
+    "daw"
+   ]
+  },
+  {
    "id": "devops",
    "corto": "DevOps",
    "nombre": "Metodología DevOps: preparación de entornos de despliegue",
@@ -251,6 +278,11 @@
      "propio": true
     },
     {
+     "a": "lmsgi",
+     "grupo": "1.º curso",
+     "propio": true
+    },
+    {
      "a": "digitalizacion",
      "grupo": "Común a los ciclos de grado superior",
      "propio": true
@@ -339,6 +371,16 @@
      "propio": true
     },
     {
+     "a": "pro",
+     "grupo": "1.º curso",
+     "propio": true
+    },
+    {
+     "a": "lmsgi",
+     "grupo": "1.º curso",
+     "propio": true
+    },
+    {
      "a": "digitalizacion",
      "grupo": "Común a los ciclos de grado superior",
      "propio": true
@@ -413,6 +455,16 @@
    "pasos": [
     {
      "a": "bbdd",
+     "grupo": "1.º curso",
+     "propio": true
+    },
+    {
+     "a": "pro",
+     "grupo": "1.º curso",
+     "propio": true
+    },
+    {
+     "a": "lmsgi",
      "grupo": "1.º curso",
      "propio": true
     },

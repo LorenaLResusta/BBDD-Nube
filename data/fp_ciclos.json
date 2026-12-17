@@ -1,73 +1,369 @@
 {
-  "_nota": "Módulos de cada ciclo por curso (currículo GVA). 'a' = id de la asignatura en fp_red.json si tiene web; vacío si no.",
+  "_nota": "Módulos de cada ciclo por curso (currículo GVA). 'a' = id de la asignatura en fp_red.json si tiene web; vacío si no. 'requiere' = módulos de 1.º de los que depende (flechas de las páginas de ciclo).",
   "ciclos": [
-    {"id": "dam", "cursos": [
-      {"curso": 1, "modulos": [
-        {"nombre": "Bases de datos", "a": "bbdd"},
-        {"nombre": "Programación", "a": ""},
-        {"nombre": "Sistemas informáticos", "a": ""},
-        {"nombre": "Lenguajes de marcas y sistemas de gestión de información", "a": ""},
-        {"nombre": "Entornos de desarrollo", "a": ""},
-        {"nombre": "Digitalización aplicada a los sectores productivos", "a": "digitalizacion"},
-        {"nombre": "Itinerario personal para la empleabilidad I", "a": ""},
-        {"nombre": "Inglés profesional", "a": ""},
-        {"nombre": "Proyecto intermodular 1", "a": ""}
-      ]},
-      {"curso": 2, "modulos": [
-        {"nombre": "Acceso a datos", "a": "acceso"},
-        {"nombre": "Desarrollo de interfaces", "a": ""},
-        {"nombre": "Programación multimedia y dispositivos móviles", "a": ""},
-        {"nombre": "Programación de servicios y procesos", "a": ""},
-        {"nombre": "Sistemas de gestión empresarial", "a": ""},
-        {"nombre": "Sostenibilidad aplicada al sistema productivo", "a": ""},
-        {"nombre": "Itinerario personal para la empleabilidad II", "a": ""},
-        {"nombre": "Proyecto intermodular 2", "a": ""}
-      ]}
-    ]},
-    {"id": "daw", "cursos": [
-      {"curso": 1, "modulos": [
-        {"nombre": "Bases de datos", "a": "bbdd"},
-        {"nombre": "Programación", "a": ""},
-        {"nombre": "Sistemas informáticos", "a": ""},
-        {"nombre": "Lenguajes de marcas y sistemas de gestión de información", "a": ""},
-        {"nombre": "Entornos de desarrollo", "a": ""},
-        {"nombre": "Digitalización aplicada a los sectores productivos", "a": "digitalizacion"},
-        {"nombre": "Itinerario personal para la empleabilidad I", "a": ""},
-        {"nombre": "Inglés profesional", "a": ""},
-        {"nombre": "Proyecto intermodular 1", "a": ""}
-      ]},
-      {"curso": 2, "modulos": [
-        {"nombre": "Desarrollo web en entorno cliente", "a": ""},
-        {"nombre": "Desarrollo web en entorno servidor", "a": ""},
-        {"nombre": "Despliegue de aplicaciones web", "a": ""},
-        {"nombre": "Diseño de interfaces web", "a": ""},
-        {"nombre": "Sostenibilidad aplicada al sistema productivo", "a": ""},
-        {"nombre": "Itinerario personal para la empleabilidad II", "a": ""},
-        {"nombre": "Proyecto intermodular 2", "a": ""}
-      ]}
-    ]},
-    {"id": "asir", "cursos": [
-      {"curso": 1, "modulos": [
-        {"nombre": "Gestión de bases de datos", "a": "gbd"},
-        {"nombre": "Planificación y administración de redes", "a": "redes"},
-        {"nombre": "Implantación de sistemas operativos", "a": ""},
-        {"nombre": "Fundamentos de hardware", "a": ""},
-        {"nombre": "Lenguajes de marcas y sistemas de gestión de información", "a": ""},
-        {"nombre": "Itinerario personal para la empleabilidad I", "a": ""},
-        {"nombre": "Inglés profesional", "a": ""},
-        {"nombre": "Proyecto intermodular 1", "a": ""}
-      ]},
-      {"curso": 2, "modulos": [
-        {"nombre": "Implantación de aplicaciones web", "a": "iaw"},
-        {"nombre": "Administración de sistemas gestores de bases de datos", "a": "asgbd"},
-        {"nombre": "Seguridad y alta disponibilidad", "a": "sad"},
-        {"nombre": "Digitalización aplicada a los sectores productivos", "a": "digitalizacion"},
-        {"nombre": "Administración de sistemas operativos", "a": ""},
-        {"nombre": "Servicios de red e Internet", "a": ""},
-        {"nombre": "Sostenibilidad aplicada al sistema productivo", "a": ""},
-        {"nombre": "Itinerario personal para la empleabilidad II", "a": ""},
-        {"nombre": "Proyecto intermodular 2", "a": ""}
-      ]}
-    ]}
+    {
+      "id": "dam",
+      "cursos": [
+        {
+          "curso": 1,
+          "modulos": [
+            {
+              "nombre": "Bases de datos",
+              "a": "bbdd",
+              "corto": "BBDD"
+            },
+            {
+              "nombre": "Programación",
+              "a": "pro",
+              "corto": "PRO"
+            },
+            {
+              "nombre": "Sistemas informáticos",
+              "a": "",
+              "corto": "SI"
+            },
+            {
+              "nombre": "Lenguajes de marcas y sistemas de gestión de información",
+              "a": "lmsgi",
+              "corto": "LMSGI"
+            },
+            {
+              "nombre": "Entornos de desarrollo",
+              "a": "",
+              "corto": "ED"
+            },
+            {
+              "nombre": "Digitalización aplicada a los sectores productivos",
+              "a": "digitalizacion",
+              "corto": "Digitalización"
+            },
+            {
+              "nombre": "Itinerario personal para la empleabilidad I",
+              "a": "",
+              "corto": "IPE I"
+            },
+            {
+              "nombre": "Inglés profesional",
+              "a": "",
+              "corto": "Inglés"
+            },
+            {
+              "nombre": "Proyecto intermodular 1",
+              "a": "",
+              "corto": "PI 1"
+            }
+          ]
+        },
+        {
+          "curso": 2,
+          "modulos": [
+            {
+              "nombre": "Acceso a datos",
+              "a": "acceso",
+              "corto": "AD",
+              "requiere": [
+                "PRO",
+                "BBDD"
+              ]
+            },
+            {
+              "nombre": "Desarrollo de interfaces",
+              "a": "",
+              "corto": "DI",
+              "requiere": [
+                "PRO",
+                "ED"
+              ]
+            },
+            {
+              "nombre": "Programación multimedia y dispositivos móviles",
+              "a": "",
+              "corto": "PMDM",
+              "requiere": [
+                "PRO"
+              ]
+            },
+            {
+              "nombre": "Programación de servicios y procesos",
+              "a": "",
+              "corto": "PSP",
+              "requiere": [
+                "PRO",
+                "SI"
+              ]
+            },
+            {
+              "nombre": "Sistemas de gestión empresarial",
+              "a": "",
+              "corto": "SGE",
+              "requiere": [
+                "BBDD",
+                "PRO"
+              ]
+            },
+            {
+              "nombre": "Sostenibilidad aplicada al sistema productivo",
+              "a": "",
+              "corto": "Sostenibilidad"
+            },
+            {
+              "nombre": "Itinerario personal para la empleabilidad II",
+              "a": "",
+              "corto": "IPE II",
+              "requiere": [
+                "IPE I"
+              ]
+            },
+            {
+              "nombre": "Proyecto intermodular 2",
+              "a": "",
+              "corto": "PI 2",
+              "requiere": [
+                "PI 1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daw",
+      "cursos": [
+        {
+          "curso": 1,
+          "modulos": [
+            {
+              "nombre": "Bases de datos",
+              "a": "bbdd",
+              "corto": "BBDD"
+            },
+            {
+              "nombre": "Programación",
+              "a": "pro",
+              "corto": "PRO"
+            },
+            {
+              "nombre": "Sistemas informáticos",
+              "a": "",
+              "corto": "SI"
+            },
+            {
+              "nombre": "Lenguajes de marcas y sistemas de gestión de información",
+              "a": "lmsgi",
+              "corto": "LMSGI"
+            },
+            {
+              "nombre": "Entornos de desarrollo",
+              "a": "",
+              "corto": "ED"
+            },
+            {
+              "nombre": "Digitalización aplicada a los sectores productivos",
+              "a": "digitalizacion",
+              "corto": "Digitalización"
+            },
+            {
+              "nombre": "Itinerario personal para la empleabilidad I",
+              "a": "",
+              "corto": "IPE I"
+            },
+            {
+              "nombre": "Inglés profesional",
+              "a": "",
+              "corto": "Inglés"
+            },
+            {
+              "nombre": "Proyecto intermodular 1",
+              "a": "",
+              "corto": "PI 1"
+            }
+          ]
+        },
+        {
+          "curso": 2,
+          "modulos": [
+            {
+              "nombre": "Desarrollo web en entorno cliente",
+              "a": "",
+              "corto": "DWEC",
+              "requiere": [
+                "PRO",
+                "LMSGI"
+              ]
+            },
+            {
+              "nombre": "Desarrollo web en entorno servidor",
+              "a": "",
+              "corto": "DWES",
+              "requiere": [
+                "PRO",
+                "BBDD"
+              ]
+            },
+            {
+              "nombre": "Despliegue de aplicaciones web",
+              "a": "",
+              "corto": "DAW",
+              "requiere": [
+                "SI"
+              ]
+            },
+            {
+              "nombre": "Diseño de interfaces web",
+              "a": "",
+              "corto": "DIW",
+              "requiere": [
+                "LMSGI"
+              ]
+            },
+            {
+              "nombre": "Sostenibilidad aplicada al sistema productivo",
+              "a": "",
+              "corto": "Sostenibilidad"
+            },
+            {
+              "nombre": "Itinerario personal para la empleabilidad II",
+              "a": "",
+              "corto": "IPE II",
+              "requiere": [
+                "IPE I"
+              ]
+            },
+            {
+              "nombre": "Proyecto intermodular 2",
+              "a": "",
+              "corto": "PI 2",
+              "requiere": [
+                "PI 1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asir",
+      "cursos": [
+        {
+          "curso": 1,
+          "modulos": [
+            {
+              "nombre": "Gestión de bases de datos",
+              "a": "gbd",
+              "corto": "GBD"
+            },
+            {
+              "nombre": "Planificación y administración de redes",
+              "a": "redes",
+              "corto": "PAR"
+            },
+            {
+              "nombre": "Implantación de sistemas operativos",
+              "a": "",
+              "corto": "ISO"
+            },
+            {
+              "nombre": "Fundamentos de hardware",
+              "a": "",
+              "corto": "FH"
+            },
+            {
+              "nombre": "Lenguajes de marcas y sistemas de gestión de información",
+              "a": "lmsgi",
+              "corto": "LMSGI"
+            },
+            {
+              "nombre": "Itinerario personal para la empleabilidad I",
+              "a": "",
+              "corto": "IPE I"
+            },
+            {
+              "nombre": "Inglés profesional",
+              "a": "",
+              "corto": "Inglés"
+            },
+            {
+              "nombre": "Proyecto intermodular 1",
+              "a": "",
+              "corto": "PI 1"
+            }
+          ]
+        },
+        {
+          "curso": 2,
+          "modulos": [
+            {
+              "nombre": "Implantación de aplicaciones web",
+              "a": "iaw",
+              "corto": "IAW",
+              "requiere": [
+                "GBD",
+                "LMSGI"
+              ]
+            },
+            {
+              "nombre": "Administración de sistemas gestores de bases de datos",
+              "a": "asgbd",
+              "corto": "ASGBD",
+              "requiere": [
+                "GBD"
+              ]
+            },
+            {
+              "nombre": "Seguridad y alta disponibilidad",
+              "a": "sad",
+              "corto": "SAD",
+              "requiere": [
+                "PAR",
+                "ISO"
+              ]
+            },
+            {
+              "nombre": "Digitalización aplicada a los sectores productivos",
+              "a": "digitalizacion",
+              "corto": "Digitalización"
+            },
+            {
+              "nombre": "Administración de sistemas operativos",
+              "a": "",
+              "corto": "ASO",
+              "requiere": [
+                "ISO"
+              ]
+            },
+            {
+              "nombre": "Servicios de red e Internet",
+              "a": "",
+              "corto": "SRI",
+              "requiere": [
+                "PAR",
+                "ISO"
+              ]
+            },
+            {
+              "nombre": "Sostenibilidad aplicada al sistema productivo",
+              "a": "",
+              "corto": "Sostenibilidad"
+            },
+            {
+              "nombre": "Itinerario personal para la empleabilidad II",
+              "a": "",
+              "corto": "IPE II",
+              "requiere": [
+                "IPE I"
+              ]
+            },
+            {
+              "nombre": "Proyecto intermodular 2",
+              "a": "",
+              "corto": "PI 2",
+              "requiere": [
+                "PI 1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
   ]
 }
