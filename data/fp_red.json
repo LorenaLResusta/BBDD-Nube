@@ -137,6 +137,30 @@
    ]
   },
   {
+   "id": "hacking",
+   "corto": "Hacking ético",
+   "nombre": "Hacking ético",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Normativa-Seguridad/hacking/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "normativa",
+   "corto": "Normativa",
+   "nombre": "Normativa de ciberseguridad",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Normativa-Seguridad/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
    "id": "mantenimiento",
    "corto": "Mantenimiento",
    "nombre": "Mantenimiento del sistema de contenedores desplegado",
@@ -255,6 +279,16 @@
      "propio": false
     },
     {
+     "a": "hacking",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "normativa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "devops",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -314,6 +348,16 @@
     },
     {
      "a": "incidentes",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "hacking",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "normativa",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
     },
@@ -381,6 +425,16 @@
      "propio": false
     },
     {
+     "a": "hacking",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "normativa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "devops",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -430,6 +484,16 @@
     },
     {
      "a": "incidentes",
+     "grupo": "Ciberseguridad en entornos de las tecnologías de la información (RD 479/2020)",
+     "propio": true
+    },
+    {
+     "a": "hacking",
+     "grupo": "Ciberseguridad en entornos de las tecnologías de la información (RD 479/2020)",
+     "propio": true
+    },
+    {
+     "a": "normativa",
      "grupo": "Ciberseguridad en entornos de las tecnologías de la información (RD 479/2020)",
      "propio": true
     },
@@ -1212,6 +1276,13 @@
      "ruta": "ud02-validacion/ud02-teoria/#5-seguridad-del-código-sast",
      "texto": "UD02 · Análisis de seguridad del código (SAST)",
      "texto_val": "UD02 · Anàlisi de seguretat del codi (SAST)",
+     "nivel": 3
+    },
+    {
+     "a": "hacking",
+     "ruta": "",
+     "texto": "Simulador de inyección SQL y OWASP Top 10:2025",
+     "texto_val": "Simulador d'injecció SQL i OWASP Top 10:2025",
      "nivel": 3
     }
    ],
@@ -2931,6 +3002,13 @@
      "texto": "UD01 · Riesgos y marco legal",
      "texto_val": "UD01 · Riscos i marc legal",
      "nivel": 2
+    },
+    {
+     "a": "normativa",
+     "ruta": "#normativa",
+     "texto": "Qué normas te tocan, reales decretos y reloj del incidente",
+     "texto_val": "Quines normes et toquen, reials decrets i rellotge de l'incident",
+     "nivel": 3
     },
     {
      "a": "iaw",

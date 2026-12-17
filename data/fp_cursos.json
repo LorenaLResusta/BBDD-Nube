@@ -32,13 +32,13 @@
           "cod": "5025",
           "nombre": "Hacking ético",
           "horas": "120 h",
-          "a": ""
+          "a": "hacking"
         },
         {
           "cod": "5026",
           "nombre": "Normativa de ciberseguridad",
           "horas": "30 h",
-          "a": ""
+          "a": "normativa"
         }
       ],
       "corto": "Ciberseguridad"
