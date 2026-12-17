@@ -89,6 +89,18 @@
    ]
   },
   {
+   "id": "acceso",
+   "corto": "AD",
+   "nombre": "Acceso a datos",
+   "curso": "2.º DAM",
+   "url": "https://lorenalresusta.github.io/Acceso-Datos/",
+   "nivel": 2,
+   "val": false,
+   "ciclos": [
+    "dam"
+   ]
+  },
+  {
    "id": "devops",
    "corto": "DevOps",
    "nombre": "Metodología DevOps: preparación de entornos de despliegue",
@@ -332,6 +344,11 @@
      "propio": true
     },
     {
+     "a": "acceso",
+     "grupo": "2.º curso",
+     "propio": true
+    },
+    {
      "a": "curso-git",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -545,9 +562,9 @@
    "rel": [
     "c-transacciones-e-integridad-de-los-datos",
     "c-indices-y-rendimiento",
+    "c-programar-en-el-servidor",
     "c-usuarios-y-privilegios-en-la-base-de-datos",
-    "c-diseno-de-bases-de-datos-e-r-y-normalizacion",
-    "c-programar-en-el-servidor"
+    "c-diseno-de-bases-de-datos-e-r-y-normalizacion"
    ],
    "nombre": "Bases de datos relacionales y SQL",
    "desc": "Se diseñan y consultan en los ciclos; en la nube se administran y en contenedores se mantienen en producción.",
@@ -665,9 +682,37 @@
      "texto": "UD06 · MariaDB como StatefulSet",
      "texto_val": "UD06 · MariaDB com a StatefulSet",
      "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud02-conectores/ud02-teoria/#2-arquitectura-de-jdbc",
+     "texto": "UD02 · SQL desde Java con JDBC",
+     "texto_val": "UD02 · SQL des de Java amb JDBC",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud03-orm/ud03-teoria/#1-el-desajuste-objeto-relacional",
+     "texto": "UD03 · Mapeo objeto-relacional con JPA e Hibernate",
+     "texto_val": "UD03 · Mapatge objecte-relacional amb JPA i Hibernate",
+     "nivel": 2
     }
    ],
    "practicas": [
+    {
+     "a": "acceso",
+     "ruta": "ud02-conectores/ud02-practicas/#práctica-25--consultas-e-informes",
+     "texto": "Práctica 2.5 · Consultas e informes",
+     "texto_val": "Práctica 2.5 · Consultas e informes",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud03-orm/ud03-practicas/#práctica-35--consultas-jpql-y-sql-nativo",
+     "texto": "Práctica 3.5 · Consultas JPQL y SQL nativo",
+     "texto_val": "Práctica 3.5 · Consultas JPQL y SQL nativo",
+     "nivel": 2
+    },
     {
      "a": "gbd",
      "ruta": "tema3-diseno-fisico/practicas/#práctica-31--primeras-tablas-y-restricciones-en-oracle",
@@ -745,9 +790,9 @@
    "rel": [
     "c-bases-de-datos-relacionales-y-sql",
     "c-transacciones-e-integridad-de-los-datos",
+    "c-seguridad-de-aplicaciones-web",
     "c-usuarios-y-privilegios-en-la-base-de-datos",
-    "c-tareas-programadas",
-    "c-contrasenas-hash-y-sal"
+    "c-postgresql-y-mariadb-en-produccion"
    ],
    "nombre": "Programar en el servidor",
    "desc": "El código que se ejecuta junto a los datos: bloques PL/SQL dentro del SGBD y PHP en el servidor web.",
@@ -809,9 +854,23 @@
      "texto": "Tema 4 · PL/SQL de administración",
      "texto_val": "Tema 4 · PL/SQL de administración",
      "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud02-conectores/ud02-teoria/#10-procedimientos-almacenados",
+     "texto": "UD02 · Llamar a procedimientos almacenados desde Java",
+     "texto_val": "UD02 · Cridar procediments emmagatzemats des de Java",
+     "nivel": 2
     }
    ],
    "practicas": [
+    {
+     "a": "acceso",
+     "ruta": "ud02-conectores/ud02-practicas/#práctica-27--procedimientos-almacenados-y-pool",
+     "texto": "Práctica 2.7 · Procedimientos almacenados y pool",
+     "texto_val": "Práctica 2.7 · Procedimientos almacenados y pool",
+     "nivel": 2
+    },
     {
      "a": "bbdd",
      "ruta": "ud08-plsql/ud08-practicas/#práctica-83--procedimiento-de-matrícula-con-excepciones",
@@ -860,10 +919,10 @@
    "id": "c-transacciones-e-integridad-de-los-datos",
    "rel": [
     "c-bases-de-datos-relacionales-y-sql",
+    "c-programar-en-el-servidor",
     "c-diseno-de-bases-de-datos-e-r-y-normalizacion",
     "c-usuarios-y-privilegios-en-la-base-de-datos",
-    "c-indices-y-rendimiento",
-    "c-programar-en-el-servidor"
+    "c-indices-y-rendimiento"
    ],
    "nombre": "Transacciones e integridad de los datos",
    "desc": "Todo o nada: ACID en el SGBD y transacciones desde una aplicación web.",
@@ -918,9 +977,37 @@
      "texto": "Tema 6 · Transacciones distribuidas (2PC)",
      "texto_val": "Tema 6 · Transacciones distribuidas (2PC)",
      "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud02-conectores/ud02-teoria/#9-transacciones",
+     "texto": "UD02 · Transacciones con JDBC",
+     "texto_val": "UD02 · Transaccions amb JDBC",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud03-orm/ud03-teoria/#8-transacciones-carga-perezosa-y-rendimiento",
+     "texto": "UD03 · Bloqueo optimista y pesimista con JPA",
+     "texto_val": "UD03 · Bloqueig optimista i pessimista amb JPA",
+     "nivel": 2
     }
    ],
    "practicas": [
+    {
+     "a": "acceso",
+     "ruta": "ud02-conectores/ud02-practicas/#práctica-26--préstamos-concurrentes",
+     "texto": "Práctica 2.6 · Préstamos concurrentes",
+     "texto_val": "Práctica 2.6 · Préstamos concurrentes",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud03-orm/ud03-practicas/#práctica-36--transacciones-y-bloqueo-optimista",
+     "texto": "Práctica 3.6 · Transacciones y bloqueo optimista",
+     "texto_val": "Práctica 3.6 · Transacciones y bloqueo optimista",
+     "nivel": 2
+    },
     {
      "a": "gbd",
      "ruta": "tema2-diseno-logico/relacional-practicas/#práctica-216--simulador-de-integridad-referencial",
@@ -1225,11 +1312,11 @@
   {
    "id": "c-seguridad-de-aplicaciones-web",
    "rel": [
+    "c-programar-en-el-servidor",
     "c-virtualizacion-y-alta-disponibilidad",
     "c-autenticacion-y-mfa",
-    "c-indices-y-rendimiento",
-    "c-contrasenas-hash-y-sal",
-    "c-pruebas-y-calidad-del-software"
+    "c-pruebas-y-calidad-del-software",
+    "c-bases-de-datos-relacionales-y-sql"
    ],
    "nombre": "Seguridad de aplicaciones web",
    "desc": "XSS, CSRF e inyección SQL: cómo se atacan y cómo se prueban.",
@@ -1284,9 +1371,23 @@
      "texto": "Simulador de inyección SQL y OWASP Top 10:2025",
      "texto_val": "Simulador d'injecció SQL i OWASP Top 10:2025",
      "nivel": 3
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud02-conectores/ud02-teoria/#6-modificar-datos-preparedstatement",
+     "texto": "UD02 · PreparedStatement frente a la inyección SQL",
+     "texto_val": "UD02 · PreparedStatement davant la injecció SQL",
+     "nivel": 2
     }
    ],
    "practicas": [
+    {
+     "a": "acceso",
+     "ruta": "ud02-conectores/ud02-practicas/#práctica-24--altas-bajas-y-cambios-sin-inyección",
+     "texto": "Práctica 2.4 · Altas, bajas y cambios sin inyección",
+     "texto_val": "Práctica 2.4 · Altas, bajas y cambios sin inyección",
+     "nivel": 2
+    },
     {
      "a": "iaw",
      "ruta": "ud02-php/ud02-practicas/#práctica-24--cookies-y-sesiones",
@@ -1571,6 +1672,13 @@
      "ruta": "guia/entorno/#7-laboratorio-de-varios-nodos-tema-6",
      "texto": "Entorno · Laboratorio de varios nodos Oracle",
      "texto_val": "Entorno · Laboratorio de varios nodos Oracle",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "guia/entorno/#los-servidores-en-docker",
+     "texto": "Entorno · PostgreSQL, MongoDB y BaseX con Compose",
+     "texto_val": "Entorn · PostgreSQL, MongoDB i BaseX amb Compose",
      "nivel": 2
     }
    ],
@@ -3490,8 +3598,8 @@
     "c-bases-de-datos-relacionales-y-sql",
     "c-big-data-y-analitica-de-datos",
     "c-postgresql-y-mariadb-en-produccion",
-    "c-replicacion-de-datos",
-    "c-autenticacion-y-mfa"
+    "c-formatos-de-intercambio-xml-y-json",
+    "c-replicacion-de-datos"
    ],
    "nombre": "Bases de datos NoSQL",
    "desc": "Documentos, clave-valor y columnas: cuándo conviene dejar el modelo relacional.",
@@ -3525,9 +3633,37 @@
      "texto": "UD04 · DynamoDB: el carrito",
      "texto_val": "UD04 · DynamoDB: el carret",
      "nivel": 3
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud05-bd-documentales/ud05-teoria/#1-nosql-y-el-modelo-documental",
+     "texto": "UD05 · Modelo documental: incrustar o referenciar",
+     "texto_val": "UD05 · Model documental: incrustar o referenciar",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud05-bd-documentales/ud05-teoria/#3-mongodb",
+     "texto": "UD05 · MongoDB desde Java",
+     "texto_val": "UD05 · MongoDB des de Java",
+     "nivel": 2
     }
    ],
    "practicas": [
+    {
+     "a": "acceso",
+     "ruta": "ud05-bd-documentales/ud05-practicas/#práctica-54--crud-con-el-driver-de-java",
+     "texto": "Práctica 5.4 · CRUD con el driver de Java",
+     "texto_val": "Práctica 5.4 · CRUD con el driver de Java",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud05-bd-documentales/ud05-practicas/#práctica-55--agregaciones-e-índices",
+     "texto": "Práctica 5.5 · Agregaciones e índices",
+     "texto_val": "Práctica 5.5 · Agregaciones e índices",
+     "nivel": 2
+    },
     {
      "a": "bbdd",
      "ruta": "ud09-nosql/ud09-practicas/#práctica-91--puesta-en-marcha-de-mongodb",
@@ -3552,13 +3688,73 @@
    ]
   },
   {
+   "id": "c-formatos-de-intercambio-xml-y-json",
+   "rel": [
+    "c-programar-en-el-servidor",
+    "c-seguridad-de-aplicaciones-web",
+    "c-contrasenas-hash-y-sal",
+    "c-bases-de-datos-nosql",
+    "c-autenticacion-y-mfa"
+   ],
+   "nombre": "Formatos de intercambio: XML y JSON",
+   "desc": "Los ficheros con los que se entienden las aplicaciones: leerlos, escribirlos, validarlos y convertirlos.",
+   "nombre_val": "Formats d'intercanvi: XML i JSON",
+   "desc_val": "Els fitxers amb què s'entenen les aplicacions: llegir-los, escriure'ls, validar-los i convertir-los.",
+   "enlaces": [
+    {
+     "a": "acceso",
+     "ruta": "ud01-ficheros/ud01-teoria/#6-xml",
+     "texto": "UD01 · XML con DOM, SAX, StAX y JAXB",
+     "texto_val": "UD01 · XML amb DOM, SAX, StAX i JAXB",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud01-ficheros/ud01-teoria/#7-json",
+     "texto": "UD01 · JSON con Jackson",
+     "texto_val": "UD01 · JSON amb Jackson",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud05-bd-documentales/ud05-teoria/#2-bases-de-datos-nativas-xml",
+     "texto": "UD05 · Bases de datos nativas XML y XQuery",
+     "texto_val": "UD05 · Bases de dades natives XML i XQuery",
+     "nivel": 2
+    },
+    {
+     "a": "iaw",
+     "ruta": "ud02-php/ud02-ejemplos/#ejemplo-214--una-pequeña-api-que-devuelve-json",
+     "texto": "UD02 · Una pequeña API que devuelve JSON",
+     "texto_val": "UD02 · Una xicoteta API que retorna JSON",
+     "nivel": 2
+    }
+   ],
+   "practicas": [
+    {
+     "a": "acceso",
+     "ruta": "ud01-ficheros/ud01-practicas/#práctica-15--el-catálogo-en-xml-con-dom-y-stax",
+     "texto": "Práctica 1.5 · El catálogo en XML con DOM y StAX",
+     "texto_val": "Práctica 1.5 · El catálogo en XML con DOM y StAX",
+     "nivel": 2
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud01-ficheros/ud01-practicas/#práctica-17--cambiar-de-formato-xslt-y-json",
+     "texto": "Práctica 1.7 · Cambiar de formato: XSLT y JSON",
+     "texto_val": "Práctica 1.7 · Cambiar de formato: XSLT y JSON",
+     "nivel": 2
+    }
+   ]
+  },
+  {
    "id": "c-postgresql-y-mariadb-en-produccion",
    "rel": [
     "c-replicacion-de-datos",
     "c-bases-de-datos-relacionales-y-sql",
     "c-copias-de-seguridad-y-recuperacion",
-    "c-cortafuegos-y-segmentacion-de-red",
-    "c-virtualizacion-y-alta-disponibilidad"
+    "c-programar-en-el-servidor",
+    "c-cortafuegos-y-segmentacion-de-red"
    ],
    "nombre": "PostgreSQL y MariaDB en producción",
    "desc": "Los SGBD libres que se instalan, replican, copian y vigilan en un servicio real.",
@@ -3606,6 +3802,13 @@
      "texto": "UD04 · RDS PostgreSQL con OpenTofu",
      "texto_val": "UD04 · RDS PostgreSQL amb OpenTofu",
      "nivel": 3
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud04-bd-objetos/ud04-teoria/#2-postgresql-como-base-objeto-relacional",
+     "texto": "UD04 · PostgreSQL objeto-relacional",
+     "texto_val": "UD04 · PostgreSQL objecte-relacional",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -4587,8 +4790,8 @@
     "c-imagenes-de-contenedor-y-kubernetes",
     "c-actualizaciones-y-vulnerabilidades",
     "c-fortificacion-y-control-de-acceso",
-    "c-servidores-web-https-y-proxy-inverso",
-    "c-docker-compose"
+    "c-docker-compose",
+    "c-servidores-web-https-y-proxy-inverso"
    ],
    "nombre": "Secretos y configuración",
    "desc": "Contraseñas y claves fuera del código: variables, ficheros protegidos y gestores de secretos.",
@@ -4664,6 +4867,13 @@
      "texto": "UD09 · Secretos fuera del repositorio",
      "texto_val": "UD09 · Secretos fuera del repositorio",
      "nivel": 1
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud02-conectores/ud02-teoria/#4-conectarse",
+     "texto": "UD02 · Credenciales de la base de datos fuera del código",
+     "texto_val": "UD02 · Credencials de la base de dades fora del codi",
+     "nivel": 2
     }
    ],
    "practicas": [
@@ -4967,8 +5177,8 @@
   {
    "id": "c-pruebas-y-calidad-del-software",
    "rel": [
-    "c-actualizaciones-y-vulnerabilidades",
     "c-seguridad-de-aplicaciones-web",
+    "c-actualizaciones-y-vulnerabilidades",
     "c-integracion-y-entrega-continuas-ci-cd",
     "c-fortificacion-y-control-de-acceso",
     "c-virtualizacion-y-alta-disponibilidad"
@@ -5005,9 +5215,23 @@
      "texto": "UD02 · Pruebas de rendimiento con k6",
      "texto_val": "UD02 · Proves de rendiment amb k6",
      "nivel": 3
+    },
+    {
+     "a": "acceso",
+     "ruta": "ud06-componentes/ud06-teoria/#6-probar-y-documentar",
+     "texto": "UD06 · Pruebas de contrato con JUnit y Testcontainers",
+     "texto_val": "UD06 · Proves de contracte amb JUnit i Testcontainers",
+     "nivel": 2
     }
    ],
    "practicas": [
+    {
+     "a": "acceso",
+     "ruta": "ud06-componentes/ud06-practicas/#práctica-64--pruebas-de-contrato-con-testcontainers",
+     "texto": "Práctica 6.4 · Pruebas de contrato con Testcontainers",
+     "texto_val": "Práctica 6.4 · Pruebas de contrato con Testcontainers",
+     "nivel": 2
+    },
     {
      "a": "integracion",
      "ruta": "ud02-validacion/ud02-practicas/#práctica-21--pruebas-unitarias-y-cobertura",
