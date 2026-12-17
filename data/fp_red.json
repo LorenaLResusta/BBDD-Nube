@@ -180,7 +180,7 @@
    "corto": "Hacking ético",
    "nombre": "Hacking ético",
    "curso": "Curso de especialización",
-   "url": "https://lorenalresusta.github.io/Normativa-Seguridad/hacking/",
+   "url": "https://lorenalresusta.github.io/Hacking-Etico/",
    "nivel": 3,
    "val": false,
    "ciclos": [
@@ -1291,10 +1291,10 @@
    "id": "c-contrasenas-hash-y-sal",
    "rel": [
     "c-autenticacion-y-mfa",
-    "c-programar-en-el-servidor",
     "c-seguridad-de-aplicaciones-web",
-    "c-postgresql-y-mariadb-en-produccion",
-    "c-bases-de-datos-relacionales-y-sql"
+    "c-programar-en-el-servidor",
+    "c-ssh-y-acceso-remoto-seguro",
+    "c-cortafuegos-y-segmentacion-de-red"
    ],
    "nombre": "Contraseñas: hash y sal",
    "desc": "Las contraseñas nunca se guardan: se guarda un resumen lento con sal.",
@@ -1321,6 +1321,13 @@
      "texto": "UD02 · password_hash y password_verify en PHP",
      "texto_val": "UD02 · password_hash i password_verify en PHP",
      "nivel": 2
+    },
+    {
+     "a": "hacking",
+     "ruta": "ud04-postexplotacion/ud04-teoria/#2-cómo-se-guardan-las-contraseñas",
+     "texto": "UD04 · Cómo se auditan las contraseñas",
+     "texto_val": "UD04 · Cómo se auditan las contraseñas",
+     "nivel": 3
     },
     {
      "a": "iaw",
@@ -1364,11 +1371,11 @@
   {
    "id": "c-seguridad-de-aplicaciones-web",
    "rel": [
-    "c-programar-en-el-servidor",
-    "c-virtualizacion-y-alta-disponibilidad",
     "c-autenticacion-y-mfa",
-    "c-pruebas-y-calidad-del-software",
-    "c-bases-de-datos-relacionales-y-sql"
+    "c-programar-en-el-servidor",
+    "c-contrasenas-hash-y-sal",
+    "c-virtualizacion-y-alta-disponibilidad",
+    "c-pruebas-y-calidad-del-software"
    ],
    "nombre": "Seguridad de aplicaciones web",
    "desc": "XSS, CSRF e inyección SQL: cómo se atacan y cómo se prueban.",
@@ -1419,9 +1426,9 @@
     },
     {
      "a": "hacking",
-     "ruta": "",
-     "texto": "Simulador de inyección SQL y OWASP Top 10:2025",
-     "texto_val": "Simulador d'injecció SQL i OWASP Top 10:2025",
+     "ruta": "ud05-web/ud05-teoria/#5-owasp-top-10-edición-2025",
+     "texto": "UD05 · OWASP Top 10 e inyección SQL",
+     "texto_val": "UD05 · OWASP Top 10 e inyección SQL",
      "nivel": 3
     },
     {
@@ -2367,6 +2374,13 @@
    "desc_val": "Mínim privilegi en el sistema operatiu, en el contenidor i en el clúster.",
    "enlaces": [
     {
+     "a": "hacking",
+     "ruta": "ud03-explotacion/ud03-teoria/#5-escalada-de-privilegios",
+     "texto": "UD03 · Escalada de privilegios y su corrección",
+     "texto_val": "UD03 · Escalada de privilegios y su corrección",
+     "nivel": 3
+    },
+    {
      "a": "incidentes",
      "ruta": "ud01-prevencion/ud01-teoria/#3-normativa-de-protección-del-puesto-de-trabajo",
      "texto": "UD01 · Normativa del puesto de trabajo",
@@ -2545,13 +2559,20 @@
     "c-registros-logs-y-auditoria",
     "c-tareas-programadas",
     "c-copias-de-seguridad-y-recuperacion",
-    "c-actualizaciones-y-vulnerabilidades"
+    "c-cortafuegos-y-segmentacion-de-red"
    ],
    "nombre": "Monitorización, detección y respuesta",
    "desc": "Observar el sistema, detectar lo anormal y actuar.",
    "nombre_val": "Monitoratge, detecció i resposta",
    "desc_val": "Observar el sistema, detectar allò anormal i actuar.",
    "enlaces": [
+    {
+     "a": "hacking",
+     "ruta": "ud02-reconocimiento/ud02-teoria/#7-la-huella-en-el-defensor",
+     "texto": "UD02 · La huella que deja cada técnica",
+     "texto_val": "UD02 · La huella que deja cada técnica",
+     "nivel": 3
+    },
     {
      "a": "incidentes",
      "ruta": "ud02-deteccion/ud02-teoria/#3-dónde-mirar-fuentes-y-herramientas-de-detección",
@@ -2882,6 +2903,13 @@
    "nombre_val": "Tallafocs i segmentació de xarxa",
    "desc_val": "Del tallafocs perimetral a les polítiques de xarxa entre contenidors.",
    "enlaces": [
+    {
+     "a": "hacking",
+     "ruta": "ud04-postexplotacion/ud04-teoria/#4-pivotaje",
+     "texto": "UD04 · Pivotaje y segmentación",
+     "texto_val": "UD04 · Pivotaje y segmentación",
+     "nivel": 3
+    },
     {
      "a": "incidentes",
      "ruta": "ud03-investigacion/ud03-teoria/#5-contención",
@@ -3503,6 +3531,13 @@
    "nombre_val": "Ciberseguretat: amenaces i protecció",
    "desc_val": "Les amenaces a una organització digital i com es protegix un sistema real.",
    "enlaces": [
+    {
+     "a": "hacking",
+     "ruta": "ud01-fundamentos/ud01-teoria/#6-las-fases-de-un-ataque",
+     "texto": "UD01 · Fases y tipos de ataque",
+     "texto_val": "UD01 · Fases y tipos de ataque",
+     "nivel": 3
+    },
     {
      "a": "incidentes",
      "ruta": "ud02-deteccion/ud02-teoria/#1-la-taxonomía-de-incidentes",
@@ -4178,17 +4213,24 @@
   {
    "id": "c-ssh-y-acceso-remoto-seguro",
    "rel": [
+    "c-cortafuegos-y-segmentacion-de-red",
     "c-registros-logs-y-auditoria",
     "c-monitorizacion-deteccion-y-respuesta",
-    "c-cortafuegos-y-segmentacion-de-red",
-    "c-actualizaciones-y-vulnerabilidades",
-    "c-fortificacion-y-control-de-acceso"
+    "c-fortificacion-y-control-de-acceso",
+    "c-contrasenas-hash-y-sal"
    ],
    "nombre": "SSH y acceso remoto seguro",
    "desc": "Entrar en un servidor sin contraseñas, con claves, y cerrar la puerta a los intentos de fuerza bruta.",
    "nombre_val": "SSH i accés remot segur",
    "desc_val": "Entrar en un servidor sense contrasenyes, amb claus, i tancar la porta als intents de força bruta.",
    "enlaces": [
+    {
+     "a": "hacking",
+     "ruta": "ud04-postexplotacion/ud04-teoria/#1-administración-remota-desde-la-línea-de-comandos",
+     "texto": "UD04 · Administración remota y su abuso",
+     "texto_val": "UD04 · Administración remota y su abuso",
+     "nivel": 3
+    },
     {
      "a": "sad",
      "ruta": "ud06/ud06-teoria/#9-acceso-remoto-seguro-y-aaa",
@@ -4385,14 +4427,21 @@
     "c-fortificacion-y-control-de-acceso",
     "c-ciberseguridad-amenazas-y-proteccion",
     "c-cortafuegos-y-segmentacion-de-red",
-    "c-registros-logs-y-auditoria",
-    "c-monitorizacion-deteccion-y-respuesta"
+    "c-seguridad-de-aplicaciones-web",
+    "c-registros-logs-y-auditoria"
    ],
    "nombre": "Autenticación y MFA",
    "desc": "Demostrar quién eres: contraseñas, segundo factor y autenticación centralizada.",
    "nombre_val": "Autenticació i MFA",
    "desc_val": "Demostrar qui eres: contrasenyes, segon factor i autenticació centralitzada.",
    "enlaces": [
+    {
+     "a": "hacking",
+     "ruta": "ud05-web/ud05-teoria/#2-autenticación-y-sesiones",
+     "texto": "UD05 · Autenticación web y sus debilidades",
+     "texto_val": "UD05 · Autenticación web y sus debilidades",
+     "nivel": 3
+    },
     {
      "a": "incidentes",
      "ruta": "ud01-prevencion/ud01-teoria/#4-el-factor-humano-y-la-ingeniería-social",
