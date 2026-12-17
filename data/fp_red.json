@@ -14,6 +14,18 @@
    ]
   },
   {
+   "id": "redes",
+   "corto": "PAR",
+   "nombre": "Planificación y administración de redes",
+   "curso": "1.º ASIR",
+   "url": "https://lorenalresusta.github.io/Planificacion-Redes/",
+   "nivel": 1,
+   "val": false,
+   "ciclos": [
+    "asir"
+   ]
+  },
+  {
    "id": "bbdd",
    "corto": "BBDD",
    "nombre": "Bases de datos",
@@ -192,6 +204,11 @@
    "nombre": "Administración de Sistemas Informáticos en Red",
    "url": "https://lorenalresusta.github.io/FP/asir.html",
    "pasos": [
+    {
+     "a": "redes",
+     "grupo": "1.º curso",
+     "propio": true
+    },
     {
      "a": "gbd",
      "grupo": "1.º curso",
@@ -1672,8 +1689,8 @@
    "id": "c-copias-de-seguridad-y-recuperacion",
    "rel": [
     "c-tareas-programadas",
-    "c-fortificacion-y-control-de-acceso",
     "c-monitorizacion-deteccion-y-respuesta",
+    "c-fortificacion-y-control-de-acceso",
     "c-actualizaciones-y-vulnerabilidades",
     "c-riesgos-marco-legal-y-proteccion-de-datos"
    ],
@@ -1758,6 +1775,13 @@
      "texto": "UD01 · Copia y recuperación del repositorio",
      "texto_val": "UD01 · Còpia i recuperació del repositori",
      "nivel": 3
+    },
+    {
+     "a": "redes",
+     "ruta": "ud03-conmutadores/ud03-teoria/#4-archivos-de-configuración-y-sistema-operativo",
+     "texto": "UD03 · Copias de la configuración por TFTP",
+     "texto_val": "UD03 · Còpies de la configuració per TFTP",
+     "nivel": 1
     }
    ],
    "practicas": [
@@ -1830,6 +1854,13 @@
      "texto": "Práctica 1.5 · Copia programada y restauración comprobada",
      "texto_val": "Práctica 1.5 · Copia programada y restauración comprobada",
      "nivel": 3
+    },
+    {
+     "a": "redes",
+     "ruta": "ud03-conmutadores/ud03-practicas/#práctica-33--guardar-copiar-y-restaurar-la-configuración",
+     "texto": "Práctica 3.3 · Guardar, copiar y restaurar la configuración",
+     "texto_val": "Práctica 3.3 · Guardar, copiar y restaurar la configuración",
+     "nivel": 1
     },
     {
      "a": "curso-docker",
@@ -1914,7 +1945,7 @@
     "c-copias-de-seguridad-y-recuperacion",
     "c-imagenes-de-contenedor-y-kubernetes",
     "c-bases-de-datos-relacionales-y-sql",
-    "c-actualizaciones-y-vulnerabilidades"
+    "c-redes-ip-direccionamiento-y-enrutamiento"
    ],
    "nombre": "Volúmenes, bloques y ficheros",
    "desc": "Dónde viven los datos persistentes y qué pasa con ellos al borrar.",
@@ -2282,8 +2313,8 @@
     "c-fortificacion-y-control-de-acceso",
     "c-registros-logs-y-auditoria",
     "c-tareas-programadas",
-    "c-actualizaciones-y-vulnerabilidades",
-    "c-copias-de-seguridad-y-recuperacion"
+    "c-copias-de-seguridad-y-recuperacion",
+    "c-actualizaciones-y-vulnerabilidades"
    ],
    "nombre": "Monitorización, detección y respuesta",
    "desc": "Observar el sistema, detectar lo anormal y actuar.",
@@ -2380,6 +2411,13 @@
      "texto": "UD06 · Alertas y avisos en el chat del equipo",
      "texto_val": "UD06 · Alertes i avisos en el xat de l'equip",
      "nivel": 3
+    },
+    {
+     "a": "redes",
+     "ruta": "ud02-integracion/ud02-teoria/#11-monitorización-con-snmp",
+     "texto": "UD02 · Monitorización con SNMP",
+     "texto_val": "UD02 · Monitoratge amb SNMP",
+     "nivel": 1
     }
    ],
    "practicas": [
@@ -2475,11 +2513,127 @@
      "nivel": 3
     },
     {
+     "a": "redes",
+     "ruta": "ud02-integracion/ud02-practicas/#práctica-29--vigilar-la-red-con-snmp",
+     "texto": "Práctica 2.9 · Vigilar la red con SNMP",
+     "texto_val": "Práctica 2.9 · Vigilar la red con SNMP",
+     "nivel": 1
+    },
+    {
      "a": "curso-kubernetes",
      "ruta": "ud08-salud-recursos/ud08-practicas/#ejercicio-81--sondas-para-la-foguera",
      "texto": "Ejercicio 8.1 · Sondas para la foguera",
      "texto_val": "Exercici 8.1 · Sondes per a la foguera",
      "nivel": 2
+    }
+   ]
+  },
+  {
+   "id": "c-redes-ip-direccionamiento-y-enrutamiento",
+   "rel": [
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-fortificacion-y-control-de-acceso",
+    "c-servidores-web-https-y-proxy-inverso",
+    "c-volumenes-bloques-y-ficheros"
+   ],
+   "nombre": "Redes IP: direccionamiento y enrutamiento",
+   "desc": "Cómo se reparten las direcciones IP y cómo encuentra un paquete su camino: de la LAN del aula a las redes de contenedores.",
+   "nombre_val": "Xarxes IP: adreçament i encaminament",
+   "desc_val": "Com es reparteixen les adreces IP i com troba un paquet el seu camí: de la LAN de l'aula a les xarxes de contenidors.",
+   "enlaces": [
+    {
+     "a": "redes",
+     "ruta": "ud02-integracion/ud02-teoria/#5-direccionamiento-ipv4",
+     "texto": "UD02 · Direccionamiento IPv4 y subredes",
+     "texto_val": "UD02 · Adreçament IPv4 i subxarxes",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud02-integracion/ud02-teoria/#6-direccionamiento-ipv6",
+     "texto": "UD02 · Direccionamiento IPv6",
+     "texto_val": "UD02 · Adreçament IPv6",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud04-routers/ud04-teoria/#6-rutas-estáticas",
+     "texto": "UD04 · Rutas estáticas",
+     "texto_val": "UD04 · Rutes estàtiques",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud05-vlan/ud05-teoria/#4-enrutamiento-entre-vlan",
+     "texto": "UD05 · Enrutamiento entre VLAN",
+     "texto_val": "UD05 · Encaminament entre VLAN",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud06-enrutamiento/ud06-teoria/#6-ospf",
+     "texto": "UD06 · OSPF",
+     "texto_val": "UD06 · OSPF",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud07-acceso-internet/ud07-teoria/#2-nat-cómo-funciona",
+     "texto": "UD07 · NAT y PAT",
+     "texto_val": "UD07 · NAT i PAT",
+     "nivel": 1
+    },
+    {
+     "a": "sad",
+     "ruta": "ud05/",
+     "texto": "UD05 · Seguridad en redes",
+     "texto_val": "UD05 · Seguretat en xarxes",
+     "nivel": 2
+    },
+    {
+     "a": "curso-docker",
+     "ruta": "ud06-redes/",
+     "texto": "UD06 · Redes de Docker",
+     "texto_val": "UD06 · Xarxes de Docker",
+     "nivel": 1
+    },
+    {
+     "a": "despliegue",
+     "ruta": "ud04-redes-almacenamiento/",
+     "texto": "UD04 · Redes y almacenamiento en Kubernetes",
+     "texto_val": "UD04 · Xarxes i emmagatzematge en Kubernetes",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "redes",
+     "ruta": "ud02-integracion/ud02-practicas/#práctica-23--subredes-ipv4-a-mano",
+     "texto": "Práctica 2.3 · Subredes IPv4 a mano",
+     "texto_val": "Práctica 2.3 · Subredes IPv4 a mano",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud04-routers/ud04-practicas/#práctica-44--rutas-estáticas-entre-tres-sedes",
+     "texto": "Práctica 4.4 · Rutas estáticas entre tres sedes",
+     "texto_val": "Práctica 4.4 · Rutas estáticas entre tres sedes",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud06-enrutamiento/ud06-practicas/#práctica-66--ospf-de-área-única",
+     "texto": "Práctica 6.6 · OSPF de área única",
+     "texto_val": "Práctica 6.6 · OSPF de área única",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud07-acceso-internet/ud07-practicas/#práctica-73--pat-y-redirección-de-puertos",
+     "texto": "Práctica 7.3 · PAT y redirección de puertos",
+     "texto_val": "Práctica 7.3 · PAT y redirección de puertos",
+     "nivel": 1
     }
    ]
   },
@@ -2538,6 +2692,20 @@
      "texto": "UD09 · NetworkPolicy",
      "texto_val": "UD09 · NetworkPolicy",
      "nivel": 2
+    },
+    {
+     "a": "redes",
+     "ruta": "ud05-vlan/ud05-teoria/#1-para-qué-sirven-las-vlan",
+     "texto": "UD05 · Segmentar la red con VLAN",
+     "texto_val": "UD05 · Segmentar la xarxa amb VLAN",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud04-routers/ud04-teoria/#9-filtrado-de-tráfico-listas-de-control-de-acceso",
+     "texto": "UD04 · Listas de control de acceso en el router",
+     "texto_val": "UD04 · Llistes de control d'accés en el router",
+     "nivel": 1
     }
    ],
    "practicas": [
@@ -2568,6 +2736,20 @@
      "texto": "Práctica 6.7 · Cortafuegos dedicado: OPNsense (opcional)",
      "texto_val": "Práctica 6.7 · Cortafuegos dedicado: OPNsense (opcional)",
      "nivel": 2
+    },
+    {
+     "a": "redes",
+     "ruta": "ud05-vlan/ud05-practicas/#práctica-51--crear-vlan-y-asignar-puertos",
+     "texto": "Práctica 5.1 · Crear VLAN y asignar puertos",
+     "texto_val": "Práctica 5.1 · Crear VLAN y asignar puertos",
+     "nivel": 1
+    },
+    {
+     "a": "redes",
+     "ruta": "ud04-routers/ud04-practicas/#práctica-48--listas-de-control-de-acceso",
+     "texto": "Práctica 4.8 · Listas de control de acceso",
+     "texto_val": "Práctica 4.8 · Listas de control de acceso",
+     "nivel": 1
     },
     {
      "a": "curso-kubernetes",
@@ -3541,10 +3723,10 @@
    "id": "c-balanceo-de-carga",
    "rel": [
     "c-servidores-web-https-y-proxy-inverso",
+    "c-redes-ip-direccionamiento-y-enrutamiento",
     "c-virtualizacion-y-alta-disponibilidad",
     "c-replicacion-de-datos",
-    "c-volumenes-bloques-y-ficheros",
-    "c-postgresql-y-mariadb-en-produccion"
+    "c-volumenes-bloques-y-ficheros"
    ],
    "nombre": "Balanceo de carga",
    "desc": "Repartir las peticiones entre varios servidores para crecer y no caer.",
@@ -3601,10 +3783,10 @@
    "id": "c-ssh-y-acceso-remoto-seguro",
    "rel": [
     "c-registros-logs-y-auditoria",
-    "c-actualizaciones-y-vulnerabilidades",
-    "c-fortificacion-y-control-de-acceso",
     "c-monitorizacion-deteccion-y-respuesta",
-    "c-cortafuegos-y-segmentacion-de-red"
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-actualizaciones-y-vulnerabilidades",
+    "c-fortificacion-y-control-de-acceso"
    ],
    "nombre": "SSH y acceso remoto seguro",
    "desc": "Entrar en un servidor sin contraseñas, con claves, y cerrar la puerta a los intentos de fuerza bruta.",
@@ -3645,6 +3827,13 @@
      "texto": "UD06 · Túneles SSH",
      "texto_val": "UD06 · Túnels SSH",
      "nivel": 3
+    },
+    {
+     "a": "redes",
+     "ruta": "ud03-conmutadores/ud03-teoria/#3-acceder-a-la-configuración",
+     "texto": "UD03 · Consola, Telnet y SSH en conmutadores",
+     "texto_val": "UD03 · Consola, Telnet i SSH en commutadors",
+     "nivel": 1
     },
     {
      "a": "curso-git",
@@ -3696,6 +3885,13 @@
      "texto": "Práctica 6.1 · Túneles SSH",
      "texto_val": "Práctica 6.1 · Túneles SSH",
      "nivel": 3
+    },
+    {
+     "a": "redes",
+     "ruta": "ud03-conmutadores/ud03-practicas/#práctica-32--acceso-por-consola-y-por-ssh",
+     "texto": "Práctica 3.2 · Acceso por consola y por SSH",
+     "texto_val": "Práctica 3.2 · Acceso por consola y por SSH",
+     "nivel": 1
     },
     {
      "a": "curso-git",
