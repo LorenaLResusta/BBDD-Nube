@@ -1,0 +1,143 @@
+{
+  "_nota": "Menús de la cabecera: Cursos de apoyo (un desplegable por curso, con sus unidades) y Píldoras formativas (vacío hasta que haya píldoras).",
+  "apoyo": [
+    {
+      "corto": "Docker",
+      "nombre": "Curso de Docker",
+      "a": "curso-docker",
+      "unidades": [
+        {
+          "t": "1 · Qué es Docker",
+          "ruta": "ud01-que-es-docker/"
+        },
+        {
+          "t": "2 · Trabajar con contenedores",
+          "ruta": "ud02-contenedores/"
+        },
+        {
+          "t": "3 · Imágenes y registros",
+          "ruta": "ud03-imagenes/"
+        },
+        {
+          "t": "4 · Crear imágenes con Dockerfile",
+          "ruta": "ud04-dockerfile/"
+        },
+        {
+          "t": "5 · Datos persistentes",
+          "ruta": "ud05-datos/"
+        },
+        {
+          "t": "6 · Redes",
+          "ruta": "ud06-redes/"
+        },
+        {
+          "t": "7 · Docker Compose",
+          "ruta": "ud07-compose/"
+        },
+        {
+          "t": "8 · Buenas prácticas y seguridad",
+          "ruta": "ud08-buenas-practicas/"
+        },
+        {
+          "t": "9 · Proyecto final",
+          "ruta": "ud09-proyecto/"
+        }
+      ]
+    },
+    {
+      "corto": "Kubernetes",
+      "nombre": "Curso de Kubernetes",
+      "a": "curso-kubernetes",
+      "unidades": [
+        {
+          "t": "1 · Qué es Kubernetes",
+          "ruta": "ud01-que-es-kubernetes/"
+        },
+        {
+          "t": "2 · Pods",
+          "ruta": "ud02-pods/"
+        },
+        {
+          "t": "3 · Deployments",
+          "ruta": "ud03-deployments/"
+        },
+        {
+          "t": "4 · Services",
+          "ruta": "ud04-services/"
+        },
+        {
+          "t": "5 · ConfigMaps y Secrets",
+          "ruta": "ud05-configuracion/"
+        },
+        {
+          "t": "6 · Almacenamiento",
+          "ruta": "ud06-almacenamiento/"
+        },
+        {
+          "t": "7 · Ingress",
+          "ruta": "ud07-ingress/"
+        },
+        {
+          "t": "8 · Salud, recursos y escalado",
+          "ruta": "ud08-salud-recursos/"
+        },
+        {
+          "t": "9 · Helm y buenas prácticas",
+          "ruta": "ud09-helm-buenas-practicas/"
+        },
+        {
+          "t": "10 · Proyecto final",
+          "ruta": "ud10-proyecto/"
+        }
+      ]
+    },
+    {
+      "corto": "Git",
+      "nombre": "Curso de Git",
+      "a": "curso-git",
+      "unidades": [
+        {
+          "t": "1 · Qué es Git",
+          "ruta": "ud01-que-es-git/"
+        },
+        {
+          "t": "2 · Primeros commits",
+          "ruta": "ud02-primeros-commits/"
+        },
+        {
+          "t": "3 · Historia y deshacer",
+          "ruta": "ud03-historia/"
+        },
+        {
+          "t": "4 · Ramas y fusiones",
+          "ruta": "ud04-ramas/"
+        },
+        {
+          "t": "5 · Repositorios remotos",
+          "ruta": "ud05-remotos/"
+        },
+        {
+          "t": "6 · Trabajo en equipo",
+          "ruta": "ud06-equipo/"
+        },
+        {
+          "t": "7 · Reescribir la historia",
+          "ruta": "ud07-reescribir/"
+        },
+        {
+          "t": "8 · Herramientas",
+          "ruta": "ud08-herramientas/"
+        },
+        {
+          "t": "9 · Buenas prácticas y seguridad",
+          "ruta": "ud09-buenas-practicas/"
+        },
+        {
+          "t": "10 · Proyecto final",
+          "ruta": "ud10-proyecto/"
+        }
+      ]
+    }
+  ],
+  "pildoras": []
+}
