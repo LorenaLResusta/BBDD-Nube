@@ -14,7 +14,7 @@
         {"nombre": "Proyecto intermodular 1", "a": ""}
       ]},
       {"curso": 2, "modulos": [
-        {"nombre": "Acceso a datos", "a": ""},
+        {"nombre": "Acceso a datos", "a": "acceso"},
         {"nombre": "Desarrollo de interfaces", "a": ""},
         {"nombre": "Programación multimedia y dispositivos móviles", "a": ""},
         {"nombre": "Programación de servicios y procesos", "a": ""},
