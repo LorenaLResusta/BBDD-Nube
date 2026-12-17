@@ -1,0 +1,25 @@
+{{- /* Lectura rápida para personas y para IA: datos estructurados (JSON-LD), enlace a la versión en texto plano
+     de la página (si la web la genera) y las ayudas visuales comunes (assets/fp/lectura.js). Igual en todas las webs. */ -}}
+{{- $f := partial "fp/datos.html" . -}}
+{{- $desc := or .Description (cond .IsHome site.Copyright .Summary) | plainify | htmlUnescape | strings.TrimSpace | truncate 300 -}}
+{{- $curso := dict "@type" "Course" "name" site.Title "url" site.Home.Permalink "inLanguage" site.Language.Locale -}}
+{{- with $f.yo.nombre }}{{ $curso = merge $curso (dict "name" . "courseCode" $f.yo.corto) }}{{ end -}}
+{{- with $f.yo.curso }}{{ $curso = merge $curso (dict "educationalLevel" (printf "FP grado superior · %s" .)) }}{{ end -}}
+{{- $curso = merge $curso (dict "provider" (dict "@type" "Organization" "name" "Portal FP" "url" ($f.d.portal | default "https://lorenalresusta.github.io/FP/"))) -}}
+{{- $ld := dict "@context" "https://schema.org" -}}
+{{- if .IsHome -}}
+  {{- $ld = merge $ld $curso -}}
+  {{- with $desc }}{{ $ld = merge $ld (dict "description" .) }}{{ end -}}
+{{- else -}}
+  {{- $tipo := cond (in (lower .RelPermalink) "practica") "Práctica" (cond .IsSection "Unidad" "Apuntes") -}}
+  {{- $ld = merge $ld (dict "@type" "LearningResource" "name" .Title "url" .Permalink "inLanguage" site.Language.Locale "learningResourceType" $tipo "isPartOf" $curso) -}}
+  {{- with $desc }}{{ $ld = merge $ld (dict "description" .) }}{{ end -}}
+  {{- with .Lastmod }}{{ if not .IsZero }}{{ $ld = merge $ld (dict "dateModified" (.Format "2006-01-02")) }}{{ end }}{{ end -}}
+{{- end }}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- with .OutputFormats.Get "texto" }}
+<link rel="alternate" type="text/plain" href="{{ .RelPermalink }}" title="Texto plano">
+{{- end }}
+{{- with resources.Get "fp/lectura.js" }}{{ with . | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{- end }}{{ end -}}
