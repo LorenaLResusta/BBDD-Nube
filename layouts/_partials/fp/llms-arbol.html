@@ -1,0 +1,8 @@
+{{- /* Árbol de páginas para llms.txt: título, enlace, versión en texto y descripción. Recibe dict "p" (página) "n" (nivel). */ -}}
+{{- $n := .n -}}
+{{- range .p.Pages.ByWeight -}}
+{{- $txt := "" }}{{ with .OutputFormats.Get "texto" }}{{ $txt = .Permalink }}{{ end -}}
+{{- $d := or .Description "" | plainify | htmlUnescape | strings.TrimSpace | truncate 160 }}
+{{ strings.Repeat (mul $n 2) " " }}- [{{ .LinkTitle }}]({{ .Permalink }}){{ with $txt }} · texto: {{ . }}{{ end }}{{ with $d }}: {{ . }}{{ end }}
+{{- if .IsSection }}{{ partial "fp/llms-arbol.html" (dict "p" . "n" (add $n 1)) }}{{ end -}}
+{{- end -}}

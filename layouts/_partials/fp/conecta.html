@@ -28,10 +28,18 @@
 {{- end -}}
 {{- end -}}
 {{- if $lista -}}
-{{- $urls := dict -}}{{- range $f.d.asignaturas -}}{{- $urls = merge $urls (dict .id .) -}}{{- end -}}
+{{- $urls := dict -}}{{- $col := dict -}}{{- $pal := partial "fp/colores.html" . -}}
+{{- range $as := $f.d.asignaturas -}}{{- $urls = merge $urls (dict $as.id $as) -}}
+  {{- with index $pal (index (split (urls.Parse $as.url).Path "/") 1 | lower) -}}{{- $col = merge $col (dict $as.id (printf "light-dark(%s,%s)" (index . 0) (index . 1))) -}}{{- end -}}
+{{- end -}}
 <section class="fpr-box fpr" aria-labelledby="fpr-t">
   <h2 id="fpr-t">{{ if $prac }}{{ $f.t.enPrac }}{{ else if .IsHome }}{{ $f.t.red }}{{ else }}{{ $f.t.conecta }}{{ end }}</h2>
   <p>{{ if $prac }}{{ $f.t.enPracTxt }}{{ else if .IsHome }}{{ $f.t.redTxt }}{{ else }}{{ $f.t.conectaTxt }}{{ end }}{{ with $f.t.nota }} {{ . }}{{ end }}</p>
+  {{- if and .IsHome (not $prac) }}
+  <details class="fpr-todo">
+  <summary><span class="fpr-todo-n">{{ len $lista }}</span> {{ $f.t.compartidos }}<span aria-hidden="true">{{ range $n := slice 1 2 3 }}<i style="--c:var(--fp{{ $n }})"></i>{{ end }}</span></summary>
+  <div class="fpr-todo-c">
+  {{- end }}
   {{- range $i, $c := $lista }}
   <details{{ if or $prac (and (eq $i 0) (not $.IsHome)) }} open{{ end }}>
     <summary>{{ cond $val ($c.nombre_val | default $c.nombre) $c.nombre }}<span aria-hidden="true">{{ range $n := slice 1 2 3 }}{{ if or (where $c.enlaces "nivel" $n) (where ($c.practicas | default slice) "nivel" $n) }}<i style="--c:var(--fp{{ $n }})"></i>{{ end }}{{ end }}</span></summary>
@@ -50,7 +58,7 @@
           {{- if eq .a $yo }}
           <li class="fpr-aqui">{{ if or (eq $bloque "enlaces") (eq (index (split .ruta "#") 0) $rel) }}{{ $f.t.aqui }}{{ else }}{{ $a.corto }}{{ end }}: <a href="{{ partial "fp/aqui.html" (dict "f" $f "ruta" .ruta) }}">{{ $txt }}</a></li>
           {{- else }}
-          <li><a href="{{ $a.url }}{{ .ruta }}"><strong>{{ $a.corto }}</strong>{{ $txt }}</a></li>
+          <li><a href="{{ $a.url }}{{ .ruta }}"><strong class="fpr-pill" title="{{ $a.nombre }}"{{ with index $col .a }} style="--s:{{ . | safeCSS }}"{{ end }}>{{ $a.corto }}</strong>{{ $txt }}</a></li>
           {{- end }}
           {{- end }}
         </ul>
@@ -59,6 +67,10 @@
     </ol>
     {{- end }}{{ end }}
     {{- partial "fp/relacionados.html" (dict "f" $f "c" $c) }}
+  </details>
+  {{- end }}
+  {{- if and .IsHome (not $prac) }}
+  </div>
   </details>
   {{- end }}
   <p class="fpr-pie"><a href="{{ $f.d.portal }}">{{ $f.t.ver }} →</a></p>

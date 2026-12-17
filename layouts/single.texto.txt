@@ -1,0 +1,9 @@
+{{- /* Versión en texto plano de una página (Markdown original sin el front matter), para leerla sin HTML. */ -}}
+# {{ .Title }}
+URL: {{ .Permalink }}
+{{- with or .Description "" }}
+Resumen: {{ . | plainify | htmlUnescape }}
+{{- end }}
+Asignatura: {{ site.Title }}
+
+{{ .RawContent }}

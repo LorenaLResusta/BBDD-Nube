@@ -198,4 +198,48 @@ a.fpr-dd-t:hover{text-decoration:underline!important}
 html[data-r-theme-variant*="light"]:root .fpc{--fpc:#d97706;--fpc-bg:#fffbeb;--fpc-t:#92400e}
 html[data-r-theme-variant*="light"]:root .fpc-caso{--fpc:#4f46e5;--fpc-bg:#eef2ff;--fpc-t:#3730a3}
 html[data-r-theme-variant*="light"]:root .fpc-et{color:#fff}
+/* ===== Ayudas de lectura (assets/fp/lectura.js): insignias de RA, tabla RA/unidades, tarjetas, índice ===== */
+:root{--ra-1:light-dark(#2563eb,#60a5fa);--ra-2:light-dark(#16a34a,#4ade80);--ra-3:light-dark(#ea580c,#fb923c);--ra-4:light-dark(#9333ea,#c084fc);--ra-5:light-dark(#db2777,#f472b6);
+  --ra-6:light-dark(#0891b2,#22d3ee);--ra-7:light-dark(#a16207,#facc15);--ra-8:light-dark(#4f46e5,#818cf8);--ra-9:light-dark(#dc2626,#f87171);--ra-10:light-dark(#0d9488,#2dd4bf)}
+.fp-ra{display:inline-block;padding:.05rem .5rem;border-radius:999px;border:1.5px solid var(--ra);background:var(--ra);color:light-dark(#fff,#111318);font-size:.72rem;font-weight:800;letter-spacing:.03em;line-height:1.5;white-space:nowrap}
+.fp-ra-s{background:color-mix(in srgb,var(--ra) 10%,transparent);color:var(--ra)}
+.fp-ras{display:inline-flex;flex-wrap:wrap;gap:.3rem}
+/* Tarjetas de unidad: borde del color del RA principal, horas en píldora y sombra al pasar */
+.markdown .fp-card,.markdown .bd-card,.markdown .sad-card{transition:box-shadow .15s,transform .15s,border-color .15s}
+.markdown .fp-card{border-left:5px solid var(--ra)!important}
+.markdown :is(.bd-card,.sad-card):hover{box-shadow:0 6px 18px -8px color-mix(in srgb,var(--ra,var(--fp-a)) 55%,transparent);transform:translateY(-2px);border-color:var(--ra,var(--fp-a))}
+.markdown .fp-horas{align-self:flex-end;padding:.05rem .55rem;border-radius:999px;background:var(--fp-soft);border:1px solid var(--fp-line);color:var(--fp-a);font-size:.72rem;font-weight:700}
+.markdown :is(.bd-card,.sad-card)>.fp-ras{margin-bottom:.1rem}
+/* Tabla «Relación entre unidades y RA»: celdas tintadas con el color de cada RA */
+.markdown table.fp-tra td.fp-p,.markdown table.fp-tra td.fp-s{color:transparent;position:relative}
+.markdown table.fp-tra td.fp-p{background:color-mix(in srgb,var(--ra) 26%,transparent)}
+.markdown table.fp-tra td.fp-s{background:color-mix(in srgb,var(--ra) 9%,transparent)}
+.markdown table.fp-tra td.fp-p::after,.markdown table.fp-tra td.fp-s::after{content:"";position:absolute;inset:0;margin:auto;width:.75rem;height:.75rem;border-radius:50%;border:2px solid var(--ra)}
+.markdown table.fp-tra td.fp-p::after{background:var(--ra)}
+.markdown table.fp-tra tbody tr:hover td{box-shadow:inset 0 1px 0 var(--fp-line),inset 0 -1px 0 var(--fp-line)}
+.fp-m{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;vertical-align:-.08rem;border:2px solid var(--fp-a)}
+.fp-m-p{background:var(--fp-a)}.fp-m-s{background:color-mix(in srgb,var(--fp-a) 12%,transparent)}
+.markdown .fp-tra-lista{display:none;list-style:none;padding:0;margin:1rem 0}
+.markdown .fp-tra-lista li{display:flex;flex-direction:column;gap:.35rem;padding:.6rem .8rem;margin:0 0 .5rem;border:1px solid var(--fp-line);border-radius:10px}
+@media (max-width:40rem){.markdown table.fp-tra{display:none}.markdown .fp-tra-lista{display:block}}
+/* Tablas «Característica | Valor»: etiqueta con fondo tenue; en móvil se apilan */
+.markdown table.fp-kv td:first-child{width:28%;background:var(--fp-soft)}
+@media (max-width:40rem){.markdown table.fp-kv,.markdown table.fp-kv tbody,.markdown table.fp-kv tr,.markdown table.fp-kv td{display:block;width:auto}
+  .markdown table.fp-kv thead{display:none}.markdown table.fp-kv tr{border:1px solid var(--fp-line);border-radius:10px;margin:0 0 .5rem;overflow:hidden}
+  .markdown table.fp-kv td{border:0}.markdown table.fp-kv td:first-child{width:auto;padding-bottom:.2rem}}
+/* Índice lateral: la sección que estás leyendo */
+.book-toc #TableOfContents a{border-left:2px solid transparent;padding-left:.5rem;margin-left:-.5rem;transition:color .15s,border-color .15s}
+.book-toc #TableOfContents a.fp-on{color:var(--fp-a);border-left-color:var(--fp-a);font-weight:700}
+/* Red de FP: código de cada asignatura en píldora con su color */
+.fpr-ruta ul a strong.fpr-pill{display:inline-block;margin:0 0 .15rem;padding:0 .45rem;border-radius:999px;background:color-mix(in srgb,var(--s,var(--fp-a)) 14%,transparent);border:1px solid color-mix(in srgb,var(--s,var(--fp-a)) 45%,transparent);color:var(--s,var(--fp-a));font-size:.72rem;letter-spacing:.02em}
+.fpr-ruta ul a:has(strong.fpr-pill){display:inline-flex;flex-direction:column;align-items:flex-start}
+/* Portada: toda la red plegada en un bloque con el número de conceptos */
+.fpr details.fpr-todo{border:1px solid var(--fp-line,var(--fpl));background:var(--fp-soft,var(--fps))}
+.fpr details.fpr-todo>summary{font-weight:600}
+.fpr details.fpr-todo>summary::before{content:"▸";transition:transform .15s}
+.fpr details.fpr-todo[open]>summary::before{content:"▸";transform:rotate(90deg)}
+.fpr summary span.fpr-todo-n{margin-left:0;display:inline-grid;place-items:center;min-width:1.8rem;height:1.8rem;padding:0 .4rem;border-radius:999px;background:var(--fp-a);color:light-dark(#fff,#111318);font-weight:800}
+.fpr-todo-c{padding:.2rem .6rem .6rem;background:var(--body-background,#fff)}
+.fpr-todo-c details{background:var(--body-background,#fff)}
+.fpr-todo-c details:not([open])>summary::before{content:"+"}
 </style>
