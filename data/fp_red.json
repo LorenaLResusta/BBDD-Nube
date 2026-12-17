@@ -250,6 +250,11 @@
      "propio": false
     },
     {
+     "a": "incidentes",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "devops",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -271,11 +276,6 @@
     },
     {
      "a": "bbdd-nube",
-     "grupo": "Después del ciclo · Especialización",
-     "propio": false
-    },
-    {
-     "a": "incidentes",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
     }
@@ -313,6 +313,11 @@
      "propio": false
     },
     {
+     "a": "incidentes",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "devops",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -334,11 +339,6 @@
     },
     {
      "a": "bbdd-nube",
-     "grupo": "Después del ciclo · Especialización",
-     "propio": false
-    },
-    {
-     "a": "incidentes",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
     }
@@ -376,6 +376,11 @@
      "propio": false
     },
     {
+     "a": "incidentes",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "devops",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -397,11 +402,6 @@
     },
     {
      "a": "bbdd-nube",
-     "grupo": "Después del ciclo · Especialización",
-     "propio": false
-    },
-    {
-     "a": "incidentes",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
     }
@@ -429,6 +429,11 @@
      "propio": true
     },
     {
+     "a": "incidentes",
+     "grupo": "Ciberseguridad en entornos de las tecnologías de la información (RD 479/2020)",
+     "propio": true
+    },
+    {
      "a": "devops",
      "grupo": "Despliegue de productos software en contenedores (RD 144/2026)",
      "propio": true
@@ -451,11 +456,6 @@
     {
      "a": "bbdd-nube",
      "grupo": "Recursos y servicios en la nube (RD 145/2026)",
-     "propio": true
-    },
-    {
-     "a": "incidentes",
-     "grupo": "Ciberseguridad en entornos de las tecnologías de la información (RD 479/2020)",
      "propio": true
     }
    ],
