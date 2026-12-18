@@ -258,6 +258,18 @@
    "ciclos": [
     "especializacion"
    ]
+  },
+  {
+   "id": "pildoras",
+   "corto": "Píldoras formativas",
+   "nombre": "Píldoras formativas",
+   "curso": "Cuando las necesites, en cualquier ciclo",
+   "url": "https://lorenalresusta.github.io/Pildoras/",
+   "nivel": 1,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
   }
  ],
  "ciclos": [
@@ -356,6 +368,11 @@
      "a": "bbdd-nube",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
+    },
+    {
+     "a": "pildoras",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
     }
    ]
   },
@@ -444,6 +461,11 @@
      "a": "bbdd-nube",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
+    },
+    {
+     "a": "pildoras",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
     }
    ]
   },
@@ -527,6 +549,11 @@
      "a": "bbdd-nube",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
+    },
+    {
+     "a": "pildoras",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
     }
    ]
   },
@@ -589,6 +616,11 @@
     {
      "a": "bbdd-nube",
      "grupo": "Recursos y servicios en la nube (RD 145/2026)",
+     "propio": true
+    },
+    {
+     "a": "pildoras",
+     "grupo": "Píldoras formativas: una herramienta o técnica cada vez",
      "propio": true
     }
    ],

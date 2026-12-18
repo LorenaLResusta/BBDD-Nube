@@ -142,5 +142,26 @@
       "desc": "Control de versiones con Git y GitHub"
     }
   ],
-  "pildoras": []
+  "pildoras": [
+    {
+      "nombre": "SSH y claves",
+      "url": "https://lorenalresusta.github.io/Pildoras/ssh-y-claves/",
+      "desc": "Entrar en un servidor sin contraseña y dejarlo bien cerrado"
+    },
+    {
+      "nombre": "YAML y JSON",
+      "url": "https://lorenalresusta.github.io/Pildoras/yaml-y-json/",
+      "desc": "Leer, escribir y validar ficheros de configuración"
+    },
+    {
+      "nombre": "Subnetting IPv4",
+      "url": "https://lorenalresusta.github.io/Pildoras/subnetting-ipv4/",
+      "desc": "Red, broadcast y rango de hosts en 30 segundos"
+    },
+    {
+      "nombre": "Wireshark: leer una captura",
+      "url": "https://lorenalresusta.github.io/Pildoras/wireshark/",
+      "desc": "Capturar tráfico y encontrar el paquete que buscas"
+    }
+  ]
 }
