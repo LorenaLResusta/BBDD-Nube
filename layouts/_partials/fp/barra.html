@@ -23,7 +23,7 @@
           <div class="fpr-niv">{{ if eq (int .curso) 1 }}{{ cond $val "Primer curs" (cond $en "First year" "Primer curso") }}{{ else }}{{ cond $val "Segon curs" (cond $en "Second year" "Segundo curso") }}{{ end }}</div>
           <ul>
             {{- range .modulos }}{{ $a := cond (ne .a "") (index $urls .a) false }}
-            <li>{{ if $a }}<a href="{{ if eq .a $f.yo.id }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ if and $val $a.val }}val/{{ end }}{{ end }}" style="--c:var(--fp{{ $a.nivel }})"{{ if eq .a $f.yo.id }} aria-current="page"{{ end }}><i></i><span>{{ .nombre }}</span><small>{{ $a.corto }}</small></a>{{ else }}<span class="fpr-sin"><i></i><span>{{ .nombre }}</span></span>{{ end }}</li>
+            <li>{{ if $a }}<a href="{{ if eq .a $f.yo.id }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ if and $val $a.val }}val/{{ end }}{{ end }}" style="--c:var(--fp{{ $a.nivel }})"{{ if eq .a $f.yo.id }} aria-current="page"{{ end }}><i></i><span>{{ .nombre }}</span><small>{{ $a.corto }}</small></a>{{ else if .url }}<a class="fpr-sin fpr-sai" href="{{ .url }}" title="Especialidad SAI"><i></i><span>{{ .nombre }}</span><small>SAI</small></a>{{ else }}<span class="fpr-sin"><i></i><span>{{ .nombre }}</span></span>{{ end }}</li>
             {{- end }}
           </ul>
           {{- end }}{{ end }}
@@ -40,7 +40,7 @@
           <a class="fpr-dd-t" href="{{ .gva }}" title="{{ cond $val "Fitxa del curs a la Generalitat Valenciana" (cond $en "Course page at the Generalitat Valenciana" "Ficha del curso en la Generalitat Valenciana") }}">{{ .nombre }} <span aria-hidden="true">↗</span></a>
           <ul>
             {{- range .modulos }}{{ $a := index $urls .a }}
-            <li>{{ if $a }}<a href="{{ if eq .a $f.yo.id }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ end }}" style="--c:var(--fp{{ $a.nivel }})"{{ if eq .a $f.yo.id }} aria-current="page"{{ end }}><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></a>{{ else }}<span class="fpr-sin"><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></span>{{ end }}</li>
+            <li>{{ if $a }}<a href="{{ if eq .a $f.yo.id }}{{ site.Home.RelPermalink }}{{ else }}{{ $a.url }}{{ end }}" style="--c:var(--fp{{ $a.nivel }})"{{ if eq .a $f.yo.id }} aria-current="page"{{ end }}><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></a>{{ else if .url }}<a class="fpr-sin fpr-sai" href="{{ .url }}" title="Especialidad SAI"><i></i><span>{{ .nombre }}</span><small>{{ .cod }} · SAI</small></a>{{ else }}<span class="fpr-sin"><i></i><span>{{ .nombre }}</span><small>{{ .cod }}</small></span>{{ end }}</li>
             {{- end }}
           </ul>
         </div>
