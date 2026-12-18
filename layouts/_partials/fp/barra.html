@@ -63,12 +63,12 @@
       </details>
       {{- end }}
       <details class="fpr-dd fpr-dd-c fpr-dd-apoyo fpr-dd-pil">
-        <summary>{{ cond $val "Píndoles formatives" (cond $en "Learning bites" "Píldoras formativas") }}</summary>
+        <summary{{ if eq $f.yo.id "pildoras" }} class="fpr-on"{{ end }}>{{ cond $val "Píndoles formatives" (cond $en "Learning bites" "Píldoras formativas") }}</summary>
         <div class="fpr-dd-p">
           <span class="fpr-dd-t">{{ cond $val "Píndoles formatives" (cond $en "Learning bites" "Píldoras formativas") }}</span>
           {{- with .pildoras }}
           <ul>
-            {{- range . }}<li><a href="{{ .url }}"><i></i><span>{{ .nombre }}</span>{{ with .desc }}<small>{{ . }}</small>{{ end }}</a></li>{{ end }}
+            {{- range . }}<li><a href="{{ .url }}" style="--c:var(--fp1)"><i></i><span>{{ .nombre }}</span>{{ with .desc }}<small>{{ . }}</small>{{ end }}</a></li>{{ end }}
           </ul>
           {{- else }}
           <p class="fpr-vacio">{{ cond $val "Lliçons breus sobre una sola eina o tècnica. Molt prompte." (cond $en "Short lessons on a single tool or technique. Coming soon." "Lecciones breves sobre una sola herramienta o técnica. Muy pronto.") }}</p>
@@ -89,6 +89,7 @@
 #fpr-top .fpr-dd-apoyo small{max-width:12rem;text-align:right}
 #fpr-top .fpr-dd-apoyo>.fpr-dd-p{left:auto;right:0;width:min(26rem,calc(100vw - 2rem))}
 #fpr-top .fpr-dd-pil{margin-left:.3rem;padding-left:0;border-left:0}
+#fpr-top .fpr-dd-pil>.fpr-dd-p{width:min(32rem,calc(100vw - 2rem))}#fpr-top .fpr-dd-pil small{max-width:none;white-space:normal}
 #fpr-top .fpr-vacio{margin:.2rem 0 0;font-size:.85rem;color:color-mix(in srgb,currentColor 60%,transparent)}
 #fpr-top .fpr-dd-c .fpr-dd-t{font-size:.84rem;line-height:1.3;padding-bottom:.3rem;margin-bottom:.25rem;border-bottom:1px solid var(--fpl)}
 #fpr-top .fpr-dd-c .fpr-dd-t span{color:var(--fp1);font-weight:400}
