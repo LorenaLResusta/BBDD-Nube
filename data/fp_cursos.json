@@ -118,8 +118,7 @@
      "cod": "5163",
      "nombre": "Administración de redes en la nube",
      "horas": "150 h",
-     "a": "",
-     "repo": "Nube-Redes"
+     "a": "redes-nube"
     },
     {
      "cod": "5164",
