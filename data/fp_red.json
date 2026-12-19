@@ -236,6 +236,78 @@
    ]
   },
   {
+   "id": "ia-aa",
+   "corto": "IA y AA",
+   "nombre": "Inteligencia artificial y aprendizaje automático",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/IA-Aprendizaje-Automatico/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "etl",
+   "corto": "ETL",
+   "nombre": "Extracción, transformación y carga de datos desde fuentes múltiples",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/ETL-Datos/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "depuracion",
+   "corto": "Depuración",
+   "nombre": "Depuración, limpieza y clasificación de datos",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Depuracion-Datos/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "modelos-aa",
+   "corto": "Modelos AA",
+   "nombre": "Diseño y evaluación de modelos basados en aprendizaje automático",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Modelos-AA/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "componentes-aa",
+   "corto": "Componentes AA",
+   "nombre": "Desarrollo de componentes software para sistemas de aprendizaje automático",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Componentes-AA/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "analitica",
+   "corto": "Analítica",
+   "nombre": "Explotación de servicios de procesamiento y analítica de datos",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Analitica-Datos/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
    "id": "curso-git",
    "corto": "Curso de Git",
    "nombre": "Git desde cero",
@@ -387,6 +459,41 @@
      "propio": false
     },
     {
+     "a": "ia-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "etl",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "depuracion",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "modelos-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "componentes-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "ia-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "analitica",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "pildoras",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -485,6 +592,41 @@
      "propio": false
     },
     {
+     "a": "ia-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "etl",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "depuracion",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "modelos-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "componentes-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "ia-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "analitica",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "pildoras",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -578,6 +720,41 @@
      "propio": false
     },
     {
+     "a": "ia-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "etl",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "depuracion",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "modelos-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "componentes-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "ia-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "analitica",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "pildoras",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -648,6 +825,41 @@
     {
      "a": "redes-nube",
      "grupo": "Recursos y servicios en la nube (RD 145/2026)",
+     "propio": true
+    },
+    {
+     "a": "ia-aa",
+     "grupo": "Aprendizaje automático: gestión de datos y entrenamiento (RD 183/2026)",
+     "propio": true
+    },
+    {
+     "a": "etl",
+     "grupo": "Aprendizaje automático: gestión de datos y entrenamiento (RD 183/2026)",
+     "propio": true
+    },
+    {
+     "a": "depuracion",
+     "grupo": "Aprendizaje automático: gestión de datos y entrenamiento (RD 183/2026)",
+     "propio": true
+    },
+    {
+     "a": "modelos-aa",
+     "grupo": "Aprendizaje automático: gestión de datos y entrenamiento (RD 183/2026)",
+     "propio": true
+    },
+    {
+     "a": "componentes-aa",
+     "grupo": "Aprendizaje automático: gestión de datos y entrenamiento (RD 183/2026)",
+     "propio": true
+    },
+    {
+     "a": "ia-aa",
+     "grupo": "Aprendizaje automático: instalación, despliegue y explotación (RD 184/2026)",
+     "propio": true
+    },
+    {
+     "a": "analitica",
+     "grupo": "Aprendizaje automático: instalación, despliegue y explotación (RD 184/2026)",
      "propio": true
     },
     {
@@ -812,6 +1024,13 @@
      "texto": "UD03 · Mapeo objeto-relacional con JPA e Hibernate",
      "texto_val": "UD03 · Mapatge objecte-relacional amb JPA i Hibernate",
      "nivel": 2
+    },
+    {
+     "a": "etl",
+     "ruta": "ud02-extraer-sql/ud02-teoria/#4-filtrar-y-transformar-en-el-origen",
+     "texto": "UD02 · Extraer y transformar con SQL",
+     "texto_val": "UD02 · Extraer y transformar con SQL",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -1230,6 +1449,13 @@
      "texto": "Tema 3 · Control de acceso: vistas, roles y perfiles",
      "texto_val": "Tema 3 · Control de acceso: vistas, roles y perfiles",
      "nivel": 2
+    },
+    {
+     "a": "etl",
+     "ruta": "ud03-cargar-sql/ud03-teoria/#6-roles-y-permisos-con-dcl",
+     "texto": "UD03 · Roles y permisos con DCL",
+     "texto_val": "UD03 · Roles y permisos con DCL",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -1754,8 +1980,8 @@
     "c-secretos-y-configuracion",
     "c-servidores-web-https-y-proxy-inverso",
     "c-copias-de-seguridad-y-recuperacion",
-    "c-indices-y-rendimiento",
-    "c-fortificacion-y-control-de-acceso"
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-autenticacion-y-mfa"
    ],
    "nombre": "Docker Compose",
    "desc": "Una aplicación con varios servicios descrita en un fichero y reproducible en cualquier equipo.",
@@ -1817,6 +2043,13 @@
      "texto": "Entorno · PostgreSQL, MongoDB y BaseX con Compose",
      "texto_val": "Entorn · PostgreSQL, MongoDB i BaseX amb Compose",
      "nivel": 2
+    },
+    {
+     "a": "analitica",
+     "ruta": "ud01-plataforma/ud01-teoria/#2-la-plataforma-del-aula",
+     "texto": "UD01 · Una plataforma de IA con Docker Compose",
+     "texto_val": "UD01 · Una plataforma de IA con Docker Compose",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -2220,6 +2453,13 @@
      "ruta": "ud04-backup-actualizaciones/ud04-teoria/#4-el-medio-externo-almacenamiento-de-objetos",
      "texto": "UD04 · Copias en Garage",
      "texto_val": "UD04 · Còpies en Garage",
+     "nivel": 3
+    },
+    {
+     "a": "analitica",
+     "ruta": "ud01-plataforma/ud01-teoria/#4-almacenamiento-con-cuota",
+     "texto": "UD01 · Cubos S3 con cuota por proyecto",
+     "texto_val": "UD01 · Cubos S3 con cuota por proyecto",
      "nivel": 3
     }
    ],
@@ -2761,6 +3001,13 @@
      "ruta": "ud08-monitorizacion/ud08-teoria/#3-métricas-y-alarmas-de-red",
      "texto": "UD08 · Métricas y alarmas de red",
      "texto_val": "UD08 · Métricas y alarmas de red",
+     "nivel": 3
+    },
+    {
+     "a": "analitica",
+     "ruta": "ud06-asistentes/ud06-teoria/#7-monitorización-y-derivación-a-una-persona",
+     "texto": "UD06 · Monitorizar un asistente virtual",
+     "texto_val": "UD06 · Monitorizar un asistente virtual",
      "nivel": 3
     }
    ],
@@ -3401,6 +3648,20 @@
      "texto": "UD01 · Auditoría de protección de datos",
      "texto_val": "UD01 · Auditoria de protecció de dades",
      "nivel": 1
+    },
+    {
+     "a": "ia-aa",
+     "ruta": "ud03-etica-y-ley/ud03-teoria/#2-privacidad-y-protección-de-datos",
+     "texto": "UD03 · Privacidad en los sistemas de IA",
+     "texto_val": "UD03 · Privacidad en los sistemas de IA",
+     "nivel": 3
+    },
+    {
+     "a": "ia-aa",
+     "ruta": "ud03-etica-y-ley/ud03-teoria/#3-el-reglamento-europeo-de-inteligencia-artificial",
+     "texto": "UD03 · Reglamento europeo de IA",
+     "texto_val": "UD03 · Reglamento europeo de IA",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -3620,7 +3881,7 @@
     "c-bases-de-datos-relacionales-y-sql",
     "c-bases-de-datos-nosql",
     "c-autenticacion-y-mfa",
-    "c-indices-y-rendimiento"
+    "c-usuarios-y-privilegios-en-la-base-de-datos"
    ],
    "nombre": "Big data y analítica de datos",
    "desc": "De qué es el big data y para qué sirve a montar un almacén analítico en la nube.",
@@ -3668,6 +3929,27 @@
      "texto": "UD06 · Funciones analíticas en SQL",
      "texto_val": "UD06 · Funcions analítiques en SQL",
      "nivel": 1
+    },
+    {
+     "a": "etl",
+     "ruta": "ud03-cargar-sql/ud03-teoria/#3-oltp-y-olap",
+     "texto": "UD03 · OLTP, OLAP y esquema en estrella",
+     "texto_val": "UD03 · OLTP, OLAP y esquema en estrella",
+     "nivel": 3
+    },
+    {
+     "a": "etl",
+     "ruta": "ud07-masivos-y-automatizacion/ud07-teoria/#7-apache-spark-un-clúster-para-dataframes",
+     "texto": "UD07 · Apache Spark",
+     "texto_val": "UD07 · Apache Spark",
+     "nivel": 3
+    },
+    {
+     "a": "analitica",
+     "ruta": "ud02-automl/",
+     "texto": "UD02 · AutoML con datos estructurados",
+     "texto_val": "UD02 · AutoML con datos estructurados",
+     "nivel": 3
     }
    ],
    "practicas": []
@@ -3902,8 +4184,8 @@
    "rel": [
     "c-bases-de-datos-relacionales-y-sql",
     "c-big-data-y-analitica-de-datos",
-    "c-postgresql-y-mariadb-en-produccion",
     "c-formatos-de-intercambio-xml-y-json",
+    "c-postgresql-y-mariadb-en-produccion",
     "c-replicacion-de-datos"
    ],
    "nombre": "Bases de datos NoSQL",
@@ -3952,6 +4234,20 @@
      "texto": "UD05 · MongoDB desde Java",
      "texto_val": "UD05 · MongoDB des de Java",
      "nivel": 2
+    },
+    {
+     "a": "etl",
+     "ruta": "ud04-nosql/ud04-teoria/#1-qué-base-nosql-para-qué-dato",
+     "texto": "UD04 · Qué base NoSQL para qué dato",
+     "texto_val": "UD04 · Qué base NoSQL para qué dato",
+     "nivel": 3
+    },
+    {
+     "a": "etl",
+     "ruta": "ud04-nosql/ud04-teoria/#8-redis-clave-valor-en-memoria",
+     "texto": "UD04 · Redis",
+     "texto_val": "UD04 · Redis",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -3997,8 +4293,8 @@
    "rel": [
     "c-programar-en-el-servidor",
     "c-seguridad-de-aplicaciones-web",
-    "c-contrasenas-hash-y-sal",
     "c-bases-de-datos-nosql",
+    "c-contrasenas-hash-y-sal",
     "c-autenticacion-y-mfa"
    ],
    "nombre": "Formatos de intercambio: XML y JSON",
@@ -4033,6 +4329,20 @@
      "texto": "UD02 · Una pequeña API que devuelve JSON",
      "texto_val": "UD02 · Una xicoteta API que retorna JSON",
      "nivel": 2
+    },
+    {
+     "a": "etl",
+     "ruta": "ud05-ficheros/ud05-teoria/#4-xml-árboles-con-etiquetas",
+     "texto": "UD05 · XML",
+     "texto_val": "UD05 · XML",
+     "nivel": 3
+    },
+    {
+     "a": "etl",
+     "ruta": "ud05-ficheros/ud05-teoria/#5-json-y-json-lines",
+     "texto": "UD05 · JSON y JSON Lines",
+     "texto_val": "UD05 · JSON y JSON Lines",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -4646,7 +4956,7 @@
     "c-ciberseguridad-amenazas-y-proteccion",
     "c-cortafuegos-y-segmentacion-de-red",
     "c-seguridad-de-aplicaciones-web",
-    "c-registros-logs-y-auditoria"
+    "c-monitorizacion-deteccion-y-respuesta"
    ],
    "nombre": "Autenticación y MFA",
    "desc": "Demostrar quién eres: contraseñas, segundo factor y autenticación centralizada.",
@@ -4721,6 +5031,13 @@
      "ruta": "ud01-repositorios/ud01-teoria/#4-autenticación-y-autorización-de-las-integraciones",
      "texto": "UD01 · Tokens y claves de las integraciones",
      "texto_val": "UD01 · Tokens i claus de les integracions",
+     "nivel": 3
+    },
+    {
+     "a": "analitica",
+     "ruta": "ud01-plataforma/ud01-teoria/#3-usuarios-autenticación-y-proyectos",
+     "texto": "UD01 · Usuarios y proyectos en JupyterHub",
+     "texto_val": "UD01 · Usuarios y proyectos en JupyterHub",
      "nivel": 3
     }
    ],
@@ -4953,6 +5270,13 @@
      "ruta": "ud06-automatizacion/ud06-teoria/#4-flujos-de-mantenimiento-y-despliegue",
      "texto": "UD06 · Flujos de mantenimiento programados",
      "texto_val": "UD06 · Fluxos de manteniment programats",
+     "nivel": 3
+    },
+    {
+     "a": "etl",
+     "ruta": "ud07-masivos-y-automatizacion/ud07-teoria/#8-automatizar-el-flujo-etl",
+     "texto": "UD07 · Automatizar el flujo ETL",
+     "texto_val": "UD07 · Automatizar el flujo ETL",
      "nivel": 3
     }
    ],
@@ -5625,6 +5949,20 @@
      "texto": "UD06 · Pruebas de contrato con JUnit y Testcontainers",
      "texto_val": "UD06 · Proves de contracte amb JUnit i Testcontainers",
      "nivel": 2
+    },
+    {
+     "a": "componentes-aa",
+     "ruta": "ud03-bibliotecas-y-paquetes/ud03-teoria/#6-pytest",
+     "texto": "UD03 · Pruebas con pytest",
+     "texto_val": "UD03 · Pruebas con pytest",
+     "nivel": 3
+    },
+    {
+     "a": "componentes-aa",
+     "ruta": "ud06-documentacion/ud06-teoria/#6-documentar-las-pruebas",
+     "texto": "UD06 · Documentar las pruebas",
+     "texto_val": "UD06 · Documentar las pruebas",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -5889,6 +6227,75 @@
      "nivel": 3
     }
    ]
+  },
+  {
+   "id": "c-inteligencia-artificial-y-aprendizaje-automatico",
+   "rel": [
+    "c-monitorizacion-deteccion-y-respuesta"
+   ],
+   "nombre": "Inteligencia artificial y aprendizaje automático",
+   "desc": "De qué es la IA a entrenar, evaluar y poner en servicio modelos con datos reales.",
+   "nombre_val": "Inteligencia artificial y aprendizaje automático",
+   "desc_val": "De qué es la IA a entrenar, evaluar y poner en servicio modelos con datos reales.",
+   "enlaces": [
+    {
+     "a": "ia-aa",
+     "ruta": "ud04-ia-debil-y-fuerte/ud04-teoria/#4-el-aprendizaje-automático-dentro-de-la-ia",
+     "texto": "UD04 · El aprendizaje automático dentro de la IA",
+     "texto_val": "UD04 · El aprendizaje automático dentro de la IA",
+     "nivel": 3
+    },
+    {
+     "a": "ia-aa",
+     "ruta": "ud05-tipos-de-aprendizaje/ud05-teoria/#3-aprendizaje-supervisado",
+     "texto": "UD05 · Aprendizaje supervisado",
+     "texto_val": "UD05 · Aprendizaje supervisado",
+     "nivel": 3
+    },
+    {
+     "a": "depuracion",
+     "ruta": "ud04-variables-y-particiones/ud04-teoria/#9-particiones-de-entrenamiento-validación-y-test",
+     "texto": "UD04 · Entrenamiento, validación y test",
+     "texto_val": "UD04 · Entrenamiento, validación y test",
+     "nivel": 3
+    },
+    {
+     "a": "modelos-aa",
+     "ruta": "ud04-disenar-modelos/ud04-teoria/#2-árboles-de-decisión-y-bosques-aleatorios",
+     "texto": "UD04 · Árboles y bosques aleatorios",
+     "texto_val": "UD04 · Árboles y bosques aleatorios",
+     "nivel": 3
+    },
+    {
+     "a": "modelos-aa",
+     "ruta": "ud05-evaluar-modelos/ud05-teoria/#3-validación-cruzada",
+     "texto": "UD05 · Validación cruzada",
+     "texto_val": "UD05 · Validación cruzada",
+     "nivel": 3
+    },
+    {
+     "a": "componentes-aa",
+     "ruta": "ud05-redes-neuronales/ud05-teoria/#4-pytorch-tensores-módulos-y-entrenamiento",
+     "texto": "UD05 · Redes neuronales con PyTorch",
+     "texto_val": "UD05 · Redes neuronales con PyTorch",
+     "nivel": 3
+    },
+    {
+     "a": "analitica",
+     "ruta": "ud04-vision/ud04-teoria/#4-redes-convolucionales",
+     "texto": "UD04 · Redes convolucionales",
+     "texto_val": "UD04 · Redes convolucionales",
+     "nivel": 3
+    },
+    {
+     "a": "analitica",
+     "ruta": "ud06-asistentes/",
+     "texto": "UD06 · Asistentes virtuales",
+     "texto_val": "UD06 · Asistentes virtuales",
+     "nivel": 3
+    }
+   ],
+   "practicas": []
   }
  ]
 }
