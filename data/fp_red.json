@@ -224,6 +224,18 @@
    ]
   },
   {
+   "id": "redes-nube",
+   "corto": "Redes nube",
+   "nombre": "Administración de redes en la nube",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Redes-Nube/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
    "id": "curso-git",
    "corto": "Curso de Git",
    "nombre": "Git desde cero",
@@ -370,6 +382,11 @@
      "propio": false
     },
     {
+     "a": "redes-nube",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "pildoras",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -463,6 +480,11 @@
      "propio": false
     },
     {
+     "a": "redes-nube",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "pildoras",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -551,6 +573,11 @@
      "propio": false
     },
     {
+     "a": "redes-nube",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "pildoras",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -615,6 +642,11 @@
     },
     {
      "a": "bbdd-nube",
+     "grupo": "Recursos y servicios en la nube (RD 145/2026)",
+     "propio": true
+    },
+    {
+     "a": "redes-nube",
      "grupo": "Recursos y servicios en la nube (RD 145/2026)",
      "propio": true
     },
@@ -1405,9 +1437,9 @@
    "rel": [
     "c-autenticacion-y-mfa",
     "c-programar-en-el-servidor",
+    "c-cortafuegos-y-segmentacion-de-red",
     "c-contrasenas-hash-y-sal",
-    "c-virtualizacion-y-alta-disponibilidad",
-    "c-pruebas-y-calidad-del-software"
+    "c-monitorizacion-deteccion-y-respuesta"
    ],
    "nombre": "Seguridad de aplicaciones web",
    "desc": "XSS, CSRF e inyección SQL: cómo se atacan y cómo se prueban.",
@@ -1469,6 +1501,13 @@
      "texto": "UD02 · PreparedStatement frente a la inyección SQL",
      "texto_val": "UD02 · PreparedStatement davant la injecció SQL",
      "nivel": 2
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud07-seguridad-perimetral/ud07-teoria/#3-waf-el-cortafuegos-de-aplicaciones-web",
+     "texto": "UD07 · WAF y OWASP CRS",
+     "texto_val": "UD07 · WAF y OWASP CRS",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -1526,6 +1565,13 @@
      "ruta": "ud02-validacion/ud02-practicas/#práctica-25--reto-el-módulo-de-búsqueda",
      "texto": "Práctica 2.5 · Reto: el módulo de búsqueda",
      "texto_val": "Práctica 2.5 · Reto: el módulo de búsqueda",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud07-seguridad-perimetral/ud07-practicas/#práctica-72--un-waf-delante-de-la-web",
+     "texto": "Práctica 7.2 · Un WAF delante de la web",
+     "texto_val": "Práctica 7.2 · Un WAF delante de la web",
      "nivel": 3
     }
    ]
@@ -2589,9 +2635,9 @@
    "rel": [
     "c-fortificacion-y-control-de-acceso",
     "c-registros-logs-y-auditoria",
+    "c-cortafuegos-y-segmentacion-de-red",
     "c-tareas-programadas",
-    "c-copias-de-seguridad-y-recuperacion",
-    "c-cortafuegos-y-segmentacion-de-red"
+    "c-copias-de-seguridad-y-recuperacion"
    ],
    "nombre": "Monitorización, detección y respuesta",
    "desc": "Observar el sistema, detectar lo anormal y actuar.",
@@ -2702,6 +2748,20 @@
      "texto": "UD02 · Monitorización con SNMP",
      "texto_val": "UD02 · Monitoratge amb SNMP",
      "nivel": 1
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud07-seguridad-perimetral/ud07-teoria/#4-ids-e-ips",
+     "texto": "UD07 · IDS e IPS con Suricata",
+     "texto_val": "UD07 · IDS e IPS con Suricata",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud08-monitorizacion/ud08-teoria/#3-métricas-y-alarmas-de-red",
+     "texto": "UD08 · Métricas y alarmas de red",
+     "texto_val": "UD08 · Métricas y alarmas de red",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -2815,11 +2875,11 @@
   {
    "id": "c-redes-ip-direccionamiento-y-enrutamiento",
    "rel": [
-    "c-monitorizacion-deteccion-y-respuesta",
     "c-cortafuegos-y-segmentacion-de-red",
+    "c-monitorizacion-deteccion-y-respuesta",
     "c-fortificacion-y-control-de-acceso",
-    "c-servidores-web-https-y-proxy-inverso",
-    "c-volumenes-bloques-y-ficheros"
+    "c-balanceo-de-carga",
+    "c-servidores-web-https-y-proxy-inverso"
    ],
    "nombre": "Redes IP: direccionamiento y enrutamiento",
    "desc": "Cómo se reparten las direcciones IP y cómo encuentra un paquete su camino: de la LAN del aula a las redes de contenedores.",
@@ -2888,6 +2948,20 @@
      "texto": "UD04 · Redes y almacenamiento en Kubernetes",
      "texto_val": "UD04 · Xarxes i emmagatzematge en Kubernetes",
      "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud01-redes-virtuales/ud01-teoria/#2-la-vpc-y-su-rango-de-direcciones",
+     "texto": "UD01 · La VPC y su plan de direcciones",
+     "texto_val": "UD01 · La VPC y su plan de direcciones",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud06-redes-hibridas/ud06-teoria/#1-enrutamiento-estático-y-dinámico",
+     "texto": "UD06 · OSPF y BGP con la nube",
+     "texto_val": "UD06 · OSPF y BGP con la nube",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -2918,17 +2992,24 @@
      "texto": "Práctica 7.3 · PAT y redirección de puertos",
      "texto_val": "Práctica 7.3 · PAT y redirección de puertos",
      "nivel": 1
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud06-redes-hibridas/ud06-practicas/#práctica-61--laboratorio-de-routers-con-frrouting",
+     "texto": "Práctica 6.1 · Laboratorio de routers con FRRouting",
+     "texto_val": "Práctica 6.1 · Laboratorio de routers con FRRouting",
+     "nivel": 3
     }
    ]
   },
   {
    "id": "c-cortafuegos-y-segmentacion-de-red",
    "rel": [
+    "c-monitorizacion-deteccion-y-respuesta",
     "c-registros-logs-y-auditoria",
     "c-fortificacion-y-control-de-acceso",
-    "c-monitorizacion-deteccion-y-respuesta",
     "c-virtualizacion-y-alta-disponibilidad",
-    "c-autenticacion-y-mfa"
+    "c-ssh-y-acceso-remoto-seguro"
    ],
    "nombre": "Cortafuegos y segmentación de red",
    "desc": "Del cortafuegos perimetral a las políticas de red entre contenedores.",
@@ -2997,6 +3078,20 @@
      "texto": "UD04 · Listas de control de acceso en el router",
      "texto_val": "UD04 · Llistes de control d'accés en el router",
      "nivel": 1
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud01-redes-virtuales/ud01-teoria/#5-filtrar-el-tráfico-grupos-de-seguridad-y-acl-de-red",
+     "texto": "UD01 · Grupos de seguridad y ACL de red",
+     "texto_val": "UD01 · Grupos de seguridad y ACL de red",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud07-seguridad-perimetral/ud07-teoria/#2-insertar-un-cortafuegos-con-el-enrutamiento",
+     "texto": "UD07 · Cortafuegos de inspección en la nube",
+     "texto_val": "UD07 · Cortafuegos de inspección en la nube",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -3041,6 +3136,20 @@
      "texto": "Práctica 4.8 · Listas de control de acceso",
      "texto_val": "Práctica 4.8 · Listas de control de acceso",
      "nivel": 1
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud01-redes-virtuales/ud01-practicas/#práctica-14--reglas-por-función",
+     "texto": "Práctica 1.4 · Reglas por función en la VPC",
+     "texto_val": "Práctica 1.4 · Reglas por función en la VPC",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud07-seguridad-perimetral/ud07-practicas/#práctica-71--cortafuegos-de-inspección-en-el-camino",
+     "texto": "Práctica 7.1 · Cortafuegos de inspección en el camino",
+     "texto_val": "Práctica 7.1 · Cortafuegos de inspección en el camino",
+     "nivel": 3
     },
     {
      "a": "curso-kubernetes",
@@ -3359,8 +3468,8 @@
     "c-replicacion-de-datos",
     "c-servidores-web-https-y-proxy-inverso",
     "c-postgresql-y-mariadb-en-produccion",
-    "c-almacenamiento-de-objetos-s3",
-    "c-fortificacion-y-control-de-acceso"
+    "c-vpn-y-wireguard",
+    "c-almacenamiento-de-objetos-s3"
    ],
    "nombre": "Nube e infraestructura híbrida",
    "desc": "Servicios gestionados y su combinación con la infraestructura propia.",
@@ -3428,6 +3537,20 @@
      "ruta": "ud03-modelos-nube/ud03-teoria/#2-administración-y-gobernanza-de-entornos-híbridos-y-multinube",
      "texto": "UD03 · Gobernanza de entornos híbridos y multinube",
      "texto_val": "UD03 · Governança d'entorns híbrids i multinúvol",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud06-redes-hibridas/",
+     "texto": "UD06 · Redes híbridas: IPsec, BGP y enlaces dedicados",
+     "texto_val": "UD06 · Redes híbridas: IPsec, BGP y enlaces dedicados",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud05-interconexion/",
+     "texto": "UD05 · Interconexión y acceso privado",
+     "texto_val": "UD05 · Interconexión y acceso privado",
      "nivel": 3
     }
    ],
@@ -4185,8 +4308,8 @@
   {
    "id": "c-balanceo-de-carga",
    "rel": [
-    "c-servidores-web-https-y-proxy-inverso",
     "c-redes-ip-direccionamiento-y-enrutamiento",
+    "c-servidores-web-https-y-proxy-inverso",
     "c-virtualizacion-y-alta-disponibilidad",
     "c-replicacion-de-datos",
     "c-volumenes-bloques-y-ficheros"
@@ -4223,6 +4346,20 @@
      "texto": "UD04 · Services y LoadBalancer",
      "texto_val": "UD04 · Services i LoadBalancer",
      "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud04-balanceo-escalado/ud04-teoria/#1-tipos-de-balanceador",
+     "texto": "UD04 · Balanceadores de aplicación y de red",
+     "texto_val": "UD04 · Balanceadores de aplicación y de red",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud04-balanceo-escalado/ud04-teoria/#4-la-caché-perimetral-cdn",
+     "texto": "UD04 · Caché perimetral (CDN)",
+     "texto_val": "UD04 · Caché perimetral (CDN)",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -4239,6 +4376,20 @@
      "texto": "Práctica 4.4 · Services y LoadBalancer con MetalLB",
      "texto_val": "Práctica 4.4 · Services y LoadBalancer con MetalLB",
      "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud04-balanceo-escalado/ud04-practicas/#práctica-41--un-balanceador-con-reglas",
+     "texto": "Práctica 4.1 · Un balanceador con reglas",
+     "texto_val": "Práctica 4.1 · Un balanceador con reglas",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud04-balanceo-escalado/ud04-practicas/#práctica-42--autoescalado-bajo-carga",
+     "texto": "Práctica 4.2 · Autoescalado bajo carga",
+     "texto_val": "Práctica 4.2 · Autoescalado bajo carga",
+     "nivel": 3
     }
    ]
   },
@@ -4249,7 +4400,7 @@
     "c-registros-logs-y-auditoria",
     "c-monitorizacion-deteccion-y-respuesta",
     "c-fortificacion-y-control-de-acceso",
-    "c-contrasenas-hash-y-sal"
+    "c-vpn-y-wireguard"
    ],
    "nombre": "SSH y acceso remoto seguro",
    "desc": "Entrar en un servidor sin contraseñas, con claves, y cerrar la puerta a los intentos de fuerza bruta.",
@@ -4311,6 +4462,13 @@
      "texto": "UD05 · Claves SSH para GitHub",
      "texto_val": "UD05 · Claves SSH para GitHub",
      "nivel": 1
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud03-direccionamiento-nat/ud03-teoria/#4-administrar-sin-abrir-puertos",
+     "texto": "UD03 · Administrar sin abrir puertos",
+     "texto_val": "UD03 · Administrar sin abrir puertos",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -4376,10 +4534,10 @@
    "id": "c-vpn-y-wireguard",
    "rel": [
     "c-ssh-y-acceso-remoto-seguro",
+    "c-nube-e-infraestructura-hibrida",
+    "c-seguridad-de-aplicaciones-web",
     "c-servidores-web-https-y-proxy-inverso",
-    "c-postgresql-y-mariadb-en-produccion",
-    "c-replicacion-de-datos",
-    "c-seguridad-de-aplicaciones-web"
+    "c-redes-ip-direccionamiento-y-enrutamiento"
    ],
    "nombre": "VPN y WireGuard",
    "desc": "Un túnel cifrado que une la oficina, el teletrabajo y la nube como si fueran una sola red.",
@@ -4405,6 +4563,20 @@
      "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-62--vpn-wireguard-entre-la-oficina-y-la-vpc",
      "texto": "UD06 · VPN WireGuard entre la oficina y la VPC",
      "texto_val": "UD06 · VPN WireGuard entre l'oficina i la VPC",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud06-redes-hibridas/ud06-teoria/#2-vpn-de-sitio-a-sitio-con-ipsec",
+     "texto": "UD06 · VPN de sitio a sitio con IPsec",
+     "texto_val": "UD06 · VPN de sitio a sitio con IPsec",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud06-redes-hibridas/ud06-teoria/#3-vpn-de-punto-a-sitio",
+     "texto": "UD06 · VPN de punto a sitio",
+     "texto_val": "UD06 · VPN de punto a sitio",
      "nivel": 3
     }
    ],
@@ -4449,6 +4621,20 @@
      "ruta": "ud06-nube-hibrida/ud06-practicas/#práctica-65--infraestructura-híbrida-verificada",
      "texto": "Práctica 6.5 · Infraestructura híbrida verificada",
      "texto_val": "Práctica 6.5 · Infraestructura híbrida verificada",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud06-redes-hibridas/ud06-practicas/#práctica-62--ipsec-entre-la-oficina-y-la-nube",
+     "texto": "Práctica 6.2 · IPsec entre la oficina y la nube",
+     "texto_val": "Práctica 6.2 · IPsec entre la oficina y la nube",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud06-redes-hibridas/ud06-practicas/#práctica-64--wireguard-para-teletrabajar",
+     "texto": "Práctica 6.4 · WireGuard para teletrabajar",
+     "texto_val": "Práctica 6.4 · WireGuard para teletrabajar",
      "nivel": 3
     }
    ]
@@ -4558,9 +4744,9 @@
   {
    "id": "c-registros-logs-y-auditoria",
    "rel": [
-    "c-fortificacion-y-control-de-acceso",
-    "c-cortafuegos-y-segmentacion-de-red",
     "c-monitorizacion-deteccion-y-respuesta",
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-fortificacion-y-control-de-acceso",
     "c-virtualizacion-y-alta-disponibilidad",
     "c-autenticacion-y-mfa"
    ],
@@ -4624,6 +4810,20 @@
      "texto": "Tema 3 · Auditoría unificada",
      "texto_val": "Tema 3 · Auditoría unificada",
      "nivel": 2
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud08-monitorizacion/ud08-teoria/#1-registros-de-flujo",
+     "texto": "UD08 · Registros de flujo",
+     "texto_val": "UD08 · Registros de flujo",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud08-monitorizacion/ud08-teoria/#4-auditoría-de-cambios-cloudtrail",
+     "texto": "UD08 · Auditoría de cambios con CloudTrail",
+     "texto_val": "UD08 · Auditoría de cambios con CloudTrail",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -4682,6 +4882,13 @@
      "texto": "Práctica 3.4 · Auditoría de notas",
      "texto_val": "Práctica 3.4 · Auditoría de notas",
      "nivel": 2
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud08-monitorizacion/ud08-practicas/#práctica-81--registros-de-flujo-y-athena",
+     "texto": "Práctica 8.1 · Registros de flujo y Athena",
+     "texto_val": "Práctica 8.1 · Registros de flujo y Athena",
+     "nivel": 3
     }
    ]
   },
@@ -5629,6 +5836,13 @@
      "texto": "Entorno · Infraestructura como código con OpenTofu",
      "texto_val": "Entorn · Infraestructura com a codi amb OpenTofu",
      "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud01-redes-virtuales/ud01-teoria/#6-la-red-como-código",
+     "texto": "UD01 · La red como código con OpenTofu",
+     "texto_val": "UD01 · La red como código con OpenTofu",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -5665,6 +5879,13 @@
      "ruta": "ud04-bases-datos/ud04-practicas/#práctica-41--rds-postgresql-con-opentofu",
      "texto": "Práctica 4.1 · RDS PostgreSQL con OpenTofu",
      "texto_val": "Práctica 4.1 · RDS PostgreSQL con OpenTofu",
+     "nivel": 3
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud01-redes-virtuales/ud01-practicas/#práctica-13--la-misma-vpc-con-opentofu",
+     "texto": "Práctica 1.3 · La misma VPC con OpenTofu",
+     "texto_val": "Práctica 1.3 · La misma VPC con OpenTofu",
      "nivel": 3
     }
    ]
