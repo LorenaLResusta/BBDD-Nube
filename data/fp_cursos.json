@@ -176,6 +176,80 @@
    "corto": "IA y big data"
   },
   {
+   "nombre": "Aprendizaje automático: gestión de datos y entrenamiento",
+   "gva": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5869",
+   "ficha": "boe",
+   "modulos": [
+    {
+     "cod": "5144",
+     "nombre": "Inteligencia artificial y aprendizaje automático",
+     "horas": "45 h",
+     "a": "ia-aa"
+    },
+    {
+     "cod": "5104",
+     "nombre": "Extracción, transformación y carga de datos desde fuentes múltiples",
+     "horas": "115 h",
+     "a": "etl"
+    },
+    {
+     "cod": "5109",
+     "nombre": "Depuración, limpieza y clasificación de datos",
+     "horas": "75 h",
+     "a": "depuracion"
+    },
+    {
+     "cod": "5134",
+     "nombre": "Diseño y evaluación de modelos basados en aprendizaje automático",
+     "horas": "75 h",
+     "a": "modelos-aa"
+    },
+    {
+     "cod": "5149",
+     "nombre": "Desarrollo de componentes software para sistemas de aprendizaje automático",
+     "horas": "90 h",
+     "a": "componentes-aa"
+    }
+   ],
+   "corto": "AA: datos"
+  },
+  {
+   "nombre": "Aprendizaje automático: instalación, despliegue y explotación de sistemas",
+   "gva": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5870",
+   "ficha": "boe",
+   "modulos": [
+    {
+     "cod": "5144",
+     "nombre": "Inteligencia artificial y aprendizaje automático",
+     "horas": "45 h",
+     "a": "ia-aa"
+    },
+    {
+     "cod": "5170",
+     "nombre": "Instalación y mantenimiento de sistemas de aprendizaje automático",
+     "horas": "65 h",
+     "a": "",
+     "sai": true,
+     "url": "https://lorenalresusta.github.io/FP/sai.html#5170"
+    },
+    {
+     "cod": "5171",
+     "nombre": "Despliegue de sistemas de aprendizaje automático",
+     "horas": "70 h",
+     "a": "",
+     "sai": true,
+     "url": "https://lorenalresusta.github.io/FP/sai.html#5171"
+    },
+    {
+     "cod": "5172",
+     "nombre": "Explotación de servicios de procesamiento y analítica de datos",
+     "horas": "90 h",
+     "a": "analitica"
+    }
+   ],
+   "corto": "AA: explotación"
+  },
+  {
    "nombre": "Desarrollo de videojuegos y realidad virtual",
    "gva": "https://ceice.gva.es/web/formacion-profesional/publicador-de-cursos-especialitzacio/-/asset_publisher/MRg14dkTb9DQ/content/desarrollo-de-videojuegos-y-realidad-virtual?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId=390408768&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_redirect=https%3A%2F%2Fceice.gva.es%2Fes%2Fweb%2Fformacion-profesional%2Fpublicador-de-cursos-especialitzacio%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_MRg14dkTb9DQ_assetEntryId%3D390408768",
    "modulos": [
