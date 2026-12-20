@@ -308,6 +308,42 @@
    ]
   },
   {
+   "id": "modelos-ia",
+   "corto": "Modelos IA",
+   "nombre": "Modelos de inteligencia artificial",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Modelos-IA/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "sistemas-aa",
+   "corto": "Sistemas AA",
+   "nombre": "Sistemas de aprendizaje automático",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Sistemas-AA/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
+   "id": "programacion-ia",
+   "corto": "Programación IA",
+   "nombre": "Programación de inteligencia artificial",
+   "curso": "Curso de especialización",
+   "url": "https://lorenalresusta.github.io/Programacion-IA/",
+   "nivel": 3,
+   "val": false,
+   "ciclos": [
+    "especializacion"
+   ]
+  },
+  {
    "id": "curso-git",
    "corto": "Curso de Git",
    "nombre": "Git desde cero",
@@ -459,6 +495,21 @@
      "propio": false
     },
     {
+     "a": "modelos-ia",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "sistemas-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "programacion-ia",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "ia-aa",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -592,6 +643,21 @@
      "propio": false
     },
     {
+     "a": "modelos-ia",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "sistemas-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "programacion-ia",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "ia-aa",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -720,6 +786,21 @@
      "propio": false
     },
     {
+     "a": "modelos-ia",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "sistemas-aa",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
+     "a": "programacion-ia",
+     "grupo": "Después del ciclo · Especialización",
+     "propio": false
+    },
+    {
      "a": "ia-aa",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -825,6 +906,21 @@
     {
      "a": "redes-nube",
      "grupo": "Recursos y servicios en la nube (RD 145/2026)",
+     "propio": true
+    },
+    {
+     "a": "modelos-ia",
+     "grupo": "Inteligencia artificial y big data (RD 279/2021)",
+     "propio": true
+    },
+    {
+     "a": "sistemas-aa",
+     "grupo": "Inteligencia artificial y big data (RD 279/2021)",
+     "propio": true
+    },
+    {
+     "a": "programacion-ia",
+     "grupo": "Inteligencia artificial y big data (RD 279/2021)",
      "propio": true
     },
     {
@@ -3662,6 +3758,20 @@
      "texto": "UD03 · Reglamento europeo de IA",
      "texto_val": "UD03 · Reglamento europeo de IA",
      "nivel": 3
+    },
+    {
+     "a": "modelos-ia",
+     "ruta": "ud06-etica-y-ley/ud06-teoria/#2-privacidad-y-rgpd",
+     "texto": "UD06 · Privacidad y RGPD en la IA",
+     "texto_val": "UD06 · Privacidad y RGPD en la IA",
+     "nivel": 3
+    },
+    {
+     "a": "modelos-ia",
+     "ruta": "ud06-etica-y-ley/ud06-teoria/#6-sesgos-de-género-en-ia-y-big-data",
+     "texto": "UD06 · Sesgos de género en IA",
+     "texto_val": "UD06 · Sesgos de género en IA",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -3813,6 +3923,13 @@
      "texto": "UD05 · Interconexión y acceso privado",
      "texto_val": "UD05 · Interconexión y acceso privado",
      "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud07-convergencia/ud07-teoria/#4-la-nube",
+     "texto": "UD07 · IoT y nube en la convergencia",
+     "texto_val": "UD07 · IoT y nube en la convergencia",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -3950,6 +4067,13 @@
      "texto": "UD02 · AutoML con datos estructurados",
      "texto_val": "UD02 · AutoML con datos estructurados",
      "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud04-modelado-visual/ud04-teoria/#2-nodos-y-flujos",
+     "texto": "UD04 · Flujos visuales con KNIME y Orange",
+     "texto_val": "UD04 · Flujos visuales con KNIME y Orange",
+     "nivel": 3
     }
    ],
    "practicas": []
@@ -4022,6 +4146,13 @@
      "ruta": "ud05-ciberseguridad/ud05-teoria/#2-el-esquema-nacional-de-seguridad",
      "texto": "UD05 · Esquema Nacional de Seguridad",
      "texto_val": "UD05 · Esquema Nacional de Seguretat",
+     "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud07-convergencia/ud07-teoria/#7-seguridad-en-la-convergencia",
+     "texto": "UD07 · Seguridad en IoT: MQTT con TLS y ACL",
+     "texto_val": "UD07 · Seguridad en IoT: MQTT con TLS y ACL",
      "nivel": 3
     }
    ],
@@ -4342,6 +4473,20 @@
      "ruta": "ud05-ficheros/ud05-teoria/#5-json-y-json-lines",
      "texto": "UD05 · JSON y JSON Lines",
      "texto_val": "UD05 · JSON y JSON Lines",
+     "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud02-marcado/ud02-teoria/#4-xpath-y-esquemas-xsd",
+     "texto": "UD02 · XPath y esquemas XSD",
+     "texto_val": "UD02 · XPath y esquemas XSD",
+     "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud02-marcado/ud02-teoria/#5-json-y-json-schema",
+     "texto": "UD02 · JSON Schema y YAML",
+     "texto_val": "UD02 · JSON Schema y YAML",
      "nivel": 3
     }
    ],
@@ -5064,8 +5209,8 @@
     "c-monitorizacion-deteccion-y-respuesta",
     "c-cortafuegos-y-segmentacion-de-red",
     "c-fortificacion-y-control-de-acceso",
-    "c-virtualizacion-y-alta-disponibilidad",
-    "c-autenticacion-y-mfa"
+    "c-imagenes-de-contenedor-y-kubernetes",
+    "c-virtualizacion-y-alta-disponibilidad"
    ],
    "nombre": "Registros (logs) y auditoría",
    "desc": "Qué ha pasado, cuándo y quién: leer, centralizar y conservar los registros.",
@@ -5140,6 +5285,13 @@
      "ruta": "ud08-monitorizacion/ud08-teoria/#4-auditoría-de-cambios-cloudtrail",
      "texto": "UD08 · Auditoría de cambios con CloudTrail",
      "texto_val": "UD08 · Auditoría de cambios con CloudTrail",
+     "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud06-aplicacion/ud06-teoria/#6-registro-y-monitorización",
+     "texto": "UD06 · Registrar las predicciones de un modelo",
+     "texto_val": "UD06 · Registrar las predicciones de un modelo",
      "nivel": 3
     }
    ],
@@ -5345,8 +5497,8 @@
     "c-actualizaciones-y-vulnerabilidades",
     "c-secretos-y-configuracion",
     "c-fortificacion-y-control-de-acceso",
-    "c-monitorizacion-deteccion-y-respuesta",
-    "c-virtualizacion-y-alta-disponibilidad"
+    "c-registros-logs-y-auditoria",
+    "c-monitorizacion-deteccion-y-respuesta"
    ],
    "nombre": "Imágenes de contenedor y Kubernetes",
    "desc": "Empaquetar una aplicación en una imagen y dejar que un orquestador la mantenga viva.",
@@ -5435,6 +5587,13 @@
      "ruta": "ud04-artefactos/ud04-teoria/#3-saber-qué-hay-dentro-y-quién-lo-hizo",
      "texto": "UD04 · SBOM, firma y procedencia",
      "texto_val": "UD04 · SBOM, signatura i procedència",
+     "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud06-aplicacion/ud06-teoria/#5-el-contenedor",
+     "texto": "UD06 · Un modelo ONNX en un contenedor",
+     "texto_val": "UD06 · Un modelo ONNX en un contenedor",
      "nivel": 3
     }
    ],
@@ -5601,6 +5760,13 @@
      "texto": "UD02 · Credenciales de la base de datos fuera del código",
      "texto_val": "UD02 · Credencials de la base de dades fora del codi",
      "nivel": 2
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud03-plataformas/ud03-teoria/#6-claves-y-secretos",
+     "texto": "UD03 · Claves de API fuera del código",
+     "texto_val": "UD03 · Claves de API fuera del código",
+     "nivel": 3
     }
    ],
    "practicas": [
@@ -5907,8 +6073,8 @@
     "c-seguridad-de-aplicaciones-web",
     "c-actualizaciones-y-vulnerabilidades",
     "c-integracion-y-entrega-continuas-ci-cd",
-    "c-fortificacion-y-control-de-acceso",
-    "c-virtualizacion-y-alta-disponibilidad"
+    "c-imagenes-de-contenedor-y-kubernetes",
+    "c-fortificacion-y-control-de-acceso"
    ],
    "nombre": "Pruebas y calidad del software",
    "desc": "Pruebas automáticas, análisis estático y criterios de calidad que deciden si un cambio puede entrar.",
@@ -5962,6 +6128,13 @@
      "ruta": "ud06-documentacion/ud06-teoria/#6-documentar-las-pruebas",
      "texto": "UD06 · Documentar las pruebas",
      "texto_val": "UD06 · Documentar las pruebas",
+     "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud06-aplicacion/ud06-teoria/#4-pruebas-automáticas",
+     "texto": "UD06 · Pruebas de un servicio de IA con pytest",
+     "texto_val": "UD06 · Pruebas de un servicio de IA con pytest",
      "nivel": 3
     }
    ],
@@ -6231,7 +6404,11 @@
   {
    "id": "c-inteligencia-artificial-y-aprendizaje-automatico",
    "rel": [
-    "c-monitorizacion-deteccion-y-respuesta"
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-secretos-y-configuracion",
+    "c-riesgos-marco-legal-y-proteccion-de-datos",
+    "c-big-data-y-analitica-de-datos",
+    "c-pruebas-y-calidad-del-software"
    ],
    "nombre": "Inteligencia artificial y aprendizaje automático",
    "desc": "De qué es la IA a entrenar, evaluar y poner en servicio modelos con datos reales.",
@@ -6292,6 +6469,55 @@
      "ruta": "ud06-asistentes/",
      "texto": "UD06 · Asistentes virtuales",
      "texto_val": "UD06 · Asistentes virtuales",
+     "nivel": 3
+    },
+    {
+     "a": "modelos-ia",
+     "ruta": "ud02-resolver-problemas/ud02-teoria/#6-sistemas-basados-en-reglas",
+     "texto": "UD02 · IA sin aprendizaje: reglas",
+     "texto_val": "UD02 · IA sin aprendizaje: reglas",
+     "nivel": 3
+    },
+    {
+     "a": "modelos-ia",
+     "ruta": "ud03-lenguaje-natural/ud03-teoria/#4-técnicas-reglas-estadística-y-redes-neuronales",
+     "texto": "UD03 · Técnicas de lenguaje natural",
+     "texto_val": "UD03 · Técnicas de lenguaje natural",
+     "nivel": 3
+    },
+    {
+     "a": "sistemas-aa",
+     "ruta": "ud03-supervisado/ud03-teoria/#2-seleccionar-los-datos-entrenamiento-validación-y-test",
+     "texto": "UD03 · Entrenamiento, validación y test",
+     "texto_val": "UD03 · Entrenamiento, validación y test",
+     "nivel": 3
+    },
+    {
+     "a": "sistemas-aa",
+     "ruta": "ud04-no-supervisado/ud04-teoria/#2-k-medias-zonas-de-reparto",
+     "texto": "UD04 · Agrupamiento con k-medias",
+     "texto_val": "UD04 · Agrupamiento con k-medias",
+     "nivel": 3
+    },
+    {
+     "a": "sistemas-aa",
+     "ruta": "ud05-redes-neuronales/ud05-teoria/#2-cómo-aprende-una-red-neuronal",
+     "texto": "UD05 · Cómo aprende una red neuronal",
+     "texto_val": "UD05 · Cómo aprende una red neuronal",
+     "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud05-redes-keras/ud05-teoria/#2-el-modelo-secuencial",
+     "texto": "UD05 · Redes neuronales con Keras",
+     "texto_val": "UD05 · Redes neuronales con Keras",
+     "nivel": 3
+    },
+    {
+     "a": "programacion-ia",
+     "ruta": "ud03-plataformas/ud03-teoria/#4-modelos-abiertos-y-modelos-locales",
+     "texto": "UD03 · Modelos de lenguaje locales con Ollama",
+     "texto_val": "UD03 · Modelos de lenguaje locales con Ollama",
      "nivel": 3
     }
    ],

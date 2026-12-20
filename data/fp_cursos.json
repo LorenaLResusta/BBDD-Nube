@@ -139,22 +139,19 @@
      "cod": "5071",
      "nombre": "Modelos de inteligencia artificial",
      "horas": "90 h",
-     "a": "",
-     "repo": "IA-Modelos"
+     "a": "modelos-ia"
     },
     {
      "cod": "5072",
      "nombre": "Sistemas de aprendizaje automático",
      "horas": "90 h",
-     "a": "",
-     "repo": "IA-Sistemas-Aprendizaje"
+     "a": "sistemas-aa"
     },
     {
      "cod": "5073",
      "nombre": "Programación de inteligencia artificial",
      "horas": "210 h",
-     "a": "",
-     "repo": "IA-Programacion"
+     "a": "programacion-ia"
     },
     {
      "cod": "5074",
