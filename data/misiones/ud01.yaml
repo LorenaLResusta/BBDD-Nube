@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué almacenamiento usarías para fotos que se sirven por la web?"
+  o: ["De objetos", "De bloques", "Cinta", "Memoria RAM"]
+  e: "Barato, enorme y accesible por HTTP."
+  ref: "1-cuatro-formas-de-guardar-datos"
+- q: "¿Qué diferencia hay entre durabilidad y disponibilidad?"
+  o: ["Durabilidad es no perder el dato y disponibilidad, poder leerlo ahora", "Son lo mismo", "Disponibilidad es más importante siempre", "Durabilidad es la velocidad"]
+  e: "Un dato puede estar a salvo y no estar accesible durante una hora."
+  ref: "3-durabilidad-y-disponibilidad"
+- q: "«Lo quiero rápido». ¿Cómo lo conviertes en requisito?"
+  o: ["«Menos de 50 ms en el 95 % de las lecturas»", "«Muy rápido»", "«Lo más rápido posible»", "«Como Google»"]
+  e: "Un requisito se puede medir."
+  ref: "2-requisitos-de-lo-quiero-rápido-a-números"
+- q: "¿Qué mide IOPS?"
+  o: ["Operaciones de lectura o escritura por segundo", "Megabytes totales", "Precio por hora", "Usuarios conectados"]
+  e: "El caudal, en MB/s, importa más con ficheros grandes."
+  ref: "2-requisitos-de-lo-quiero-rápido-a-números"
+- q: "Tus usuarios están en Alicante. ¿Qué región reduce la latencia?"
+  o: ["Una europea cercana", "Una de Estados Unidos", "Una de Asia", "Da igual"]
+  e: "También facilita cumplir la normativa europea."
+  ref: "4-la-región-latencia-servicios-y-residencia-de-los-datos"
+- q: "Guardar cuesta poco, pero la factura sube. ¿Qué más se cobra?"
+  o: ["Peticiones, recuperación y salida de datos", "El nombre del bucket", "El color", "Las carpetas"]
+  e: "Revisa las tres antes de elegir la clase."
+  ref: "5-cómo-cobra-el-almacenamiento-en-la-nube"
+- q: "¿Qué es lo primero para decidir?"
+  o: ["Saber cómo se usarán los datos", "Mirar el precio más bajo", "Elegir la marca", "Copiar a otra empresa"]
+  e: "Cuántos, cada cuánto, desde dónde y durante cuánto tiempo."
+  ref: "6-un-método-para-decidir"
+parejas:
+- ["Bloques", "Disco para una máquina"]
+- ["Ficheros", "Carpeta compartida"]
+- ["Objetos", "Ficheros por HTTP"]
+- ["Base de datos", "Datos con estructura y consultas"]
+- ["Zonal", "Vive en una sola zona"]
+- ["Regional", "Se reparte entre varias zonas"]
+caza:
+  titulo: "Propuesta de almacenamiento con tres errores"
+  lineas:
+  - ["Taquilla en línea"]
+  - ["Carteles (2 GB, muy vistos): S3 con una CDN delante"]
+  - ["Ventas: base de datos gestionada con réplica en otra zona"]
+  - ["Disco de la base de datos: almacenamiento de objetos", "Un motor de base de datos necesita bloques, como EBS."]
+  - ["Plantillas que leen dos servidores a la vez: carpeta compartida (EFS)"]
+  - ["Registros de hace tres años, sin leer: clase de archivo"]
+  - ["Región: la más barata, aunque esté fuera de la UE", "Hay datos personales y más latencia. Se elige una región europea."]
+  - ["Copias: no hacen falta, la durabilidad es de once nueves", "Eso protege de un disco roto, no de un borrado por error."]

@@ -13,5 +13,6 @@ Los datos no nacen en la nube: llegan desde la oficina, desde otros proveedores,
 |---|---|
 | [Teoría](/ud05-transferencia-sincronizacion/ud05-teoria/) | Opciones de transferencia, costes, conexiones seguras y eficientes, transferencias físicas, sincronización uni- y bidireccional, importación y exportación de bases de datos, integridad y monitorización (4 h) |
 | [Prácticas](/ud05-transferencia-sincronizacion/ud05-practicas/) | Subidas verificables con la CLI, rclone desatendido, migración de la base de datos de la oficina, disco para transferencia física, SFTP gestionado y la tarea del proyecto (8 h) |
+| [Juego](/ud05-transferencia-sincronizacion/ud05-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 12 horas (4 h de teoría y 8 h de prácticas).

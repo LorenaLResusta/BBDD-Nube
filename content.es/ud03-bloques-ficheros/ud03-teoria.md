@@ -301,6 +301,9 @@ flowchart LR
   explain: "EBS no conoce el contenido del sistema de ficheros; hay que medirlo desde el sistema operativo."
 {{< /quiz >}}
 
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-bloques-ficheros/ud03-juego/): quiz, parejas y caza de errores.
+
 ## Referencias
 
 - Amazon EBS User Guide — <https://docs.aws.amazon.com/ebs/latest/userguide/>

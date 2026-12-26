@@ -1,0 +1,51 @@
+quiz:
+- q: "¿Qué hace por ti una base de datos gestionada?"
+  o: ["Instalación, parches y copias", "Diseñar las tablas", "Escribir consultas", "Decidir los permisos"]
+  e: "El modelo de datos y los accesos siguen siendo tuyos."
+  ref: "1-tres-formas-de-tener-una-base-de-datos-en-la-nube"
+- q: "¿Para qué sirve una réplica de lectura?"
+  o: ["Para repartir las consultas", "Para escribir más rápido", "Para no hacer copias", "Para cifrar"]
+  e: "Multi-AZ sirve para la disponibilidad."
+  ref: "3-región-y-replicación-ce-ra4a"
+- q: "¿Qué permite la recuperación a un momento dado?"
+  o: ["Volver a un segundo concreto, en una instancia nueva", "Deshacer una sola fila", "Viajar a otra región", "Recuperar la clave"]
+  e: "La instancia original no se toca."
+  ref: "7-copias-de-seguridad-y-recuperación-ce-ra4e"
+- q: "¿Dónde guardas la contraseña de la base de datos?"
+  o: ["En Secrets Manager, con rotación", "En el código", "En una etiqueta", "En el nombre"]
+  e: "También se puede entrar con IAM, sin contraseña."
+  ref: "5-acceso-seguridad-monitorización-y-auditoría-ce-ra4c"
+- q: "Una consulta tarda. ¿Qué haces primero?"
+  o: ["Mirar su plan con `EXPLAIN (ANALYZE, BUFFERS)`", "Comprar una instancia mayor", "Reiniciar", "Borrar datos"]
+  e: "Muchas veces basta un índice."
+  ref: "9-optimizaciones-sencillas-ce-ra4g"
+- q: "En DynamoDB, ¿qué hace una mala clave de partición?"
+  o: ["Concentra las peticiones en un solo sitio", "Nada", "Aumenta el cifrado", "Crea réplicas"]
+  e: "Elige una con muchos valores y uso repartido."
+  ref: "10-dynamodb-nosql-serverless"
+- q: "¿En qué subred va la base de datos?"
+  o: ["En una privada", "En una pública", "En la del balanceador", "En cualquiera"]
+  e: "Marca «sin acceso público» al crearla."
+  ref: "5-acceso-seguridad-monitorización-y-auditoría-ce-ra4c"
+parejas:
+- ["Multi-AZ", "Copia lista para tomar el relevo"]
+- ["Réplica de lectura", "Atiende consultas"]
+- ["Grupo de parámetros", "Configuración del motor"]
+- ["Performance Insights", "Qué consultas cargan el servidor"]
+- ["TTL de DynamoDB", "Borra solo lo caducado"]
+- ["GSI", "Otra forma de buscar en DynamoDB"]
+caza:
+  titulo: "Creación de una base de datos con tres errores"
+  lineas:
+  - ["aws rds create-db-instance \\"]
+  - ["  --db-instance-identifier taquilla \\"]
+  - ["  --engine postgres \\"]
+  - ["  --db-instance-class db.t4g.small \\"]
+  - ["  --allocated-storage 50 \\"]
+  - ["  --storage-encrypted \\"]
+  - ["  --multi-az \\"]
+  - ["  --backup-retention-period 0 \\", "Desactiva las copias automáticas. Pon 7 días o más."]
+  - ["  --publicly-accessible \\", "La deja con IP pública. Se usa --no-publicly-accessible."]
+  - ["  --deletion-protection \\"]
+  - ["  --master-username admin_taquilla \\"]
+  - ["  --master-user-password Taquilla2026", "Queda en el historial. Se usa --manage-master-user-password."]

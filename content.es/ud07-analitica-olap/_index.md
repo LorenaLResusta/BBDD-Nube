@@ -13,5 +13,6 @@ La dirección de TaquillaAlacant quiere saber qué eventos venden más, por qué
 |---|---|
 | [Teoría](/ud07-analitica-olap/ud07-teoria/) | OLTP y OLAP, data lake y almacén de datos, Parquet e Iceberg, Glue, Athena y Redshift, cifrado y permisos, particionado y compactación, supervisión de ETL, copias y rendimiento (4 h) |
 | [Prácticas](/ud07-analitica-olap/ud07-practicas/) | Lago local con DuckDB, lago en S3 con Glue y Athena, ETL supervisada, Iceberg con retención y compactación, Redshift y la **práctica final** del módulo (10 h) |
+| [Juego](/ud07-analitica-olap/ud07-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 14 horas (4 h de teoría y 10 h de prácticas).

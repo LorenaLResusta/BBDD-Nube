@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué diferencia hay entre migrar y sincronizar?"
+  o: ["Migrar es una vez y sincronizar es continuo", "Ninguna", "Sincronizar borra el origen", "Migrar es más rápido"]
+  e: "Piensa si el origen seguirá cambiando."
+  ref: "1-cuatro-situaciones-distintas"
+- q: "¿Qué hace una carga multiparte?"
+  o: ["Sube un fichero grande en trozos", "Sube muchos ficheros a la vez", "Comprime", "Cifra"]
+  e: "Si falla un trozo, solo se repite ese."
+  ref: "4-conexiones-seguras-y-eficientes-ce-ra5c"
+- q: "¿Qué servicio copia carpetas NFS a S3 con verificación?"
+  o: ["DataSync", "Route 53", "Athena", "CloudTrail"]
+  e: "Comprueba que lo copiado es igual."
+  ref: "2-el-catálogo-ce-ra5a"
+- q: "¿Cuánto tarda en subir 1 TB a 100 Mbps, más o menos?"
+  o: ["Un día", "Una hora", "Diez minutos", "Un mes"]
+  e: "8 millones de Mb entre 100 son 80.000 segundos."
+  ref: "5-transferencias-fuera-de-línea-ce-ra5d"
+- q: "¿Qué compruebas después de copiar?"
+  o: ["Número de ficheros, tamaño y suma de comprobación", "El color", "La hora", "Nada"]
+  e: "«Sin errores» no es lo mismo que «completo»."
+  ref: "6-visibilidad-acceso-monitorización-y-auditoría-ce-ra5e-ra5h"
+- q: "¿Qué riesgo tiene la opción `--delete` al sincronizar?"
+  o: ["Borra en el destino lo que falta en el origen", "Borra el origen", "Duplica", "Ninguno"]
+  e: "Prueba antes con `--dryrun`."
+  ref: "7-sincronización-ce-ra5f"
+- q: "¿Qué formato de `pg_dump` permite restaurar en paralelo?"
+  o: ["El de directorio (`-Fd`)", "El de texto", "El CSV", "Ninguno"]
+  e: "`pg_restore -j 4` usa cuatro procesos."
+  ref: "8-importar-y-exportar-bases-de-datos-ce-ra5g"
+parejas:
+- ["DMS", "Migra bases de datos con cambios en curso"]
+- ["Snowball", "Envío físico de datos"]
+- ["Transfer Family", "SFTP sobre S3"]
+- ["`--dryrun`", "Simula sin copiar"]
+- ["Salida de datos", "Lo que más se cobra"]
+- ["CDC", "Captura solo los cambios"]
+caza:
+  titulo: "Plan de migración con tres errores"
+  lineas:
+  - ["1. Inventario: 800 GB en 200.000 ficheros."]
+  - ["2. Cálculo: con 100 Mbps, unas 18 horas en condiciones ideales."]
+  - ["3. Prueba con una carpeta pequeña."]
+  - ["4. Copia con aws s3 sync por FTP sin cifrar.", "aws s3 sync usa HTTPS y FTP no cifra. Los datos viajan siempre cifrados."]
+  - ["5. Comprobar número, tamaño y sumas."]
+  - ["6. Segunda sincronización con lo que ha cambiado."]
+  - ["7. Cambiar la aplicación al nuevo origen un viernes a las 20:00.", "Si falla, no habrá nadie. Se hace con poco uso y con el equipo disponible."]
+  - ["8. Borrar el origen esa misma noche.", "Se conserva unas semanas, hasta estar seguros."]

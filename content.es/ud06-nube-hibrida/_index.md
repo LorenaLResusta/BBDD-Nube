@@ -13,6 +13,7 @@ TaquillaAlacant no va a cerrar su oficina: la taquilla física seguirá vendiend
 |---|---|
 | [Teoría](/ud06-nube-hibrida/ud06-teoria/) | Arquitecturas híbridas, documentación de referencia y verificación, SSH, VPN, conexiones dedicadas, pasarelas de almacenamiento, replicación de bases de datos, seguridad y monitorización de extremo a extremo (4 h) |
 | [Prácticas](/ud06-nube-hibrida/ud06-practicas/) | Túneles SSH, VPN WireGuard oficina–VPC, replicación lógica de PostgreSQL, almacenamiento S3 local con Garage y la tarea del proyecto (8 h) |
+| [Juego](/ud06-nube-hibrida/ud06-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 12 horas (4 h de teoría y 8 h de prácticas).
 

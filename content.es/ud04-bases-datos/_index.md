@@ -13,6 +13,7 @@ Las ventas de TaquillaAlacant no pueden perderse ni pararse un viernes por la no
 |---|---|
 | [Teoría](/ud04-bases-datos/ud04-teoria/) | Modelos de servicio, motores, Multi-AZ y réplicas, cifrado, red y usuarios, auditoría, ciclo de vida, copias y PITR, rendimiento, optimización y DynamoDB (8 h) |
 | [Prácticas](/ud04-bases-datos/ud04-practicas/) | RDS PostgreSQL con OpenTofu, usuarios y TLS, copias y PITR, réplicas y Multi-AZ, rendimiento y optimización, DynamoDB, Aurora y la tarea del proyecto (16 h) |
+| [Juego](/ud04-bases-datos/ud04-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 24 horas (8 h de teoría y 16 h de prácticas).
 

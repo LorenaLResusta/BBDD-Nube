@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué diferencia hay entre OLTP y OLAP?"
+  o: ["OLTP registra operaciones y OLAP analiza muchos datos", "Son lo mismo", "OLAP es más antiguo", "OLTP no usa SQL"]
+  e: "Vender una entrada es OLTP. Ventas por mes en cinco años es OLAP."
+  ref: "1-oltp-frente-a-olap"
+- q: "¿Por qué no se lanzan informes pesados en la base de producción?"
+  o: ["Frenan a quien está comprando", "Porque está prohibido", "Porque no sabe sumar", "Porque es más caro"]
+  e: "Se usa una réplica o un almacén aparte."
+  ref: "1-oltp-frente-a-olap"
+- q: "¿Cómo cobra Athena?"
+  o: ["Por los datos que lee cada consulta", "Por hora", "Por usuario", "Por tabla"]
+  e: "Leer menos columnas y particiones cuesta menos."
+  ref: "3-los-servicios-analíticos"
+- q: "¿Qué hace un *crawler* de Glue?"
+  o: ["Descubre el esquema y lo anota en el catálogo", "Copia webs", "Borra duplicados", "Dibuja gráficos"]
+  e: "El catálogo dice qué tablas hay y dónde están."
+  ref: "3-los-servicios-analíticos"
+- q: "Hay 100.000 ficheros de 10 KB. ¿Qué haces?"
+  o: ["Compactarlos en ficheros de 128 MB o más", "Crear más", "Pasarlos a CSV", "Nada"]
+  e: "Abrir cada fichero cuesta más que leerlo."
+  ref: "7-retención-particionado-y-compactación-ce-ra7d"
+- q: "¿Qué partición es una mala idea?"
+  o: ["Por identificador de cliente", "Por año y mes", "Por país", "Por fecha"]
+  e: "Crearía miles de particiones diminutas."
+  ref: "7-retención-particionado-y-compactación-ce-ra7d"
+- q: "Una ETL termina bien, pero carga 0 filas. ¿Qué falta?"
+  o: ["Una comprobación de los datos cargados", "Más memoria", "Otra región", "Nada"]
+  e: "«Sin error» no significa «correcto»."
+  ref: "8-supervisar-la-etl-ce-ra7e"
+parejas:
+- ["Parquet", "Formato por columnas"]
+- ["Iceberg", "Tablas con historial sobre ficheros"]
+- ["Redshift", "Almacén de datos"]
+- ["Glue", "ETL y catálogo"]
+- ["Partición", "Carpeta que evita leer de más"]
+- ["Lake Formation", "Permisos por tabla y columna"]
+caza:
+  titulo: "Consulta en Athena con tres errores"
+  lineas:
+  - ["-- ventas particionada por anio y mes, en Parquet"]
+  - ["SELECT *", "Lee todas las columnas y se paga por ello. Pide solo las que necesitas."]
+  - ["FROM ventas"]
+  - ["WHERE year(fecha) = 2026", "No usa la partición y lee todo. Es anio = 2026."]
+  - ["  AND mes = 5"]
+  - ["  AND estado = 'pagada'"]
+  - ["ORDER BY fecha DESC"]
+  - ["LIMIT 10;  -- así solo se pagan 10 filas", "LIMIT no reduce lo que se lee: aquí se ordena todo antes de cortar."]

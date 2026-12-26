@@ -1,0 +1,165 @@
+{{- /* Estilos y lógica de las misiones y del medallero. Recibe la página; solo se pinta una vez. */ -}}
+{{- if not (.Store.Get "fpMision") -}}{{- .Store.Set "fpMision" true -}}
+<style>
+.fpj{--ok:var(--color-accent-tip);--ko:var(--color-accent-caution);margin:1.25rem 0;padding:1.1rem;border:1px solid var(--fp-line);border-top:4px solid var(--fp-a);border-radius:10px;background:var(--fp-bg)}
+.fpj button{font:inherit;color:inherit;cursor:pointer;text-align:left;background:var(--fp-bg);border:1px solid var(--fp-line);border-radius:8px;padding:.65rem .85rem}
+.fpj button:hover:not(:disabled){border-color:var(--fp-a)}.fpj button:disabled{cursor:default}
+.fpj :focus-visible{outline:3px solid var(--fp-a);outline-offset:2px}
+.fpj p{margin:.5rem 0}.fpj .fpj-t{font-weight:700;font-size:1.1rem;margin-top:0}
+.fpj-menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.7rem}
+.fpj-menu button{display:flex;flex-direction:column;gap:.25rem;background:var(--fp-soft)}
+.fpj-menu small{opacity:.8}.fpj-menu em{font-style:normal;font-size:.8rem;font-weight:700;margin-top:auto}
+.fpj-ops{display:grid;gap:.5rem}
+.fpj button.ok,.fpj button.sel{border-color:var(--fp-a);background:var(--fp-soft)}
+.fpj button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--fp-bg))}
+.fpj button.ko{border-color:var(--ko);background:color-mix(in srgb,var(--ko) 12%,var(--fp-bg))}
+.fpj .fpj-meta{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.85rem}
+.fpj-vidas{color:var(--ko);letter-spacing:.1em}
+.fpj-fb{margin:.8rem 0;padding:.7rem .9rem;border-left:4px solid var(--ok);background:var(--fp-soft);border-radius:0 8px 8px 0}.fpj-fb.ko{border-color:var(--ko)}
+.fpj .fpj-b{background:var(--fp-a);color:var(--fp-bg);border-color:var(--fp-a);font-weight:700;margin:.6rem .5rem 0 0}
+.fpj .fpj-b.g{background:transparent;color:inherit;border-color:var(--fp-line);font-weight:400}
+.fpj-par{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:.6rem}.fpj-par>div{display:grid;gap:.5rem;align-content:start}
+.fpj-par button{overflow-wrap:anywhere}
+.fpj-cod{border:1px solid var(--fp-line);border-radius:8px;overflow-x:auto;width:0;min-width:100%}
+.fpj-cod button{display:flex;gap:.8rem;width:100%;min-width:max-content;border:0;border-left:4px solid transparent;border-radius:0;padding:.28rem .7rem;font:.84rem/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}
+.fpj-cod button.sel,.fpj-cod button.ok,.fpj-cod button.ko{border-left-color:currentColor}
+@media (max-width:40rem){.fpj .fpj-cod button{white-space:pre-wrap;min-width:0}}
+.fpj-cod i{font-style:normal;opacity:.55;min-width:1.4rem;text-align:right}
+.fpj-cod button:focus-visible{outline-offset:-3px}
+.fpj ul{margin:.5rem 0;padding-left:1.2rem}
+.fpj-prog ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(8rem,1fr));gap:.5rem}
+.fpj-prog li{margin:0}.fpj-prog li a{display:flex;flex-direction:column;padding:.5rem .7rem;border:1px solid var(--fp-line);border-radius:8px;text-decoration:none;color:inherit;background:var(--fp-soft)}
+.fpj-prog li a:hover{border-color:var(--fp-a)}.fpj-prog li span{font-size:.82rem}
+.fpj-xp{display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:center}.fpj-bar{flex:1 1 8rem;height:.5rem;border-radius:9px;background:var(--fp-line);overflow:hidden}.fpj-bar i{display:block;height:100%;width:0;background:var(--fp-a)}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var KEY = 'fp-progreso', RETOS = ['quiz', 'parejas', 'caza'];
+  var NIVELES = [[0, 'Aprendiz'], [600, 'Explorador'], [1500, 'Técnico'], [2700, 'Especialista'], [4200, 'Maestro']];
+  function leer() { try { var d = JSON.parse(localStorage.getItem(KEY)); return d && typeof d === 'object' ? d : {}; } catch (e) { return {}; } }
+  function escribir(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
+  /* Guarda la mejor marca (0-100) de un reto */
+  function guardar(id, reto, pct) { var d = leer(), u = d[id] || (d[id] = {}); u[reto] = Math.max(u[reto] || 0, pct); escribir(d); }
+  function medalla(u) {
+    var n = u ? RETOS.filter(function (r) { return u[r] != null; }).length : 0;
+    if (!n) return 'Sin jugar';
+    if (n < RETOS.length) return n + ' de ' + RETOS.length + ' retos';
+    var m = RETOS.reduce(function (s, r) { return s + u[r]; }, 0) / RETOS.length;
+    return m >= 90 ? '🥇 Oro' : m >= 70 ? '🥈 Plata' : '🥉 Bronce';
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function txt(s) { return esc(s).replace(/`([^`]+)`/g, '<code>$1</code>'); }
+  function baraja(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+  document.querySelectorAll('[data-fpj]').forEach(function (caja) {
+    var D = JSON.parse(caja.querySelector('script').textContent);
+    var app = document.createElement('div'); caja.replaceChildren(app);
+    function todos(s) { return [].slice.call(app.querySelectorAll(s)); }
+    function pinta(h, foco) { app.innerHTML = h; if (foco) { var t = app.querySelector('.fpj-t'); t.tabIndex = -1; t.focus({ preventScroll: true }); if (caja.getBoundingClientRect().top < 0) caja.scrollIntoView(); } }
+    function repaso(ref) { var otra = ref && ref.indexOf('#') > -1; return ref && (otra || D.teoria) ? ' <a href="' + esc(otra ? ref : D.teoria + '#' + ref) + '">Repasar en la teoría</a>' : ''; }
+
+    function menu(foco) {
+      var u = leer()[D.id] || {};
+      var m = [['quiz', '❓ Quiz', D.quiz.length + ' preguntas y 3 vidas.'], ['parejas', '🧩 Parejas', 'Une cada concepto con su significado.'], ['caza', '🔍 Caza de errores', 'Encuentra los fallos: ' + D.caza.titulo + '.']];
+      pinta('<p class="fpj-t">Tres retos, una medalla: ' + medalla(u) + '</p><div class="fpj-menu">' + m.map(function (x) {
+        return '<button type="button" data-r="' + x[0] + '"><b>' + x[1] + '</b><small>' + esc(x[2]) + '</small><em>' + (u[x[0]] != null ? 'Mejor marca: ' + u[x[0]] + ' %' : 'Sin jugar') + '</em></button>';
+      }).join('') + '</div>', foco);
+      todos('[data-r]').forEach(function (b) { b.onclick = function () { jugar(b.dataset.r); }; });
+    }
+    function jugar(r) { ({ quiz: function () { quiz(D.quiz, true); }, parejas: parejas, caza: caza })[r](); }
+    function fin(reto, pct, titulo, detalle, fallos) {
+      if (pct != null) guardar(D.id, reto, pct);
+      pinta('<p class="fpj-t">' + titulo + (pct != null ? ' · ' + pct + ' %' : '') + '</p><p>' + detalle + '</p>' +
+        (fallos.length ? '<p><b>Para repasar:</b></p><ul>' + fallos.map(function (q) { return '<li>' + txt(q.q) + ' <b>' + txt(q.o[0]) + '</b>.' + repaso(q.ref) + '</li>'; }).join('') + '</ul><button type="button" class="fpj-b" data-f>Practicar solo los fallos</button>' : '') +
+        '<button type="button" class="fpj-b' + (fallos.length ? ' g' : '') + '" data-o>Jugar otra vez</button><button type="button" class="fpj-b g" data-m>Ver los retos</button>', true);
+      if (fallos.length) app.querySelector('[data-f]').onclick = function () { quiz(fallos, false); };
+      app.querySelector('[data-o]').onclick = function () { jugar(reto); };
+      app.querySelector('[data-m]').onclick = function () { menu(true); };
+    }
+
+    /* Con vidas la partida puntúa; al practicar los fallos no hay vidas ni se guarda la marca */
+    function quiz(lista, puntua) {
+      var Q = baraja(lista), i = 0, ok = 0, racha = 0, vidas = 3, fallos = [];
+      (function pregunta() {
+        var q = Q[i], ops = baraja(q.o.map(function (t, k) { return [t, k === 0]; }));
+        pinta('<p class="fpj-meta"><span>Pregunta ' + (i + 1) + ' de ' + Q.length + '</span>' + (puntua ? '<span class="fpj-vidas" role="img" aria-label="Vidas: ' + vidas + '">' + '♥'.repeat(vidas) + '♡'.repeat(3 - vidas) + '</span>' : '') + (racha > 1 ? '<span>🔥 Racha de ' + racha + '</span>' : '') + '</p><p class="fpj-t">' + txt(q.q) + '</p><div class="fpj-ops">' + ops.map(function (o) { return '<button type="button">' + txt(o[0]) + '</button>'; }).join('') + '</div><div aria-live="polite" data-fb></div>', i > 0 || !puntua);
+        var bs = todos('.fpj-ops button');
+        bs.forEach(function (b, k) {
+          b.onclick = function () {
+            var bien = ops[k][1];
+            bs.forEach(function (x, j) { x.disabled = true; if (ops[j][1]) x.classList.add('ok'); });
+            if (bien) { ok++; racha++; } else { b.classList.add('ko'); racha = 0; fallos.push(q); if (puntua) vidas--; }
+            var ultimo = i + 1 >= Q.length || vidas <= 0;
+            app.querySelector('[data-fb]').innerHTML = '<div class="fpj-fb' + (bien ? '' : ' ko') + '"><b>' + (bien ? '¡Correcto!' : 'No es esa.') + '</b> ' + txt(q.e) + (bien ? '' : repaso(q.ref)) + '</div><button type="button" class="fpj-b">' + (ultimo ? 'Ver resultado' : 'Siguiente') + '</button>';
+            var s = app.querySelector('.fpj-b'); s.focus();
+            s.onclick = function () {
+              if (!ultimo) { i++; return pregunta(); }
+              var pct = Math.round(ok * 100 / Q.length);
+              fin('quiz', puntua ? pct : null, vidas <= 0 ? 'Te has quedado sin vidas' : pct === 100 ? '¡Pleno! 🎉' : 'Quiz terminado', 'Has acertado ' + ok + ' de ' + Q.length + '.', fallos);
+            };
+          };
+        });
+      })();
+    }
+
+    function parejas() {
+      var P = D.parejas, sel = null, hechas = 0, err = 0;
+      function col(lado) { return '<div>' + baraja(P.map(function (p, k) { return [p[lado], k]; })).map(function (x) { return '<button type="button" aria-pressed="false" data-l="' + lado + '" data-k="' + x[1] + '">' + txt(x[0]) + '</button>'; }).join('') + '</div>'; }
+      pinta('<p class="fpj-t">Une las parejas</p><p class="fpj-meta" aria-live="polite" data-e>Elige un concepto y después su significado.</p><div class="fpj-par">' + col(0) + col(1) + '</div>', true);
+      var est = app.querySelector('[data-e]');
+      function marca(b, si) { b.classList.toggle('sel', si); b.setAttribute('aria-pressed', si); }
+      todos('.fpj-par button').forEach(function (b) {
+        b.onclick = function () {
+          if (sel && sel.dataset.l !== b.dataset.l) {
+            var a = sel; sel = null; marca(a, false);
+            if (a.dataset.k === b.dataset.k) {
+              [a, b].forEach(function (x) { x.classList.add('ok'); x.disabled = true; }); hechas++;
+              if (hechas === P.length) return fin('parejas', Math.round(P.length * 100 / (P.length + err)), err ? 'Parejas completas' : '¡Sin un solo fallo! 🎉', 'Fallos: ' + err + '.', []);
+            } else {
+              err++; [a, b].forEach(function (x) { x.classList.add('ko'); setTimeout(function () { x.classList.remove('ko'); }, 700); });
+            }
+            est.textContent = 'Parejas: ' + hechas + ' de ' + P.length + ' · Fallos: ' + err;
+          } else { var mismo = sel === b; if (sel) marca(sel, false); sel = mismo ? null : b; if (sel) marca(b, true); }
+        };
+      });
+    }
+
+    function caza() {
+      var L = D.caza.lineas, malas = L.filter(function (l) { return l[1]; }).length;
+      pinta('<p class="fpj-t">Caza de errores · ' + esc(D.caza.titulo) + '</p><p>Hay <b>' + malas + ' líneas con errores</b>. Márcalas y pulsa Revisar. Señalar una línea correcta resta.</p><div class="fpj-cod">' + L.map(function (l, k) { return '<button type="button" aria-pressed="false"><i>' + (k + 1) + '</i><span>' + esc(l[0]) + '</span></button>'; }).join('') + '</div><div aria-live="polite" data-fb></div><button type="button" class="fpj-b" data-v>Revisar</button>', true);
+      var bs = todos('.fpj-cod button');
+      bs.forEach(function (b) { b.onclick = function () { b.setAttribute('aria-pressed', b.classList.toggle('sel')); }; });
+      app.querySelector('[data-v]').onclick = function () {
+        var bien = 0, falsas = [], dadas = [];
+        bs.forEach(function (b, k) {
+          var m = b.classList.contains('sel'); b.disabled = true; b.classList.remove('sel');
+          if (L[k][1]) { if (m) bien++; b.classList.add(m ? 'ok' : 'ko'); dadas.push('<li>' + (m ? '✅' : '❌') + ' <b>Línea ' + (k + 1) + '.</b> ' + txt(L[k][1]) + '</li>'); }
+          else if (m) falsas.push(k + 1);
+        });
+        app.querySelector('[data-fb]').innerHTML = '<ul style="list-style:none;padding:0">' + dadas.join('') + (falsas.length ? '<li>⚠️ Sin error, pero marcadas: ' + falsas.join(', ') + '</li>' : '') + '</ul>';
+        this.textContent = 'Ver resultado';
+        this.onclick = function () { var pct = Math.max(0, Math.round((bien - falsas.length) * 100 / malas)); fin('caza', pct, pct === 100 ? '¡Ojo de lince! 🎉' : 'Revisión terminada', 'Has encontrado ' + bien + ' de ' + malas + ' errores.', []); };
+      };
+    }
+    menu(false);
+  });
+
+  document.querySelectorAll('[data-fpj-prog]').forEach(function (caja) {
+    function pinta() {
+      var d = leer(), xp = 0;
+      caja.querySelectorAll('[data-u]').forEach(function (a) {
+        var u = d[a.dataset.u]; a.querySelector('[data-fpj-med]').textContent = medalla(u);
+        RETOS.forEach(function (r) { xp += u && u[r] || 0; });
+      });
+      var max = caja.querySelectorAll('[data-u]').length * RETOS.length * 100, n = 0;
+      /* Los niveles se reparten según las unidades que tiene la web */
+      NIVELES.forEach(function (x, k) { if (xp >= x[0] * max / 4800) n = k; });
+      caja.querySelector('[data-fpj-xp]').textContent = xp + ' XP';
+      caja.querySelector('[data-fpj-rango]').textContent = 'Nivel ' + (n + 1) + ' · ' + NIVELES[n][1];
+      caja.querySelector('.fpj-bar i').style.width = (max ? xp * 100 / max : 0) + '%';
+    }
+    pinta(); addEventListener('pageshow', pinta);
+  });
+});
+</script>
+{{- end -}}

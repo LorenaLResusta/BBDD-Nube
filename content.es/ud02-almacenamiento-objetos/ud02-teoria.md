@@ -397,6 +397,9 @@ En la UD06 usarás Garage como almacenamiento de la oficina de TaquillaAlacant.
   explain: "Las métricas son agregadas; las operaciones sobre objetos se auditan con eventos de datos o registros de acceso."
 {{< /quiz >}}
 
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-almacenamiento-objetos/ud02-juego/): quiz, parejas y caza de errores.
+
 ## Referencias
 
 - Amazon S3 User Guide — <https://docs.aws.amazon.com/AmazonS3/latest/userguide/>

@@ -16,6 +16,8 @@
 .markdown table { display: table; width: 100%; font-size: var(--font-size-smaller); }
 .markdown table th { background: var(--gray-200); }
 .markdown table tr:nth-child(2n) td { background: var(--gray-100); }
+@media (max-width: 40rem) { .markdown table { display: block; overflow-x: auto; } }
+.sad-quiz-q, .bd-quiz-q { min-width: 0; overflow-wrap: anywhere; }
 
 /* ---------- Bloque RA / CE ---------- */
 .sad-ra {

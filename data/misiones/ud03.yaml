@@ -1,0 +1,48 @@
+quiz:
+- q: "¿A cuántas instancias se conecta normalmente un volumen EBS?"
+  o: ["A una, en su misma zona", "A todas", "A diez de cualquier región", "A ninguna"]
+  e: "Para compartir se usa EFS o FSx."
+  ref: "1-amazon-ebs-discos-para-instancias"
+- q: "¿Cómo pasas un volumen EBS a otra zona?"
+  o: ["Con una instantánea y un volumen nuevo", "Arrastrándolo", "Cambiando su nombre", "No se puede"]
+  e: "Las instantáneas son regionales."
+  ref: "1-amazon-ebs-discos-para-instancias"
+- q: "¿Qué ventaja tiene EFS?"
+  o: ["Crece solo y lo montan muchas instancias", "Es el más rápido para bases de datos", "Es gratis", "Funciona sin red"]
+  e: "Se paga lo que ocupas."
+  ref: "2-amazon-efs-carpetas-compartidas-por-nfs"
+- q: "¿Qué servicio eliges para una carpeta de Windows con Active Directory?"
+  o: ["FSx for Windows File Server", "EFS", "EBS", "S3 Glacier"]
+  e: "Usa el protocolo SMB."
+  ref: "3-amazon-fsx-cuando-nfs-no-basta"
+- q: "¿Qué automatiza AWS Backup?"
+  o: ["Copias de varios servicios con un mismo plan", "Actualizaciones", "El DNS", "Las pruebas"]
+  e: "Un plan indica cuándo, cuánto se guardan y dónde."
+  ref: "5-copias-de-seguridad-con-aws-backup-ce-ra3g"
+- q: "¿Qué tipo de disco es adecuado para la mayoría de casos?"
+  o: ["gp3", "io2", "sc1", "Cinta"]
+  e: "Deja elegir IOPS y caudal aparte del tamaño."
+  ref: "1-amazon-ebs-discos-para-instancias"
+- q: "Borras una instancia y su disco sigue facturando. ¿Por qué?"
+  o: ["El volumen se conservó al terminar la instancia", "Es un error", "Los discos no se pagan", "Por el DNS"]
+  e: "Busca volúmenes en estado `available`."
+  ref: "4-monitorización-observabilidad-y-auditoría-ce-ra3d"
+parejas:
+- ["Instantánea", "Copia incremental de un volumen"]
+- ["Punto de montaje", "Entrada a EFS en cada zona"]
+- ["NFS", "Carpetas compartidas en Linux"]
+- ["SMB", "Carpetas compartidas en Windows"]
+- ["Lustre", "Cálculo con mucho caudal"]
+- ["Vault Lock", "Copias que no se pueden borrar"]
+caza:
+  titulo: "Montaje de un disco nuevo con tres errores"
+  lineas:
+  - ["lsblk"]
+  - ["# nvme1n1  50G  disco nuevo"]
+  - ["# nvme0n1  20G  disco del sistema"]
+  - ["sudo mkfs.xfs /dev/nvme0n1", "Formatearía el disco del sistema. El nuevo es nvme1n1."]
+  - ["sudo mkdir -p /datos"]
+  - ["sudo mount /dev/nvme1n1 /datos"]
+  - ["echo \"/dev/nvme1n1 /datos xfs defaults 0 2\" | sudo tee -a /etc/fstab", "El nombre puede cambiar al reiniciar. Se usa UUID= y la opción nofail."]
+  - ["sudo chmod 777 /datos", "Cualquiera podría escribir. Se da la carpeta al usuario que la usa."]
+  - ["df -h /datos"]

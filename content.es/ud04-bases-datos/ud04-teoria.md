@@ -357,6 +357,9 @@ resource "aws_dynamodb_table" "carrito" {
   explain: "RDS arranca automáticamente las instancias paradas a los 7 días para aplicar el mantenimiento."
 {{< /quiz >}}
 
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-bases-datos/ud04-juego/): quiz, parejas y caza de errores.
+
 ## Referencias
 
 - Amazon RDS User Guide — <https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/>
