@@ -253,6 +253,9 @@ flowchart TD
   explain: "Un volumen EBS vive en una AZ. Para protegerlo se usan instantáneas, que se guardan de forma regional."
 {{< /quiz >}}
 
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-seleccion-almacenamiento/ud01-juego/): quiz, parejas y caza de errores.
+
 ## Referencias
 
 - AWS: *Choosing an AWS storage service* — <https://docs.aws.amazon.com/decision-guides/latest/storage-on-aws-how-to-choose/choosing-aws-storage-service.html>

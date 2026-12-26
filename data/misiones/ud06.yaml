@@ -1,0 +1,50 @@
+quiz:
+- q: "¿Cuándo tiene sentido una arquitectura híbrida?"
+  o: ["Cuando algo debe quedarse en la oficina y algo gana en la nube", "Siempre", "Nunca", "Para complicar"]
+  e: "Por ejemplo, una taquilla que vende aunque caiga Internet."
+  ref: "1-por-qué-híbrida"
+- q: "¿Qué hace Storage Gateway?"
+  o: ["Da una carpeta local respaldada por la nube", "Conecta dos bases de datos", "Reparte tráfico", "Asigna IP"]
+  e: "Guarda en caché lo que más se usa."
+  ref: "4-almacenamiento-híbrido"
+- q: "¿Qué diferencia hay entre replicación síncrona y asíncrona?"
+  o: ["La síncrona espera confirmación y la asíncrona no", "Ninguna", "La asíncrona no pierde nada nunca", "La síncrona es siempre más rápida"]
+  e: "Con mucha distancia, la síncrona ralentiza cada escritura."
+  ref: "7-sincronización-según-la-latencia-ce-ra6e-ra6f-ra6g"
+- q: "¿Qué es la replicación lógica de PostgreSQL?"
+  o: ["Envía los cambios de tablas concretas", "Copia el disco", "Copia los usuarios", "Copia el índice"]
+  e: "Permite versiones distintas en cada lado."
+  ref: "5-bases-de-datos-híbridas"
+- q: "¿Qué pasa si las dos sedes tienen el mismo rango de red?"
+  o: ["No se pueden conectar sin traducir direcciones", "Nada", "Va más rápido", "Se unen solas"]
+  e: "Es el fallo de planificación más habitual."
+  ref: "3-conectividad-ce-ra6b-ra6c"
+- q: "¿Qué se documenta de cada conexión híbrida?"
+  o: ["Origen, destino, puerto, cifrado y responsable", "Solo la marca", "El color del cable", "Nada"]
+  e: "Sin eso nadie sabrá qué se puede cortar."
+  ref: "2-documentación-de-referencia-y-verificación-ce-ra6a"
+- q: "Un dato se cambia a la vez en la oficina y en la nube. ¿Qué necesitas?"
+  o: ["Una regla para resolver conflictos", "Otro servidor", "Más ancho de banda", "Suerte"]
+  e: "Lo más simple es que cada dato tenga un único dueño."
+  ref: "7-sincronización-según-la-latencia-ce-ra6e-ra6f-ra6g"
+parejas:
+- ["Publicación", "Tablas que se envían"]
+- ["Suscripción", "Quien recibe los cambios"]
+- ["Ranura de replicación", "Guarda los cambios pendientes"]
+- ["Direct Connect", "Línea privada"]
+- ["VPN IPsec", "Túnel cifrado por Internet"]
+- ["Deriva", "Diferencia entre código y realidad"]
+caza:
+  titulo: "Replicación lógica con tres errores"
+  lineas:
+  - ["-- oficina (origen)"]
+  - ["ALTER SYSTEM SET wal_level = 'replica';", "Para la replicación lógica tiene que ser 'logical', y hay que reiniciar."]
+  - ["CREATE PUBLICATION ventas_pub FOR TABLE venta, entrada;"]
+  - ["CREATE ROLE replica LOGIN REPLICATION PASSWORD '...';"]
+  - ["GRANT SELECT ON venta, entrada TO replica;"]
+  - ["-- nube (destino)"]
+  - ["CREATE TABLE venta (...);"]
+  - ["-- la tabla entrada se creará sola", "El esquema no se replica: hay que crear las dos tablas antes."]
+  - ["CREATE SUBSCRIPTION ventas_sub"]
+  - ["  CONNECTION 'host=10.1.0.5 dbname=taquilla user=replica sslmode=disable'", "Sin TLS los datos viajan en claro. Se usa verify-full."]
+  - ["  PUBLICATION ventas_pub;"]

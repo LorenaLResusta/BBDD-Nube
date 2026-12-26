@@ -206,6 +206,9 @@ Cada mecanismo necesita su **monitorización**: retraso de la réplica (`pg_stat
   explain: "La ranura impide liberar el WAL que el suscriptor no ha confirmado."
 {{< /quiz >}}
 
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud06-nube-hibrida/ud06-juego/): quiz, parejas y caza de errores.
+
 ## Referencias
 
 - AWS Site-to-Site VPN — <https://docs.aws.amazon.com/vpn/latest/s2svpn/>

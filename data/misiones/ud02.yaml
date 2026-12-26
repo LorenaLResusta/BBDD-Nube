@@ -1,0 +1,56 @@
+quiz:
+- q: "¿Qué hace el bloqueo de acceso público de S3?"
+  o: ["Impide que un permiso mal puesto abra el bucket", "Cierra la cuenta", "Cifra", "Borra lo público"]
+  e: "Déjalo activado y publica con CloudFront."
+  ref: "4-control-de-acceso-ce-ra2e"
+- q: "¿Para qué sirve una URL prefirmada?"
+  o: ["Da acceso temporal a un objeto", "Acorta enlaces", "Firma contratos", "Cifra correos"]
+  e: "Caduca sola y no hace falta crear usuarios."
+  ref: "4-control-de-acceso-ce-ra2e"
+- q: "¿Qué cifrado permite controlar y auditar quién usa la clave?"
+  o: ["SSE-KMS", "Ninguno", "Base64", "HTTPS"]
+  e: "KMS deja registro de cada uso."
+  ref: "3-cifrado-ce-ra2d"
+- q: "Un fichero se lee mucho un mes y casi nada después. ¿Qué configuras?"
+  o: ["Una regla de ciclo de vida", "Una alarma", "Una réplica", "Otra cuenta"]
+  e: "Lo pasa a una clase más barata a los 30 días."
+  ref: "7-ciclo-de-vida-ce-ra2g"
+- q: "No sabes con qué frecuencia se leerán los datos. ¿Qué clase eliges?"
+  o: ["Intelligent-Tiering", "Deep Archive", "One Zone-IA", "Ninguna"]
+  e: "Mueve cada objeto según su uso."
+  ref: "2-región-y-clase-de-almacenamiento-ce-ra2b-ra2c"
+- q: "¿Existen de verdad las carpetas en S3?"
+  o: ["No: son prefijos en el nombre del objeto", "Sí", "Solo en Europa", "Solo con versionado"]
+  e: "`2026/mayo/cartel.webp` es una clave completa."
+  ref: "1-el-modelo-de-s3"
+- q: "¿Qué evita Object Lock?"
+  o: ["Que alguien borre o cambie un objeto durante un plazo", "Que se lea", "Que se copie", "Que se pague"]
+  e: "Muy útil contra el ransomware."
+  ref: "8-replicación-y-copias-de-seguridad-ce-ra2h"
+parejas:
+- ["Bucket", "Contenedor de objetos"]
+- ["Clave", "Nombre completo del objeto"]
+- ["Versionado", "Conserva las versiones anteriores"]
+- ["OAC", "Solo CloudFront puede leer el bucket"]
+- ["MinIO", "Almacenamiento compatible con S3"]
+- ["Storage Lens", "Uso y coste del almacenamiento"]
+caza:
+  titulo: "Política de un bucket con tres errores"
+  lineas:
+  - ["{"]
+  - ["  \"Version\": \"2012-10-17\","]
+  - ["  \"Statement\": [{"]
+  - ["    \"Sid\": \"LeerCarteles\","]
+  - ["    \"Effect\": \"Allow\","]
+  - ["    \"Principal\": \"*\",", "Abre el bucket a todo el mundo. Se limita al servicio de CloudFront o a un rol."]
+  - ["    \"Action\": \"s3:*\",", "Permite también borrar. Para leer basta s3:GetObject."]
+  - ["    \"Resource\": \"arn:aws:s3:::carteles-taquilla\"", "Eso es el bucket. Para los objetos hace falta añadir /*."]
+  - ["  }, {"]
+  - ["    \"Sid\": \"SoloHttps\","]
+  - ["    \"Effect\": \"Deny\","]
+  - ["    \"Principal\": \"*\","]
+  - ["    \"Action\": \"s3:*\","]
+  - ["    \"Resource\": [\"arn:aws:s3:::carteles-taquilla\", \"arn:aws:s3:::carteles-taquilla/*\"],"]
+  - ["    \"Condition\": {\"Bool\": {\"aws:SecureTransport\": \"false\"}}"]
+  - ["  }]"]
+  - ["}"]

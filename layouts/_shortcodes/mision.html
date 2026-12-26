@@ -1,0 +1,25 @@
+{{- /*
+  Misión de repaso de una unidad: quiz con vidas, parejas y caza de errores.
+  {{< mision "ud02" >}}   lee data/misiones/ud02.yaml
+  El progreso se guarda en el navegador (localStorage «fp-progreso»), común a todas las webs del portal.
+*/ -}}
+{{- $u := .Get 0 -}}
+{{- $m := index hugo.Data.misiones $u -}}
+{{- if not $m }}{{ errorf "mision: falta data/misiones/%s.yaml (%s)" $u .Position }}{{ end -}}
+{{- $teoria := "" -}}
+{{- with .Page.CurrentSection.GetPage (printf "%s-teoria" $u) }}{{ $teoria = .RelPermalink }}{{ end -}}
+{{- /* ref: «ancla» (página de teoría de la unidad) o «pagina#ancla» (otra página de la sección) */ -}}
+{{- $sec := .Page.CurrentSection -}}
+{{- $quiz := slice -}}
+{{- range $m.quiz -}}
+  {{- $q := . -}}
+  {{- with .ref }}{{ if in . "#" }}{{ $r := split . "#" }}
+    {{- with $sec.GetPage (index $r 0) }}{{ $q = merge $q (dict "ref" (printf "%s#%s" .RelPermalink (index $r 1))) }}
+    {{- else }}{{ errorf "mision %s: no existe la página %q" $u (index $r 0) }}{{ end -}}
+  {{ end }}{{ end -}}
+  {{- $quiz = $quiz | append $q -}}
+{{- end -}}
+{{- $datos := dict "id" (printf "%s/%s" (path.Base (urls.Parse site.BaseURL).Path | lower) $u) "teoria" $teoria "quiz" $quiz "parejas" $m.parejas "caza" $m.caza -}}
+<div class="fpj" data-fpj><noscript>El juego necesita JavaScript.</noscript>
+<script type="application/json">{{ $datos | jsonify | safeJS }}</script></div>
+{{- partial "fp/mision.html" .Page -}}

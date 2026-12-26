@@ -282,6 +282,9 @@ Y en la configuración de cada proceso: **tiempo máximo** (*timeout*), **reinte
   explain: "El catálogo son metadatos fuera de S3: se protege recreándolo desde el código o desde una exportación."
 {{< /quiz >}}
 
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud07-analitica-olap/ud07-juego/): quiz, parejas y caza de errores.
+
 ## Referencias
 
 - Amazon Athena User Guide — <https://docs.aws.amazon.com/athena/latest/ug/>

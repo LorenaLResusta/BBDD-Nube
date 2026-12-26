@@ -1,0 +1,13 @@
+{{- /* Medallero de la portada: una casilla por unidad con misión (data/misiones). {{< progreso >}} */ -}}
+{{- $web := path.Base (urls.Parse site.BaseURL).Path | lower -}}
+<div class="fpj fpj-prog" data-fpj-prog>
+  <div class="fpj-xp"><strong data-fpj-xp>0 XP</strong><span data-fpj-rango>Nivel 1 · Aprendiz</span><span class="fpj-bar"><i></i></span></div>
+  <ul>
+  {{- range $u, $_ := hugo.Data.misiones -}}
+    {{- range where site.RegularPages "File.ContentBaseName" (printf "%s-juego" $u) }}
+    <li><a href="{{ .RelPermalink }}" data-u="{{ $web }}/{{ $u }}"><b>{{ if hasPrefix $u "tema" }}Tema {{ strings.TrimPrefix "tema" $u }}{{ else }}{{ $u | upper }}{{ end }}</b><span data-fpj-med>Sin jugar</span></a></li>
+    {{- end -}}
+  {{- end }}
+  </ul>
+</div>
+{{- partial "fp/mision.html" .Page -}}

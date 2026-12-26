@@ -239,6 +239,9 @@ El procedimiento supervisado de una migración siempre tiene las mismas fases: *
   explain: "En RDS no eres superusuario; se restaura sin propietarios y se aplican los permisos con tus roles."
 {{< /quiz >}}
 
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-transferencia-sincronizacion/ud05-juego/): quiz, parejas y caza de errores.
+
 ## Referencias
 
 - AWS CLI: *s3 sync* y configuración de S3 — <https://docs.aws.amazon.com/cli/latest/topic/s3-config.html>

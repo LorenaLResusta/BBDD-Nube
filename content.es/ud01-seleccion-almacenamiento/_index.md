@@ -13,5 +13,6 @@ Antes de crear un solo recurso hay que decidir **dónde va cada dato**: no es lo
 |---|---|
 | [Teoría](/ud01-seleccion-almacenamiento/ud01-teoria/) | Bloques, ficheros, objetos y bases de datos; requisitos; durabilidad y disponibilidad; regiones y residencia de datos; modelo de costes (4 h) |
 | [Prácticas](/ud01-seleccion-almacenamiento/ud01-practicas/) | Entorno y regiones, calculadora de precios, matriz de selección y el informe de selección de TaquillaAlacant (6 h) |
+| [Juego](/ud01-seleccion-almacenamiento/ud01-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 10 horas (4 h de teoría y 6 h de prácticas).
