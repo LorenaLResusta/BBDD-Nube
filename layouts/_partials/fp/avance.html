@@ -1,0 +1,48 @@
+{{- /* Avance del alumnado: burbujas por unidad en la portada y barra de pasos en cada unidad. Igual en todas las webs.
+     "sitio" "antes" (content-before): barra de la unidad · "sitio" "despues" (content-after): burbujas y botón de fin de página.
+     Se guarda solo en el navegador (localStorage «fp-avance»); los juegos se leen de «fp-progreso» (fp/mision.html). */ -}}
+{{- $p := .page -}}
+{{- $T := index (dict
+  "es" (dict "titulo" "Tu avance" "sub" "Cada burbuja es una unidad. El anillo se rellena según completas sus pasos." "pasos" "%d de %t pasos" "tema" "Tema" "teoria" "Teoría" "practicas" "Prácticas" "juego" "Juego" "auto" "Autoevaluación" "de" "de" "nota" "Tú marcas la teoría y las prácticas; el juego y la autoevaluación se marcan solos. Se guarda solo en este navegador." "leida" "Marcar como leída" "leidaSi" "Leída" "hecha" "Marcar como hecha" "hechaSi" "Hecha" "jugado" "Marcar como jugado" "jugadoSi" "Jugado")
+  "val" (dict "titulo" "El teu avanç" "sub" "Cada bombolla és una unitat. L'anell s'ompli a mesura que completes els seus passos." "pasos" "%d de %t passos" "tema" "Tema" "teoria" "Teoria" "practicas" "Pràctiques" "juego" "Joc" "auto" "Autoavaluació" "de" "de" "nota" "Tu marques la teoria i les pràctiques; el joc i l'autoavaluació es marquen sols. Es guarda només en este navegador." "leida" "Marcar com a llegida" "leidaSi" "Llegida" "hecha" "Marcar com a feta" "hechaSi" "Feta" "jugado" "Marcar com a jugat" "jugadoSi" "Jugat")
+  "en" (dict "titulo" "Your progress" "sub" "Each bubble is a unit. The ring fills up as you complete its steps." "pasos" "%d of %t steps" "tema" "Unit" "teoria" "Theory" "practicas" "Practice" "juego" "Game" "auto" "Self-assessment" "de" "of" "nota" "You mark theory and practice; the game and the self-assessment are marked automatically. Saved only in this browser." "leida" "Mark as read" "leidaSi" "Read" "hecha" "Mark as done" "hechaSi" "Done" "jugado" "Mark as played" "jugadoSi" "Played")
+  "ar" (dict "titulo" "تقدّمك" "sub" "كل فقاعة هي وحدة، وتمتلئ الحلقة كلما أكملت خطواتها." "pasos" "%d من %t خطوات" "tema" "الموضوع" "teoria" "النظرية" "practicas" "التمارين" "juego" "اللعبة" "auto" "التقييم الذاتي" "de" "من" "nota" "أنت تضع علامة على النظرية والتمارين، أما اللعبة والتقييم الذاتي فتُسجَّل علامتهما تلقائيًا. يُحفظ في هذا المتصفح فقط." "leida" "ضع علامة: قُرئت" "leidaSi" "قُرئت" "hecha" "ضع علامة: أُنجز" "hechaSi" "أُنجز" "jugado" "ضع علامة: لُعبت" "jugadoSi" "لُعبت")
+) site.Language.Lang -}}
+{{- $us := partial "fp/avance-datos.html" $p -}}
+{{- $u := dict -}}
+{{- if not $p.IsHome -}}{{- range $us -}}{{- if in .urls $p.RelPermalink -}}{{- $u = . -}}{{- end -}}{{- end -}}{{- end -}}
+{{- $cab := false -}}
+{{- if and $T (eq .sitio "antes") $u -}}
+{{- $cab = true -}}
+<section class="fpv fpv-ud" data-fpv-ud hidden aria-label="{{ $T.titulo }}">
+  <p class="fpv-t"><b>{{ partial "inline/fpv-lab" (dict "u" $u.u "tema" $T.tema) }}{{ with $u.t }} · {{ . }}{{ end }}</b> <span data-fpv-tot></span></p>
+  <div class="fpv-barra" role="progressbar" aria-label="{{ $T.titulo }}" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+  <ul class="fpv-chips"></ul>
+  <script type="application/json">{{ dict "k" $u.k "aqui" $p.RelPermalink "pasos" $u.pasos "T" $T | jsonify | safeJS }}</script>
+</section>
+{{- else if and $T (eq .sitio "despues") -}}
+{{- if $u -}}<div class="fpv-fin" data-fpv-fin hidden></div>
+{{- else if and $p.IsHome $us -}}
+{{- $cab = true -}}
+{{- $min := slice -}}{{- range $us -}}{{- $ids := slice -}}{{- range .pasos -}}{{- $ids = $ids | append .i -}}{{- end -}}{{- $min = $min | append (dict "k" .k "p" $ids) -}}{{- end -}}
+<section class="fpv fpv-home" data-fpv-home hidden aria-label="{{ $T.titulo }}">
+  <p class="fpv-t"><b>{{ $T.titulo }}</b> <span data-fpv-tot></span></p>
+  <p class="fpv-s">{{ $T.sub }}</p>
+  <ol>
+  {{- range $i, $x := $us }}
+    {{- $num := index (findRE `\d+` $x.u) 0 | default (string (add $i 1)) }}
+    <li><a href="{{ $x.url }}" title="{{ $x.t }}"><span class="fpv-b" aria-hidden="true"><b>{{ $num }}</b></span><span>{{ partial "inline/fpv-lab" (dict "u" $x.u "tema" $T.tema) }}<span class="fpv-oc">, {{ $x.t }},</span></span><small data-fpv-pct>0 %</small></a></li>
+  {{- end }}
+  </ol>
+  <p class="fpv-s">{{ $T.nota }}</p>
+  <script type="application/json">{{ dict "us" $min "T" $T | jsonify | safeJS }}</script>
+</section>
+{{- end -}}
+{{- end -}}
+{{- if $cab -}}
+<style>{{ with resources.Get "fp/avance.css" | minify }}{{ .Content | safeCSS }}{{ end }}</style>
+{{- with resources.Get "fp/avance.js" | minify | fingerprint }}<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>{{ end -}}
+{{- end -}}
+{{- define "_partials/inline/fpv-lab" -}}
+{{- if hasPrefix .u "tema" -}}{{ .tema }} {{ strings.TrimPrefix "tema" .u }}{{- else if or (le (len .u) 4) (hasPrefix .u "ud") -}}{{ upper .u }}{{- else -}}{{ title .u }}{{- end -}}
+{{- end -}}
