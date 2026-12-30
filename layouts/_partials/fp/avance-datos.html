@@ -1,0 +1,59 @@
+{{- /* Unidades de la web y sus pasos, sacados del contenido. Igual en todas las webs; no hay que mantener ninguna lista.
+     Uso: partial "fp/avance-datos.html" . (sin partialCached: si algo falla dentro, Hugo se queda colgado en vez de dar el error)
+     Identificador de cada paso: t: página de teoría · p: ficha {{< practica >}} · h: apartado de prácticas sin ficha · g: página de
+     práctica entera · a: {{< quiz >}} · j: juego {{< mision >}} (se marca solo) · m: página de juegos sin {{< mision >}} */ -}}
+{{- $web := path.Base (urls.Parse site.BaseURL).Path | lower -}}
+{{- $grupos := slice -}}
+{{- range site.Home.Sections -}}
+  {{- $dir := path.Base (path.Dir .File.Path) | lower -}}
+  {{- with index (findRE `^(ud|tema)\d+` $dir) 0 -}}{{- $grupos = $grupos | append (dict "k" .) -}}{{- end -}}
+  {{- if findRE `^(ud|tema)\d+` $dir -}}
+    {{- $u := index (last 1 $grupos) 0 -}}
+    {{- $grupos = first (sub (len $grupos) 1) $grupos | append (merge $u (dict "ini" . "pags" .RegularPagesRecursive)) -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $grupos -}}
+  {{- /* Webs sin unidades (píldoras): cada página con su juego es una unidad */ -}}
+  {{- $sueltas := where site.Home.RegularPages "File" "!=" nil -}}
+  {{- range $sueltas -}}
+    {{- $k := replaceRE `-juego$` "" .File.ContentBaseName -}}
+    {{- if ne $k .File.ContentBaseName -}}
+      {{- $pags := slice -}}
+      {{- range $sueltas -}}{{- if or (eq .File.ContentBaseName $k) (hasPrefix .File.ContentBaseName (printf "%s-" $k)) -}}{{- $pags = $pags | append . -}}{{- end -}}{{- end -}}
+      {{- $ini := index $pags 0 -}}
+      {{- range $pags -}}{{- if not (hasSuffix .File.ContentBaseName "-juego") -}}{{- $ini = . -}}{{- end -}}{{- end -}}
+      {{- $grupos = $grupos | append (dict "k" $k "ini" $ini "pags" $pags) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $res := slice -}}
+{{- range $grupos -}}
+  {{- $k := .k -}}{{- $ini := .ini -}}{{- $pasos := slice -}}{{- $urls := slice $ini.RelPermalink -}}
+  {{- range .pags -}}
+    {{- $n := .File.ContentBaseName -}}{{- $l := lower $n -}}{{- $url := .RelPermalink -}}{{- $raw := .RawContent -}}
+    {{- $urls = $urls | append $url -}}
+    {{- if in $l "juego" -}}
+      {{- if in $raw "{{< mision " -}}{{- $pasos = $pasos | append (dict "i" (printf "j:%s" $k) "u" $url) -}}
+      {{- else -}}{{- $pasos = $pasos | append (dict "i" (printf "m:%s" $n) "u" $url) -}}{{- end -}}
+    {{- else if not (findRE `referencias|glosario|guia-de-entrega|resumen-y-guia|apendice` $l) -}}
+      {{- $fichas := findRESubmatch `\{\{< practica [^>]*?num="([^"]*)"` $raw -}}
+      {{- if findRE `pr[aàá]ct|casos|(^|-)(retos?|tareas?|ejercicios?)(-|$)` $l -}}
+        {{- if not $fichas -}}
+          {{- $hs := slice -}}
+          {{- if hasSuffix $l "practicas" -}}
+            {{- range .Fragments.HeadingsMap -}}{{- if and (eq .Level 2) (not (findRE `(?i)resuelt|soluci` .Title)) -}}{{- $hs = $hs | append .ID -}}{{- end -}}{{- end -}}
+          {{- end -}}
+          {{- range $hs -}}{{- $pasos = $pasos | append (dict "i" (printf "h:%s:%s" $n .) "u" $url) -}}
+          {{- else -}}{{- $pasos = $pasos | append (dict "i" (printf "g:%s" $n) "u" $url) -}}{{- end -}}
+        {{- end -}}
+      {{- else -}}{{- $pasos = $pasos | append (dict "i" (printf "t:%s" $n) "u" $url) -}}{{- end -}}
+      {{- range $fichas -}}{{- $pasos = $pasos | append (dict "i" (printf "p:%s:%s" $n (index . 1)) "u" $url) -}}{{- end -}}
+      {{- range $q, $_ := findRE `\{\{< quiz ` $raw -}}{{- $pasos = $pasos | append (dict "i" (printf "a:%s:%d" $n $q) "u" $url) -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- /* Unidad de una sola página (proyecto final): un paso, la propia página */ -}}
+  {{- if not $pasos -}}{{- $pasos = slice (dict "i" (printf "g:%s" $k) "u" $ini.RelPermalink) -}}{{- end -}}
+  {{- $res = $res | append (dict "k" (printf "%s/%s" $web $k) "u" $k "url" $ini.RelPermalink "urls" $urls "pasos" $pasos
+      "t" (replaceRE `^\s*((UD|Tema|Unit|Unidad|Unitat|Topic)\s*)?\d+\s*[.·:–—-]+\s*` "" $ini.Title)) -}}
+{{- end -}}
+{{- return $res -}}
