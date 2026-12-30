@@ -7,9 +7,10 @@
 .fpv-home .fpv-t b{font-size:1.15rem}
 .fpv-barra{height:.6rem;margin:.55rem 0 .7rem;border-radius:9px;background:var(--fpv-riel);overflow:hidden}
 .fpv-barra i{display:block;height:100%;width:0;border-radius:9px;background:var(--fp-a);transition:width .4s}
-.fpv .fpv-chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.5rem;list-style:none;margin:0;padding:0}
+.fpv .fpv-chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0}
 .fpv .fpv-chips li,.fpv ol li{margin:0;padding:0}
-.fpv .fpv-chips a{display:block;height:100%;padding:.4rem .7rem;border:1px solid var(--fp-line);border-radius:8px;font-size:.88rem;color:inherit!important;text-decoration:none!important}
+.fpv .fpv-chips li{flex:1 1 auto;white-space:nowrap}
+.fpv .fpv-chips a{display:block;height:100%;padding:.4rem .6rem;border:1px solid var(--fp-line);border-radius:8px;font-size:.88rem;color:inherit!important;text-decoration:none!important}
 .fpv .fpv-chips a.ok{border-color:var(--fp-a);background:var(--fp-soft)}
 .fpv .fpv-chips a:hover{border-color:var(--fp-a)}
 .fpv ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(5.6rem,1fr));gap:1rem 0;list-style:none;margin:1rem 0 .8rem;padding:0;overflow:hidden}
