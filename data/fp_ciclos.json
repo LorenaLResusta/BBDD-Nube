@@ -33,11 +33,6 @@
               "corto": "ED"
             },
             {
-              "nombre": "Digitalización aplicada a los sectores productivos",
-              "a": "digitalizacion",
-              "corto": "Digitalización"
-            },
-            {
               "nombre": "Itinerario personal para la empleabilidad I",
               "a": "",
               "corto": "IPE I"
@@ -102,8 +97,13 @@
               ]
             },
             {
+              "nombre": "Digitalización aplicada a los sectores productivos",
+              "a": "digitalizacion",
+              "corto": "Digitalización"
+            },
+            {
               "nombre": "Sostenibilidad aplicada al sistema productivo",
-              "a": "",
+              "a": "sostenibilidad",
               "corto": "Sostenibilidad"
             },
             {
@@ -156,11 +156,6 @@
               "nombre": "Entornos de desarrollo",
               "a": "",
               "corto": "ED"
-            },
-            {
-              "nombre": "Digitalización aplicada a los sectores productivos",
-              "a": "digitalizacion",
-              "corto": "Digitalización"
             },
             {
               "nombre": "Itinerario personal para la empleabilidad I",
@@ -217,8 +212,13 @@
               ]
             },
             {
+              "nombre": "Digitalización aplicada a los sectores productivos",
+              "a": "digitalizacion",
+              "corto": "Digitalización"
+            },
+            {
               "nombre": "Sostenibilidad aplicada al sistema productivo",
-              "a": "",
+              "a": "sostenibilidad",
               "corto": "Sostenibilidad"
             },
             {
@@ -333,7 +333,7 @@
             },
             {
               "nombre": "Servicios de red e Internet",
-              "a": "",
+              "a": "sri",
               "corto": "SRI",
               "requiere": [
                 "PAR",
@@ -342,7 +342,7 @@
             },
             {
               "nombre": "Sostenibilidad aplicada al sistema productivo",
-              "a": "",
+              "a": "sostenibilidad",
               "corto": "Sostenibilidad"
             },
             {

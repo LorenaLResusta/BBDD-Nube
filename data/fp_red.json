@@ -53,6 +53,32 @@
    ]
   },
   {
+   "id": "sostenibilidad",
+   "corto": "Sostenibilidad",
+   "nombre": "Sostenibilidad aplicada al sistema productivo",
+   "curso": "2.º DAM, DAW y ASIR",
+   "url": "https://lorenalresusta.github.io/Sostenibilidad/",
+   "nivel": 2,
+   "val": false,
+   "ciclos": [
+    "asir",
+    "dam",
+    "daw"
+   ]
+  },
+  {
+   "id": "sri",
+   "corto": "SRI",
+   "nombre": "Servicios de red e Internet",
+   "curso": "2.º ASIR",
+   "url": "https://lorenalresusta.github.io/SRI/",
+   "nivel": 2,
+   "val": false,
+   "ciclos": [
+    "asir"
+   ]
+  },
+  {
    "id": "iaw",
    "corto": "IAW",
    "nombre": "Implantación de aplicaciones web",
@@ -415,6 +441,11 @@
      "propio": true
     },
     {
+     "a": "sri",
+     "grupo": "2.º curso",
+     "propio": true
+    },
+    {
      "a": "iaw",
      "grupo": "2.º curso",
      "propio": true
@@ -431,6 +462,11 @@
     },
     {
      "a": "digitalizacion",
+     "grupo": "2.º curso",
+     "propio": true
+    },
+    {
+     "a": "sostenibilidad",
      "grupo": "2.º curso",
      "propio": true
     },
@@ -583,6 +619,11 @@
      "propio": true
     },
     {
+     "a": "sostenibilidad",
+     "grupo": "2.º curso",
+     "propio": true
+    },
+    {
      "a": "curso-git",
      "grupo": "Después del ciclo · Especialización",
      "propio": false
@@ -722,6 +763,11 @@
     },
     {
      "a": "digitalizacion",
+     "grupo": "2.º curso",
+     "propio": true
+    },
+    {
+     "a": "sostenibilidad",
      "grupo": "2.º curso",
      "propio": true
     },
@@ -1913,6 +1959,20 @@
    "desc_val": "Un punt d'entrada amb TLS que repartix les peticions entre aplicacions.",
    "enlaces": [
     {
+     "a": "sri",
+     "ruta": "ud03-web/ud03-teoria/#4-sitios-virtuales",
+     "texto": "UD03 · Sitios virtuales con Apache",
+     "texto_val": "UD03 · Llocs virtuals amb Apache",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud03-web/ud03-teoria/#6-https-certificados-y-cifrado",
+     "texto": "UD03 · Certificados y HTTPS",
+     "texto_val": "UD03 · Certificats i HTTPS",
+     "nivel": 2
+    },
+    {
      "a": "sad",
      "ruta": "ud03/ud03-teoria/#7-protocolos-seguros-tls-https-y-acme",
      "texto": "UD03 · TLS, HTTPS y ACME",
@@ -2066,6 +2126,20 @@
      "ruta": "ud07-ingress/ud07-practicas/#ejercicio-73--https",
      "texto": "Ejercicio 7.3 · Ingress con HTTPS",
      "texto_val": "Exercici 7.3 · Ingress amb HTTPS",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud03-web/ud03-practicas/#práctica-33--varias-webs-un-servidor",
+     "texto": "Práctica 3.3 · Varias webs, un servidor",
+     "texto_val": "Pràctica 3.3 · Diverses webs, un servidor",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud03-web/ud03-practicas/#práctica-35--el-candado",
+     "texto": "Práctica 3.5 · El candado",
+     "texto_val": "Pràctica 3.5 · El cadenat",
      "nivel": 2
     }
    ]
@@ -2688,17 +2762,31 @@
   {
    "id": "c-criptografia-y-borrado-seguro",
    "rel": [
-    "c-cortafuegos-y-segmentacion-de-red",
     "c-registros-logs-y-auditoria",
+    "c-cortafuegos-y-segmentacion-de-red",
     "c-servidores-web-https-y-proxy-inverso",
-    "c-copias-de-seguridad-y-recuperacion",
-    "c-fortificacion-y-control-de-acceso"
+    "c-informatica-sostenible",
+    "c-copias-de-seguridad-y-recuperacion"
    ],
    "nombre": "Criptografía y borrado seguro",
    "desc": "Cifrar para proteger y destruir la clave para borrar.",
    "nombre_val": "Criptografia i esborrat segur",
    "desc_val": "Xifrar per a protegir i destruir la clau per a esborrar.",
    "enlaces": [
+    {
+     "a": "sri",
+     "ruta": "ud05-correo/ud05-teoria/#7-cifrar-el-camino-y-la-carta",
+     "texto": "UD05 · Firmar y cifrar el correo",
+     "texto_val": "UD05 · Firmar i xifrar el correu",
+     "nivel": 2
+    },
+    {
+     "a": "sostenibilidad",
+     "ruta": "ud05-actividad-sostenible/ud05-teoria/#51-borrar-de-verdad",
+     "texto": "UD05 · Borrar los discos antes de retirarlos",
+     "texto_val": "UD05 · Esborrar els discos abans de retirar-los",
+     "nivel": 2
+    },
     {
      "a": "incidentes",
      "ruta": "ud03-investigacion/ud03-teoria/#2-recoger-evidencias-orden-de-volatilidad",
@@ -2770,6 +2858,20 @@
      "texto": "Práctica 5.2 · Borrado seguro de copias y registros y desintegración de la monitorización",
      "texto_val": "Práctica 5.2 · Borrado seguro de copias y registros y desintegración de la monitorización",
      "nivel": 3
+    },
+    {
+     "a": "sostenibilidad",
+     "ruta": "ud05-actividad-sostenible/ud05-practicas/#práctica-53--jubilar-equipos-sin-dejar-rastro",
+     "texto": "Práctica 5.3 · Jubilar equipos sin dejar rastro",
+     "texto_val": "Pràctica 5.3 · Jubilar equips sense deixar rastre",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud05-correo/ud05-practicas/#práctica-55--firmado-y-cerrado",
+     "texto": "Práctica 5.5 · Firmado y cerrado",
+     "texto_val": "Pràctica 5.5 · Firmat i tancat",
+     "nivel": 2
     }
    ]
   },
@@ -3342,6 +3444,178 @@
      "texto": "Práctica 6.1 · Laboratorio de routers con FRRouting",
      "texto_val": "Práctica 6.1 · Laboratorio de routers con FRRouting",
      "nivel": 3
+    }
+   ]
+  },
+  {
+   "id": "c-dns-y-dhcp",
+   "rel": [
+    "c-redes-ip-direccionamiento-y-enrutamiento",
+    "c-cortafuegos-y-segmentacion-de-red",
+    "c-ssh-y-acceso-remoto-seguro",
+    "c-monitorizacion-deteccion-y-respuesta",
+    "c-registros-logs-y-auditoria"
+   ],
+   "nombre": "DNS y DHCP",
+   "desc": "Cómo consigue un equipo su dirección y cómo se convierte un nombre en una dirección.",
+   "nombre_val": "DNS i DHCP",
+   "desc_val": "Com aconseguix un equip la seua adreça i com es convertix un nom en una adreça.",
+   "enlaces": [
+    {
+     "a": "redes",
+     "ruta": "ud04-routers/ud04-teoria/#8-el-router-como-servidor-dhcp",
+     "texto": "UD04 · El router como servidor DHCP",
+     "texto_val": "UD04 · L'encaminador com a servidor DHCP",
+     "nivel": 1
+    },
+    {
+     "a": "sri",
+     "ruta": "ud01-dhcp/ud01-teoria/#2-cómo-se-consigue-una-dirección",
+     "texto": "UD01 · Los cuatro mensajes de DHCP",
+     "texto_val": "UD01 · Els quatre missatges de DHCP",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud02-dns/ud02-teoria/#3-cómo-se-resuelve-un-nombre",
+     "texto": "UD02 · Cómo se resuelve un nombre",
+     "texto_val": "UD02 · Com es resol un nom",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud02-dns/ud02-teoria/#5-zonas-y-registros",
+     "texto": "UD02 · Zonas y registros en BIND",
+     "texto_val": "UD02 · Zones i registres en BIND",
+     "nivel": 2
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud02-dns/ud02-teoria/#3-zonas-públicas-y-privadas",
+     "texto": "UD02 · Zonas públicas y privadas en la nube",
+     "texto_val": "UD02 · Zones públiques i privades en el núvol",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "sri",
+     "ruta": "ud01-dhcp/ud01-practicas/#práctica-11--escuchar-la-conversación",
+     "texto": "Práctica 1.1 · Escuchar la conversación",
+     "texto_val": "Pràctica 1.1 · Escoltar la conversa",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud01-dhcp/ud01-practicas/#práctica-12--tu-primer-servidor-dhcp",
+     "texto": "Práctica 1.2 · Tu primer servidor DHCP",
+     "texto_val": "Pràctica 1.2 · El teu primer servidor DHCP",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud02-dns/ud02-practicas/#práctica-21--seguir-la-pista-de-un-nombre",
+     "texto": "Práctica 2.1 · Seguir la pista de un nombre",
+     "texto_val": "Pràctica 2.1 · Seguir la pista d'un nom",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud02-dns/ud02-practicas/#práctica-23--la-zona-de-la-emisora",
+     "texto": "Práctica 2.3 · La zona de la emisora",
+     "texto_val": "Pràctica 2.3 · La zona de l'emissora",
+     "nivel": 2
+    },
+    {
+     "a": "redes-nube",
+     "ruta": "ud02-dns/ud02-practicas/#práctica-21--la-zona-privada-taquillainternal",
+     "texto": "Práctica 2.1 · La zona privada taquilla.internal",
+     "texto_val": "Pràctica 2.1 · La zona privada taquilla.internal",
+     "nivel": 3
+    }
+   ]
+  },
+  {
+   "id": "c-correo-mensajeria-y-streaming",
+   "rel": [
+    "c-criptografia-y-borrado-seguro"
+   ],
+   "nombre": "Correo, mensajería y streaming",
+   "desc": "Los servicios con los que una organización se comunica: correo, chat, listas, radio, vídeo y videoconferencia.",
+   "nombre_val": "Correu, missatgeria i streaming",
+   "desc_val": "Els servicis amb què una organització es comunica: correu, xat, llistes, ràdio, vídeo i videoconferència.",
+   "enlaces": [
+    {
+     "a": "sri",
+     "ruta": "ud05-correo/ud05-teoria/#1-el-camino-de-un-mensaje",
+     "texto": "UD05 · El camino de un mensaje",
+     "texto_val": "UD05 · El camí d'un missatge",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud05-correo/ud05-teoria/#6-demostrar-que-el-correo-es-tuyo",
+     "texto": "UD05 · SPF, DKIM y DMARC",
+     "texto_val": "UD05 · SPF, DKIM i DMARC",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud06-mensajeria/ud06-teoria/#1-tres-maneras-de-comunicarse",
+     "texto": "UD06 · Chat, noticias y listas",
+     "texto_val": "UD06 · Xat, notícies i llistes",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud07-audio/ud07-teoria/#3-icecast-el-servidor",
+     "texto": "UD07 · Una radio con Icecast",
+     "texto_val": "UD07 · Una ràdio amb Icecast",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud08-video/ud08-teoria/#3-un-servidor-de-vídeo-con-nginx",
+     "texto": "UD08 · Vídeo en directo con nginx",
+     "texto_val": "UD08 · Vídeo en directe amb nginx",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud08-video/ud08-teoria/#6-videoconferencia",
+     "texto": "UD08 · Videoconferencia",
+     "texto_val": "UD08 · Videoconferència",
+     "nivel": 2
+    }
+   ],
+   "practicas": [
+    {
+     "a": "sri",
+     "ruta": "ud05-correo/ud05-practicas/#práctica-54--que-nadie-use-nuestro-nombre",
+     "texto": "Práctica 5.4 · Que nadie use nuestro nombre",
+     "texto_val": "Pràctica 5.4 · Que ningú use el nostre nom",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud06-mensajeria/ud06-practicas/#práctica-61--el-chat-de-la-redacción",
+     "texto": "Práctica 6.1 · El chat de la redacción",
+     "texto_val": "Pràctica 6.1 · El xat de la redacció",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud07-audio/ud07-practicas/#práctica-72--en-el-aire",
+     "texto": "Práctica 7.2 · En el aire",
+     "texto_val": "Pràctica 7.2 · En antena",
+     "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud08-video/ud08-practicas/#práctica-82--la-tele-de-la-emisora",
+     "texto": "Práctica 8.2 · La tele de la emisora",
+     "texto_val": "Pràctica 8.2 · La tele de l'emissora",
+     "nivel": 2
     }
    ]
   },
@@ -4863,6 +5137,13 @@
    "desc_val": "Entrar en un servidor sense contrasenyes, amb claus, i tancar la porta als intents de força bruta.",
    "enlaces": [
     {
+     "a": "sri",
+     "ruta": "ud04-archivos/ud04-teoria/#6-transferencias-seguras",
+     "texto": "UD04 · SFTP con usuarios enjaulados",
+     "texto_val": "UD04 · SFTP amb usuaris engabiats",
+     "nivel": 2
+    },
+    {
      "a": "hacking",
      "ruta": "ud04-postexplotacion/ud04-teoria/#1-administración-remota-desde-la-línea-de-comandos",
      "texto": "UD04 · Administración remota y su abuso",
@@ -4982,6 +5263,13 @@
      "texto": "Ejercicio 5.1 · Tu clave SSH para GitHub",
      "texto_val": "Ejercicio 5.1 · Tu clave SSH para GitHub",
      "nivel": 1
+    },
+    {
+     "a": "sri",
+     "ruta": "ud04-archivos/ud04-practicas/#práctica-44--nada-a-la-vista",
+     "texto": "Práctica 4.4 · Nada a la vista",
+     "texto_val": "Pràctica 4.4 · Res a la vista",
+     "nivel": 2
     }
    ]
   },
@@ -5099,15 +5387,22 @@
    "rel": [
     "c-fortificacion-y-control-de-acceso",
     "c-ciberseguridad-amenazas-y-proteccion",
+    "c-registros-logs-y-auditoria",
     "c-cortafuegos-y-segmentacion-de-red",
-    "c-seguridad-de-aplicaciones-web",
-    "c-monitorizacion-deteccion-y-respuesta"
+    "c-seguridad-de-aplicaciones-web"
    ],
    "nombre": "Autenticación y MFA",
    "desc": "Demostrar quién eres: contraseñas, segundo factor y autenticación centralizada.",
    "nombre_val": "Autenticació i MFA",
    "desc_val": "Demostrar qui eres: contrasenyes, segon factor i autenticació centralitzada.",
    "enlaces": [
+    {
+     "a": "sri",
+     "ruta": "ud03-web/ud03-teoria/#5-autenticación-y-control-de-acceso",
+     "texto": "UD03 · Autenticación en Apache",
+     "texto_val": "UD03 · Autenticació en Apache",
+     "nivel": 2
+    },
     {
      "a": "hacking",
      "ruta": "ud05-web/ud05-teoria/#2-autenticación-y-sesiones",
@@ -5200,6 +5495,13 @@
      "texto": "Práctica 6.11 · Autenticación centralizada con FreeRADIUS",
      "texto_val": "Práctica 6.11 · Autenticación centralizada con FreeRADIUS",
      "nivel": 2
+    },
+    {
+     "a": "sri",
+     "ruta": "ud03-web/ud03-practicas/#práctica-34--la-intranet-no-es-para-todos",
+     "texto": "Práctica 3.4 · La intranet no es para todos",
+     "texto_val": "Pràctica 3.4 · La intranet no és per a tots",
+     "nivel": 2
     }
    ]
   },
@@ -5209,14 +5511,21 @@
     "c-monitorizacion-deteccion-y-respuesta",
     "c-cortafuegos-y-segmentacion-de-red",
     "c-fortificacion-y-control-de-acceso",
-    "c-imagenes-de-contenedor-y-kubernetes",
-    "c-virtualizacion-y-alta-disponibilidad"
+    "c-autenticacion-y-mfa",
+    "c-servidores-web-https-y-proxy-inverso"
    ],
    "nombre": "Registros (logs) y auditoría",
    "desc": "Qué ha pasado, cuándo y quién: leer, centralizar y conservar los registros.",
    "nombre_val": "Registres (logs) i auditoria",
    "desc_val": "Què ha passat, quan i qui: llegir, centralitzar i conservar els registres.",
    "enlaces": [
+    {
+     "a": "sri",
+     "ruta": "ud03-web/ud03-teoria/#7-vigilar-el-servicio",
+     "texto": "UD03 · Leer los registros de Apache",
+     "texto_val": "UD03 · Llegir els registres d'Apache",
+     "nivel": 2
+    },
     {
      "a": "incidentes",
      "ruta": "ud03-investigacion/ud03-teoria/#3-analizar-las-evidencias",
@@ -5358,6 +5667,13 @@
      "texto": "Práctica 8.1 · Registros de flujo y Athena",
      "texto_val": "Práctica 8.1 · Registros de flujo y Athena",
      "nivel": 3
+    },
+    {
+     "a": "sri",
+     "ruta": "ud03-web/ud03-practicas/#práctica-36--quién-nos-visita",
+     "texto": "Práctica 3.6 · ¿Quién nos visita?",
+     "texto_val": "Pràctica 3.6 · Qui ens visita?",
+     "nivel": 2
     }
    ]
   },
@@ -6398,6 +6714,79 @@
      "texto": "Práctica 1.3 · La misma VPC con OpenTofu",
      "texto_val": "Práctica 1.3 · La misma VPC con OpenTofu",
      "nivel": 3
+    }
+   ]
+  },
+  {
+   "id": "c-informatica-sostenible",
+   "rel": [
+    "c-criptografia-y-borrado-seguro",
+    "c-volumenes-bloques-y-ficheros",
+    "c-riesgos-marco-legal-y-proteccion-de-datos",
+    "c-imagenes-de-contenedor-y-kubernetes"
+   ],
+   "nombre": "Informática sostenible",
+   "desc": "Gastar menos energía y alargar la vida de los equipos: medir, optimizar y retirar bien.",
+   "nombre_val": "Informàtica sostenible",
+   "desc_val": "Gastar menys energia i allargar la vida dels equips: mesurar, optimitzar i retirar bé.",
+   "enlaces": [
+    {
+     "a": "sostenibilidad",
+     "ruta": "ud04-economia-circular/ud04-teoria/#4-el-ciclo-de-vida-de-un-producto",
+     "texto": "UD04 · El ciclo de vida de un producto",
+     "texto_val": "UD04 · El cicle de vida d'un producte",
+     "nivel": 2
+    },
+    {
+     "a": "sostenibilidad",
+     "ruta": "ud04-economia-circular/ud04-teoria/#6-ecodiseño-de-software",
+     "texto": "UD04 · Ecodiseño de software",
+     "texto_val": "UD04 · Ecodisseny de programari",
+     "nivel": 2
+    },
+    {
+     "a": "sostenibilidad",
+     "ruta": "ud05-actividad-sostenible/ud05-teoria/#2-medir-la-huella-de-carbono",
+     "texto": "UD05 · Medir la huella de carbono",
+     "texto_val": "UD05 · Mesurar la petjada de carboni",
+     "nivel": 2
+    },
+    {
+     "a": "sostenibilidad",
+     "ruta": "ud05-actividad-sostenible/ud05-teoria/#3-reducir-en-la-sala-de-servidores",
+     "texto": "UD05 · Reducir en la sala de servidores",
+     "texto_val": "UD05 · Reduir en la sala de servidors",
+     "nivel": 2
+    },
+    {
+     "a": "mantenimiento",
+     "ruta": "ud05-terminacion/",
+     "texto": "UD05 · Retirar un servicio",
+     "texto_val": "UD05 · Retirar un servici",
+     "nivel": 3
+    }
+   ],
+   "practicas": [
+    {
+     "a": "sostenibilidad",
+     "ruta": "ud04-economia-circular/ud04-practicas/#práctica-43--adelgaza-una-web",
+     "texto": "Práctica 4.3 · Adelgaza una web",
+     "texto_val": "Pràctica 4.3 · Aprima una web",
+     "nivel": 2
+    },
+    {
+     "a": "sostenibilidad",
+     "ruta": "ud05-actividad-sostenible/ud05-practicas/#práctica-51--la-huella-de-una-empresa",
+     "texto": "Práctica 5.1 · La huella de una empresa",
+     "texto_val": "Pràctica 5.1 · La petjada d'una empresa",
+     "nivel": 2
+    },
+    {
+     "a": "sostenibilidad",
+     "ruta": "ud05-actividad-sostenible/ud05-practicas/#práctica-52--código-que-gasta-menos",
+     "texto": "Práctica 5.2 · Código que gasta menos",
+     "texto_val": "Pràctica 5.2 · Codi que gasta menys",
+     "nivel": 2
     }
    ]
   },
