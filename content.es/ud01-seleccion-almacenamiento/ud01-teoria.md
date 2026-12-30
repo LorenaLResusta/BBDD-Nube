@@ -49,6 +49,8 @@ flowchart TB
 
 Es lo más parecido a un disco físico: latencia muy baja (sub-milisegundo en SSD) y acceso aleatorio a cualquier byte. A cambio, **un volumen se conecta normalmente a una sola máquina** y vive en **una zona de disponibilidad**. Se mide por capacidad, **IOPS** (operaciones por segundo) y **rendimiento** (MB/s).
 
+{{< ilustra id="ud01-tres-tipos" alt="Tres formas de guardar. Bloques: un disco para un solo servidor. Ficheros: una carpeta que comparten varios. Objetos: un almacén al que se entra por una dirección web, con nombre y contenido." pie="Disco, carpeta compartida o almacén con dirección web." >}}
+
 ### 1.2 Almacenamiento de ficheros
 
 Ofrece la semántica de un sistema de ficheros POSIX (permisos, bloqueos, renombrar) a **muchos clientes a la vez** por red. Es la opción cuando una aplicación «de toda la vida» necesita una carpeta compartida. Es más caro por GB que los bloques y que los objetos.
@@ -103,6 +105,8 @@ Son dos garantías distintas y se confunden mucho:
 | 99,99 % | ≈ 4 min 23 s | ≈ 52 min |
 
 Distingue también entre lo que el servicio está **diseñado** para dar y lo que el proveedor **compromete en su SLA** (acuerdo de nivel de servicio, con compensación económica si no se cumple). El SLA suele ser más bajo que el diseño (CE RA1.b).
+
+{{< ilustra id="ud01-durabilidad" alt="Durabilidad es que el dato no se pierda. Disponibilidad es poder leerlo ahora. Durante un corte el dato sigue guardado, pero no se puede leer: es duradero y no está disponible." pie="No poder leerlo un rato no es haberlo perdido." >}}
 
 ### 3.1 Regiones y zonas de disponibilidad
 

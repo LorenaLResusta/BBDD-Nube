@@ -1,0 +1,17 @@
+{{- /*
+  Ilustración propia (SVG) dentro del texto o de una práctica. Toma los colores del tema: claro y oscuro.
+  Uso: {{< ilustra id="ud01-topologias" alt="Descripción para quien no ve la imagen" pie="Qué hay que mirar" >}}
+  Fichero: assets/ilustra/<nombre>.svg · Si existe <nombre>.<idioma>.svg, se usa en ese idioma.
+*/ -}}
+{{- $id := .Get "id" -}}{{- $alt := .Get "alt" -}}
+{{- if not $alt -}}{{- errorf "ilustra %s: falta alt (%s)" $id .Position -}}{{- end -}}
+{{- $lang := .Page.Language.Lang -}}
+{{- $svg := or (resources.Get (printf "ilustra/%s.%s.svg" $id $lang)) (resources.Get (printf "ilustra/%s.svg" $id)) -}}
+{{- if not $svg -}}{{- errorf "ilustra: no existe assets/ilustra/%s.svg (%s)" $id .Position -}}{{- else -}}
+{{- $t := index (dict "es" (slice "Ampliar" "Cerrar") "val" (slice "Amplia" "Tanca") "ca" (slice "Amplia" "Tanca") "en" (slice "Enlarge" "Close")) $lang | default (slice "Ampliar" "Cerrar") -}}
+<figure class="fp-ilus">
+<div class="fp-ilus-img" role="img" aria-label="{{ $alt }}">{{ $svg.Content | safeHTML }}</div>
+<figcaption>{{ with .Get "pie" }}<span>{{ . | $.Page.RenderString }}</span>{{ end }}<button type="button" class="fp-ilus-mas" data-cerrar="{{ index $t 1 }}" hidden>{{ index $t 0 }}</button></figcaption>
+</figure>
+{{- if not (.Page.Store.Get "fpIlustra") -}}{{- .Page.Store.Set "fpIlustra" true -}}{{- partial "fp/ilustra.html" . -}}{{- end -}}
+{{- end -}}

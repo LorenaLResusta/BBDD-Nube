@@ -35,6 +35,8 @@ Una base de datos **OLTP** (la de ventas) está pensada para muchas transaccione
 
 Ejecutar informes pesados sobre la base de datos OLTP compite con las ventas. Por eso los datos se copian a un sistema analítico, con un retraso aceptable (horas, minutos).
 
+{{< ilustra id="ud07-oltp-olap" alt="OLTP: muchas operaciones pequeñas, como vender una entrada, tocan pocas filas enteras. OLAP: pocas preguntas grandes, como la recaudación por mes, recorren una columna de millones de filas." pie="Uno toca una fila; el otro recorre una columna entera." >}}
+
 ### 1.1 Data lake, almacén de datos y lakehouse
 
 ```mermaid
@@ -79,6 +81,8 @@ Equivalentes: Azure Data Lake Storage + Synapse/Fabric; Google Cloud Storage + B
 Con Parquet, una consulta que suma `importe` por `canal` lee **dos columnas** de doce, y puede **saltarse** bloques enteros gracias a las estadísticas. En servicios que cobran por datos leídos (Athena), eso es dinero.
 
 **Apache Iceberg** es un **formato de tabla** por encima de Parquet: guarda metadatos con la lista de ficheros de cada versión de la tabla. Aporta `INSERT`, `UPDATE`, `DELETE` y `MERGE` transaccionales, **viaje en el tiempo** (consultar la tabla como estaba ayer), evolución del esquema y del particionado, y operaciones de **compactación** y **limpieza** de versiones. **S3 Tables** es un tipo de bucket de S3 que gestiona tablas Iceberg y hace la compactación automáticamente.
+
+{{< ilustra id="ud07-parquet" alt="La misma tabla guardada por filas, como en CSV, y por columnas, como en Parquet. Para sumar los precios, en CSV hay que leerlo todo; en Parquet, solo el trozo de los precios." pie="Para sumar los precios, en Parquet se lee solo la parte naranja." >}}
 
 ---
 
@@ -171,6 +175,8 @@ SELECT canal, sum(importe) FROM ventas_parquet WHERE anio = 2024 AND mes = 6 GRO
 ```
 
 Reglas: particiona por las columnas por las que **más se filtra** (normalmente la fecha); evita particiones demasiado pequeñas (muchos ficheros de pocos KB) o demasiadas (decenas de miles). Con **proyección de particiones** Athena calcula las particiones sin consultar el catálogo; con Iceberg el particionado es **oculto** (`PARTITIONED BY (month(fecha_venta))`) y no hace falta poner `anio`/`mes` en las consultas.
+
+{{< ilustra id="ud07-particionado" alt="El lago está dividido en carpetas por mes. Una consulta con WHERE mes igual a marzo solo abre la carpeta de marzo; las demás ni se tocan, y se paga menos." pie="El filtro por mes evita abrir las demás carpetas." >}}
 
 ### 7.2 Compactación
 

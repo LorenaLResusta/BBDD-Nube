@@ -205,6 +205,8 @@ Una URL prefirmada da acceso temporal a un objeto privado con las credenciales d
 aws s3 presign s3://$BUCKET/entradas/2026/06/venta-00000042.pdf --expires-in 900
 ```
 
+{{< ilustra id="ud02-prefirmada" alt="El bucket es privado. La aplicación comprueba quién eres y firma una dirección que caduca en cinco minutos. Con ella el navegador descarga el fichero directamente." pie="El bucket sigue cerrado: solo vale esa dirección y solo un rato." >}}
+
 ---
 
 ## 5. Acceso público por HTTPS con dominio propio (CE RA2.f)
@@ -304,6 +306,8 @@ Con el **versionado** activado, sobrescribir crea una versión nueva y **borrar 
 | Suspendido | Las versiones existentes se conservan; las nuevas escrituras ya no crean versiones |
 
 El versionado multiplica el espacio ocupado: combínalo **siempre** con una regla que expire las versiones antiguas (`noncurrent_version_expiration`).
+
+{{< ilustra id="ud02-versiones" alt="Con el versionado, cada subida guarda una versión nueva. Borrar solo pone encima una marca de borrado: las versiones siguen debajo. Quitando la marca, el fichero vuelve." pie="Borrar pone una marca; lo de debajo sigue ahí." >}}
 
 ### 7.2 Bloqueo de objetos (WORM)
 
