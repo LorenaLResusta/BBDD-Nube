@@ -105,6 +105,8 @@ Una **instantánea** (*snapshot*) es una copia puntual del volumen que se guarda
 > [!WARNING]
 > Una instantánea de un disco **en uso** es *consistente ante fallos* (como si se hubiera ido la luz). Para una base de datos, para la escritura o usa los mecanismos del motor (UD04). Las instantáneas de varios volúmenes de una instancia se pueden coordinar con *multi-volume snapshots*.
 
+{{< ilustra id="ud03-instantanea" alt="Las instantáneas son incrementales. La primera guarda todos los bloques, la segunda solo el que cambió y la tercera otro. Aun así, desde cualquiera se restaura el disco entero." pie="Cada instantánea guarda solo lo que cambió, en naranja." >}}
+
 ---
 
 ## 2. Amazon EFS: carpetas compartidas por NFS

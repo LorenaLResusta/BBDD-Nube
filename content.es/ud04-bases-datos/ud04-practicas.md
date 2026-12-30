@@ -479,6 +479,8 @@ Crear una **réplica de lectura**, medir su retraso y promocionarla; convertir l
 
 #### Desarrollo
 
+{{< ilustra id="ud04-p-pasos" alt="Los tres momentos de la práctica: crear la réplica y medir su retraso, promocionarla para que sea independiente, y activar Multi-AZ para provocar una conmutación." pie="Tres pruebas distintas. En cada una, apunta el tiempo que mides." >}}
+
 {{% steps %}}
 
 1. **Crea la réplica** en otra zona:

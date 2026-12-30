@@ -68,6 +68,8 @@ horas ≈ (GB × 8) / (Mbps × uso × 3,6)          uso = fracción de la línea
 
 Si la transferencia por red tarda más de una semana o satura la línea que usa el negocio, valora la vía física o una conexión dedicada (UD06).
 
+{{< ilustra id="ud05-red-o-disco" alt="Cuánto tarda en subir 10 terabytes: con 100 megabits por segundo, unos 9 días; con 1 gigabit, un día. A partir de cierto tamaño, llegar antes con un disco enviado por mensajería es posible." pie="10 TB a pleno rendimiento. En la práctica se tarda más." >}}
+
 ---
 
 ## 3. Lo que cuesta mover datos (CE RA5.b)

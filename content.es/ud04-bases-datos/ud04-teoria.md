@@ -88,6 +88,8 @@ flowchart TB
 
 Criterios para decidir: **residencia** (las réplicas entre regiones mueven datos personales a otro país), **latencia** de los usuarios, **RPO/RTO** exigidos y **coste** (Multi-AZ duplica, aproximadamente, el precio de la instancia y del almacenamiento; las réplicas entre regiones añaden transferencia).
 
+{{< ilustra id="ud04-replica-multiaz" alt="Réplica de lectura: copia con un poco de retraso y sirve para repartir las consultas. Multi-AZ: copia al instante en otra zona, no atiende consultas y toma el relevo si cae la principal." pie="Una es para ir más rápido; la otra, para no pararse." >}}
+
 ---
 
 ## 4. Cifrado (CE RA4.b)
@@ -202,6 +204,8 @@ Alternativa a las contraseñas: **autenticación de IAM**, en la que la aplicaci
 > [!IMPORTANT]
 > **Restaurar siempre crea una instancia nueva** con otro punto de enlace. La recuperación completa incluye apuntar la aplicación a la nueva instancia (o renombrar instancias) y comprobar los datos. Mide cuánto tarda todo: ese es tu RTO real.
 
+{{< ilustra id="rpo-rto" alt="Línea de tiempo. Última copia a las 2:00, el fallo a las 11:00 y el servicio vuelve a las 13:00. Entre la copia y el fallo se pierden datos: eso limita el RPO. Entre el fallo y la vuelta no hay servicio: eso limita el RTO." pie="RPO mira hacia atrás, a los datos perdidos. RTO mira hacia delante, al tiempo parados." >}}
+
 ---
 
 ## 8. Monitorizar el rendimiento (CE RA4.f)
@@ -300,6 +304,8 @@ resource "aws_dynamodb_table" "carrito" {
   }
 }
 ```
+
+{{< ilustra id="ud04-dynamo" alt="La clave de partición decide en qué partición cae cada elemento. Con una buena clave, como el usuario, se reparte. Con una mala, como la fecha de hoy, todo va a la misma y se satura." pie="Una buena clave reparte; una mala lo junta todo en el mismo sitio." >}}
 
 ---
 
